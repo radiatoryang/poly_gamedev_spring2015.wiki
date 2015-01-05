@@ -6,7 +6,7 @@ TO TURN IN JOURNALS:
 - see "Robert's journals (example)" as an example
 
 TO TURN IN UNITY HOMEWORK:
-- click the white-ish "Edit" button in the upper-right
+- click the white-ish "Edit" button in the upper-right of this Home Page
 - scroll down, add your name and links in the right place
 - make sure your web player links to the HTML at a publicly-accessible location!!
 - if you have problems with your web player URL, try deleting the S on HTTPS... also make sure you're connected to the internet
