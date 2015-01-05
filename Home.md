@@ -1,5 +1,3 @@
-HOMEWORK ASSIGNMENTS
-
 TO TURN IN JOURNALS:
 - click "New Page" green button, create a personal wiki page just for you to put ALL your journals there
 - click "Edit Page" on your page, then put in a "week #" header, e.g. "week 2" and then write 150+ brilliant words that address the prompt
