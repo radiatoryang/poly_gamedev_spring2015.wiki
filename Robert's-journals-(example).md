@@ -1,4 +1,4 @@
-# WEEK 1 "what is game development"
+### WEEK 1 JOURNAL "what is game development"
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc velit quam, tristique at nunc ac, pulvinar posuere mi. Phasellus ullamcorper ut quam at sagittis. Interdum et malesuada fames ac ante ipsum primis in faucibus. Vestibulum commodo risus tempor mi pellentesque efficitur. Curabitur ac sollicitudin tortor. In eget tincidunt sapien. Pellentesque mattis efficitur justo, tincidunt pellentesque nulla rhoncus non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Suspendisse potenti.
 
