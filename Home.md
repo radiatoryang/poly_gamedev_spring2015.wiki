@@ -8,3 +8,10 @@ TO TURN IN UNITY HOMEWORK:
 - scroll down, add your name and links in the right place
 - make sure your web player links to the HTML at a publicly-accessible location!!
 - if you have problems with your web player URL, try deleting the S on HTTPS... also make sure you're connected to the internet
+
+***
+HOMEWORK STARTS BELOW HERE OK??
+***
+
+## WEEK 1
+journal prompt:
