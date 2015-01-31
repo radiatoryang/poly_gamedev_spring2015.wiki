@@ -1,0 +1,5 @@
+#**Week 1: The Role Of the Game Designer**#
+
+The game designer is the advocate of players. He or she must view the game through the players perspective and design the game with the player's mindset. It is imperative that the game designer does not lose perspective no matter how many iterations occur throughout the development. Therefore, the designer must carry an extreme dedication to his or her idea and must communicate it with the rest of the group. Because game design is carried out in groups, compromises are unavoidable. This can result from receiving feedbacks from play testers, time constraint or through forming ideas with group members. 
+
+Inspiration can be found from anywhere. Successful games are usually those that brings forth original ideas or gameplay to the table. Since it is important to keep the of vision of how the game will turn out, the designer must design the game in iterations to avoid shortfalls. This is accomplished by the rapid prototyping graph where the team generates ideas, form ideas, test them and reevaluate. 
