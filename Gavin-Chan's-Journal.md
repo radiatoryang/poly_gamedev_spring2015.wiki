@@ -1,5 +1,5 @@
-# Week 1
-## What skills does a good game designer / developer need? Why? 
+## Week 1: The Role of The Game Designer
+### What skills does a good game designer / developer need? Why? 
 
 Designing and developing a game takes a tremendous amount of work and time. Although being able to play for work is enticing, a good game designer or developer needs to have a passion for games strong enough to carry the game into creation without buckling under pressure when play becomes work. Likewise, a game designer draws from that same passion a desire to make the game stand out, different from other games in creativity. Although a game designer may draw inspiration from games they played in the past, they may also brainstorm ideas from memories of playful childhood adventures or other past experiences that improved their game literacy. These skills only spark the start of a game’s design. To create the game, a developer must be able to envision how their game will be played, immerse the players into their game’s world, and what they want their players to take away from playing. Focusing not only on the story to be told, a developer desires a fluid gameplay. Creating a good gameplay allows the players to experience playing the game without disturbances and enjoy the team’s hard work. 
 
@@ -7,11 +7,11 @@ A fresh idea of a game is not without its flaws and require multiple cycles of i
 
 Developing a game may require multiple individuals with mutual investment into the game to pool their skills (trade) and resources together. This, however, means that the developer must clearly convey their vision to get people on-board. Like a conductor of an orchestra, a game developer needs to manage the team and listen to their concerns, opinions, and feedback. Working in a team may require tough choices on the developer’s part - compromises to be made, conflicts of differing perspectives to resolve, and updating all members on the overall picture. As stated, “You have to keep that passion alive in yourself and in the rest of the team to make sure that the great gameplay you envisioned in those early days of design is still there in the exhausting, pressure-filled final days before you lock production.” In a team, the finalized game becomes everyone’s fruits of labor.
 
-## Explain the concept of "iteration." 
+### Explain the concept of "iteration." 
 
 One can picture iteration as one rotation in a cycle of designing updates, testing, evaluating feedback, and fixing the problem areas of a game, repeated until the objectives (player experience goals) and/or satisfaction are reached. Ideas based on game concepts and mechanics are formed, some of which become part of the game, before being incorporated into a "rough visual mock-ups of your ideas at this stage to help communicate the ideas" and tested by players. Any feedback from players are evaluated and addressed with fixes and changes based on the responses, before entering back into the cycle. The cycle ends when an evaluation states that the game is close to its desired end state. These iteration early on in the “playcentric approach” allow a game developer “to play and perfect this simplistic model before a single programmer, producer, or graphic artist is ever brought onto the project,” thus keeping the costs affordable and maintaining flexibility for early changes. 
 
-## Play a non-digital game outside of class, and summarize it in a sentence. Then explain what game design skills were probably important to design that game?
+### Play a non-digital game outside of class, and summarize it in a sentence. Then explain what game design skills were probably important to design that game?
 
 King of Tokyo is a turn-based tabletop game designed by Richard Garfield, featuring the classical concepts of dice, cards, and boards but with an added customized element. The game is easy to grasp, allowing two methods of winning - first player to reach 20 points or last remaining player with any health. This design allows players to concentrate on multiple strategies to win the game. 
 
