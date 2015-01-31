@@ -1,5 +1,4 @@
 # Week 1
-***
 ### What skills does a good game designer / developer need? Why?
 The first chapter of "Game Design Workshop" revealed that a game designer is much more than someone with an idea for a game. To take on the role of a game designer means to become someone who can be "...a good listener and a great compromiser..." as well as "...serve as a sort of universal translator..." between different members of the development team and the playtesters (Fullerton, 6). The vision they hold for the game can only be realized if they can convey that image to everyone involved, whether it be through talking, documentation, or paper prototypes. The sooner they can express the design of the game and the experience they are aiming for, the easier the process becomes in development. However, that design can only be finalized through continuous iteration. 
 
