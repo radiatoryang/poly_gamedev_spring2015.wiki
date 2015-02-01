@@ -1,2 +1,2 @@
-# Week 1 - Game Design Basics reading
+## Week 1 - Game Design Basics reading
 ***
