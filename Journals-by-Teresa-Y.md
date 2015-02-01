@@ -1,3 +1,3 @@
 # WEEK 1 JOURNAL: Chapter 1 of "Game Design Workshop"
-** What skills does a good game designer / developer need? Why?**  
+**What skills does a good game designer / developer need? Why?**  
 To be a good game designer / developer, we need to learn the correct process of game making, be aware of our role, always keep in mind a clear goal and be passionate. Foremost, we should know that game development is always a teamwork. Programmers, artists, sound designers, and producers, who all speak different languages and spell different concerns may have a hard time coming together. Game designers, therefore, are responsible for communicating ideas while keeping the major concept of the project on track. The other important thing that we need to conduct is an iterative process of game design.
