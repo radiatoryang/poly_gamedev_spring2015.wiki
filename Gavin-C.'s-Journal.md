@@ -13,7 +13,9 @@ One can picture iteration as one rotation in a cycle of designing updates, testi
 
 ### Play a non-digital game outside of class, and summarize it in a sentence. Then explain what game design skills were probably important to design that game?
 
-King of Tokyo is a turn-based tabletop game designed by Richard Garfield, featuring the classical concepts of dice, cards, and boards but with an added customized element. The game is easy to grasp, allowing two methods of winning - first player to reach 20 points or last remaining player with any health. This design allows players to concentrate on multiple strategies to win the game. 
+> King of Tokyo is a turn-based tabletop game designed by Richard Garfield, featuring the classical concepts of dice, cards, and boards but with customized elements that turn friends into enemies for control over Tokyo.
+
+The game is easy to grasp, allowing two methods of winning - first player to reach 20 points or last remaining player with any health. This design allows players to concentrate on multiple strategies to win the game. 
 
 Additionally, there are always 3 purchasable cards from a large deck presented to players. Players engage in the classical trading transaction aspect, purchasing cards with energy points for an advantage over players. Players can only be situated in two areas on the board - one person in Tokyo and the remaining players outside of Tokyo. The game designer placed thought into balancing the advantages and disadvantages of all the positions. The one inside Tokyo gain 2 points at the start of each turn but cannot heal if attacked, yet those outside Tokyo need to find alternative methods to getting points. Thus, if attacked, the player inside Tokyo may be closer to winning due to the point advantage, but may end up dying beforehand if their health hits zero. Although this game focuses on the players prioritizing themselves, the two areas doesn’t forfeit the notion that players outside of Tokyo can work together to bring down the player inside Tokyo. 
 
