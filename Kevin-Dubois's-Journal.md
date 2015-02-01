@@ -1,1 +1,1 @@
-This is where I will post my journal assignments.
+# Week 1
