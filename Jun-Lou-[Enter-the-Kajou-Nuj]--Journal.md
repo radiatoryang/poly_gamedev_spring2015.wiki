@@ -1,3 +1,5 @@
+# **WEEK 1**
+
 ### What skills does a good game designer / developer need? Why?
 ***
 
