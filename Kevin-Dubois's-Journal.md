@@ -11,3 +11,5 @@ The concept of iteration means to design, test, and evaluate the results over an
 
 ### Non-digital game: Apples to Apples
 Apples to Apples is a group card game in which the goal is to match the funniest word or phrase to a host card containing a sentence with a word or phrase missing in it. This is a relatively simple concept, but nonetheless good game design skills were needed to properly design this game. For example, a process was needed to be made in order to ensure every single card works with every single host card - every card needed to be designed correctly to match up with each other. Also, a system of rules was needed to give everyone in the group a chance to have the host card, and to make sure everyone had the same number of cards to ensure equal opportunity for all, etc.
+
+> ROBERT: are you sure the designers wanted to make sure every card worked with every single host card? like, if you recorded the results of every Apples to Apples round played in the entire world, I feel like there would be some cards with very low % of plays and very low % of wins... isn't asymmetry also desirable in some sense?
