@@ -10,3 +10,5 @@ By iteration, the book means "...that you design, test, and evaluate the results
 > "Pandemic" is a tense and seemingly unfair table-top game that will force you and your teammates to carefully plan every move or you may find yourselves being overwhelmed by the viruses. 
 
 In my opinion, there is no doubt that iteration and careful balancing was a part of this game's design and development. They always manage a careful line between frustratingly difficult and satisfyingly challenging, even with the aspect of card draws determining the events of the game. This effect is likely the result of abundant play tests and merciless changes to the game's rules and flow.  
+
+> ROBERT: good reflection the reading and analysis of Pandemic within the context
