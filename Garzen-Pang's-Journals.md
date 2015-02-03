@@ -12,4 +12,4 @@ Iteration is simply the concept of play testing, designing, and evaluating the g
 
 Cards Against Humanity (“a party game for horrible people”) is a multiplayer card game that is similar to Apples to Apples where players must match a card to another card usually in the form of a question/fill in the blank card to an answer card they think best fits. Some game design skills that were probably important include creativity and play testing. To come up with new, crude, daring content for each card that would be both funny and not too over the top was an important balance the creators were trying to achieve. By constantly testing their game, the creators are able to know how fun each game can be and see if there are any problems, consistency, and longevity to the game.    
 
-
+> ROBERT: good reflection and citations on the iteration process
