@@ -4,3 +4,5 @@ Out of the numerous necessary skills for a game designer to possess, patience an
 "Iteration" in game design relates to the progression of a game through development, as various elements are altered, and the player experience is tweaked. Each iteration of a game in development represents some sort of change, and evaluation of that change to see how the player's experience is affected. 
 
 This week i played Munchkin, a simple card-based tabletop RPG, in which players collaborate and betray one another as they attempt to vanquish monsters and level-up to 10 first. As with most RPGs, Munchkin undoubtedly required countless tweaks to nearly every power-up, enemy, and race/class to make sure none were particularly imbalanced. This would have required hundreds, if not thousands of playtests of the game, to make sure a specific combination or playstyle wasn't gamebreaking. 
+
+> ROBERT: good reflection... just remember the "patient" part when the midterm project comes around
