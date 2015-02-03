@@ -5,3 +5,4 @@ Iteration means that you're constantly testing and evaluating your game througho
 
 The game that I played was credit card Monopoly. The design process for making this specific version of Monopoly consisted of trying to bring Monopoly to the 21st century and thinking of iconic things that would make it seem fitting, such as credit cards, millions of dollars instead of hundreds, and new game pieces. The main problem with Monopoly is that no one ever seems to finish the game, but credit card Monopoly is the only version that I've ever been able to finish a game of. The mechanics and dollar amounts were most likely varied slightly from the original to make the game go faster. 
 
+> ROBERT: wish you gave one example of a Monopoly change that made the game go faster... also be careful with the word "immersive", in this class we're going to try to be pretty cynical and skeptical about what games are made of / the limits of games
