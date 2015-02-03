@@ -7,3 +7,5 @@ Iteration is a process of game design and is believed to be the most efficient a
 
 **Play a non-digital game outside of class, and summarize it in a sentence. Then explain what game design skills were probably important to design that game?**   
 Jenga is a multiplayer game in which each player takes turn, removing a block from a tower, which is stacked up by blocks, without crashing the entire thing and carefully placing the block back to the top of the tower. The game is compelling because it makes people to think and risk, taking every step with serious concern like they know anything about architecture or math. Designers used their knowledge of psychology, sound, and physics to create a game with thrilling challenge, giving people a physical sense of gaming in real setting. And we know, that a physical experience has been an important reason for prototyping, a step that obtains developers feedback before they launch to digital game making.
+
+> ROBERT: be careful, iteration means more than just "repetition" -- an iteration is also a noun, a particular version of something. when we iterate, we create new iterations with new elements.
