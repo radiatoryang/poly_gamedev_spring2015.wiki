@@ -13,6 +13,18 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+## WEEK 2
+play: "Go"
+- first, do lessons 1-16 at The Interactive Way to Go (http://playgo.to/iwtg/en/)
+- then, play 2+ matches on a 9x9 board vs. a level 0 AI at http://www.cosumi.net/en/
+
+read: chapter 2 of Game Design Workshop, on the structure of games
+
+journal:
+- is Go a simple game, or a complex game? why?
+- did you win against the AI? if you didn't, why?
+- identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+
 ## WEEK 1
 play: ANY NON-DIGITAL GAME... journal prompt: based on Chapter 1 of "Game Design Workshop" by Tracy Fullerton, answer ALL of the following questions in 150+ total words
 - What skills does a good game designer / developer need? Why?
