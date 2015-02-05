@@ -1,6 +1,6 @@
 # Week 2: The Structure of Games
 ### Is Go a Simple Game, or a Complex Game? Why?
-Go is a complex game because it is difficult to determine the win state. The strategies are simple in theory, but difficult to practice. The amount of possible strategies and foresight needed to think ahead makes it complex to make the best next move. Keeping track of each player's territory is impossible throughout the entire play, hence a player may have misconception whether they are losing or winning. Likewise, it is hard for a novice player to know what constitutes as a good move, thus may not know when to pass.
+Go is a complex game because it is difficult to determine the win state. The strategies are simple in theory, but difficult to practice. The amount of possible strategies and foresight needed to think ahead makes it hard to determine the best next move, such as when to implement snapback. Keeping track of each player's territory is impossible throughout the entire play, hence a player may have misconception whether they are losing or winning. Likewise, it is hard for a novice player to know what constitutes as a good move, thus may not know when to pass.
 
 ### Did you win against the AI? If you didn't, why?
 On one play through, I resigned after the AI separated my pieces, driving one group toward the wall and losing six pieces. 
