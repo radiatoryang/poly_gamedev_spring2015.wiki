@@ -1,19 +1,19 @@
 # Week 2: The Structure of Games
 ### Is Go a Simple Game, or a Complex Game? Why?
-Go is a complex game, with a small number of simple rules but a difficult-to-determine win state. A player wins when the game ends (both player passes their turn) and they have the greater number of controlled territory (including captured stones), or if the other player resigns. The rules are simple to digest and understand, but the amount of strategies to be made and the amount of foresight needed to think ahead makes it complex. Even on a 9x9 board, it is difficult to count and keep track of how much territory each player controls throughout the entire play. Likewise, a novice player will have difficulty knowing when there are no more good moves left to play, or what constitutes as a good move, thus may not know when to pass.
+Go is a complex game, with a small number of simple rules but a difficult-to-determine win state. A player wins when the game ends (both player passes their turn) and they have the greater number of controlled territory (including captured stones), or if the other player resigns. The rules are simple to understand, but the amount of strategies and foresight needed to think ahead makes it complex. Keeping track of each player's territory is impossible throughout the entire play. Likewise, it is hard for a novice player to know what constitutes as a good move, thus may not know when to pass.
 
 ### Did you win against the AI? If you didn't, why?
-On one play through, I resigned after it separated my group, driving one toward the wall and losing six pieces. 
+On one play through, I resigned after the AI separated my pieces, driving one group toward the wall and losing six pieces. 
 
-In another play through, I formed groups with eyes to keep my pieces alive and tried to control the center and lower right of the board to corner the AI. However, I still lost because the opponent surrounded my group, which then counts toward their territory. It was a loss by both players passing.
+In another play through, I formed eyes to keep my pieces alive and tried to control the center and lower right of the board to corner the AI. However, I still lost because the opponent surrounded my groups, which then counts toward their territory. It was a loss by both players passing.
 
 ### Identify 1 Example of Each Formal Element in Go.
-* Players - Yourself, Computer
-* Rules - Player with black stones move first, alternating between white and black. You cannot commit Ko, and must find a way out of it (changing state of board). 
-* Objectives - Capture and/or surround opponent stones to get a larger total area/territory.
-* Boundaries - The board itself, with only placable positions being unoccupied crosshairs of the 9x9 grid.
-* Procedures - To capture a piece (or a group of pieces), you must surround it until it has no more open points to escape to.
-* Resources - Players can form eyes with pieces to keep group alive.
+* **Players** - Yourself, Computer
+* **Rules** - Player with black stones move first, alternating between white and black. You cannot commit Ko, and must find a way out of it (changing state of board). 
+* **Objectives** - Capture and/or surround opponent stones to get a larger total area/territory.
+* **Boundaries** - The board itself, with only placable positions being unoccupied crosshairs of the 9x9 grid.
+* **Procedures** - To capture a piece (or a group of pieces), you must surround it until it has no more open points to escape to.
+* **Resources** - Players can form eyes with pieces to keep group alive.
 
 # Week 1: The Role of The Game Designer
 ### What skills does a good game designer / developer need? Why? 
