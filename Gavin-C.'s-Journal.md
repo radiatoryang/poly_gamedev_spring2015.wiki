@@ -3,7 +3,9 @@
 Go is a complex game, with a small number of simple rules but a difficult-to-determine win state. A player wins when the game ends (both player passes their turn) and they have the greater number of controlled territory (including captured stones), or if the other player resigns. The rules are simple to digest and understand, but the amount of strategies to be made and the amount of foresight needed to think ahead makes it complex. Even on a 9x9 board, it is difficult to count and keep track of how much territory each player controls throughout the entire play. Likewise, a novice player will have difficulty knowing when there are no more good moves left to play, or what constitutes as a good move, thus may not know when to pass.
 
 ### Did you win against the AI? If you didn't, why?
-On the first play through, I did not win against the AI after it separated my group, driving one toward the wall and losing six pieces. In the second play through, I formed groups with eyes to keep my pieces alive and controlled the center and lower right of the board to corner the AI. However, I still lost because the opponent surrounded my group, which then counts toward their territory.
+On one play through, I resigned after it separated my group, driving one toward the wall and losing six pieces. 
+
+In another play through, I formed groups with eyes to keep my pieces alive and tried to control the center and lower right of the board to corner the AI. However, I still lost because the opponent surrounded my group, which then counts toward their territory. It was a loss by both players passing.
 
 ### Identify 1 Example of Each Formal Element in Go.
 * Players - Yourself, Computer
