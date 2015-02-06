@@ -17,9 +17,9 @@ HOMEWORK STARTS BELOW HERE OK??
 ## WEEK 3
 
 read:
-- if you are unfamiliar with basketball, watch this introduction: https://www.youtube.com/watch?v=wYjp2zoqQrs
-- "The Heresy of Zone Defense" by Dave Hickey http://thomascummins.com/the-heresy-of-zone-defense/
-- "MDA: A Formal Approach to Game Design and Game Research" by Robin Hunicke et al http://www.cs.northwestern.edu/~hunicke/MDA.pdf 
+- if you are unfamiliar with basketball, watch this explanation: https://www.youtube.com/watch?v=wYjp2zoqQrs
+- read "The Heresy of Zone Defense" by Dave Hickey http://thomascummins.com/the-heresy-of-zone-defense/
+- read "MDA: A Formal Approach to Game Design and Game Research" by Robin Hunicke et al http://www.cs.northwestern.edu/~hunicke/MDA.pdf 
 - NBA 1980, Dr. J's Up and Under https://www.youtube.com/watch?v=fr0vwEEbTf4
 
 watch:
@@ -28,7 +28,7 @@ watch:
 - perhaps go with classmates or friends, make a night of it
 
 journal:
-- identify the Mechanics, Dynamics, and Aesthetics of basketball
+- identify a Mechanic, Dynamic, and Aesthetic of basketball
 - Hickey argues the coaches in basketball don't really matter. Do you agree? What does the NYU coach do?
 - at the NYU game, track at least 1 player... how many shots did they take, and how many points did they score? what is their play style -- are they aggressive or passive? in your opinion, did they play well or not?
 -->
