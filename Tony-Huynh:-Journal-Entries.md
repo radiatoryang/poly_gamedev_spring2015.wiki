@@ -1,3 +1,26 @@
+# Week 2
+### Is Go a simple game, or a complex game? Why?
+Go is a simple game since it is easy to understand a majority of the rules in a short amount of time and all the information that is needed is provided on the board. There is nothing complicated with the game's rules, flow, or objective. Go can arguable be considered complex because of the several attack/trap patterns that have emerged from years of play. It is similar to Conway's Game of Life where the rules are simple, but a handful of patterns that people have created are intricate and complex. 
+
+### Did you win against the AI? If you didn't, why?
+I lost by a landslide about a dozen times now. Each time I lost, it is because of a thoughtless move that created a terrible situation that I couldn't get out from. Many times I mistakenly let the AI form an eye without any real consequence. Even on some 5x5 plays, I failed to see the advantages the AI was gaining through my poor plays.  
+
+### Identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+**Players:** 
+Two players (Human vs AI for example)<br>
+**Rules:** 
+Players place their piece on any unoccupied intersection of vertical and horizontal lines.<br> 
+**Objectives:** 
+Have a larger percentage of the board than your opponent once there are no more valid moves to make.<br>
+**Boundaries:**
+Player pieces stay on the board, on the intersection of vertical and horizontal lines.<br>
+**Procedures:**
+A player may place a stone on a valid unoccupied intersection, pass their turn, or surrender to their opponent.<br>
+**Resources:**
+The number of available intersections to place pieces. 
+
+***
+
 # Week 1
 ### What skills does a good game designer / developer need? Why?
 The first chapter of "Game Design Workshop" revealed that a game designer is much more than someone with an idea for a game. To take on the role of a game designer means to become someone who can be "...a good listener and a great compromiser..." as well as "...serve as a sort of universal translator..." between different members of the development team and the playtesters (Fullerton, 6). The vision they hold for the game can only be realized if they can convey that image to everyone involved, whether it be through talking, documentation, or paper prototypes. The sooner they can express the design of the game and the experience they are aiming for, the easier the process becomes in development. However, that design can only be finalized through continuous iteration. 
