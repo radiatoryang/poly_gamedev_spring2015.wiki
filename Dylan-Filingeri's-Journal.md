@@ -1,3 +1,15 @@
+WEEK 2
+Go appears to be a simple game on the surface. The rules are simple, as there are only a limited number of operational rules. The procedures, or "the actions or methods of play allowed by the rules", are simple as they mostly just involve placing a tile anywhere on the board. Finally, the materials are simple as they only consist of two different types of game pieces (black and white), and a game board which is just a grid. However, looking beyond the surface, Go is a deceivingly complex game. This is due to the fact that there is a lot of strategy that can go into playing the game, and to be good at the game you need to be able to think many turns ahead of your current one.
+
+The outcome, which was both "measurable and unequal", was that I lost both games against the AI. This was because I didn't really have any strategy and I was just randomly placing my pieces on the board. The AI is always moving its pieces with a strategy in mind, so it's going to win every time, unless I get lucky or use a strategy of my own. This creates
+
+Players: I was the player, playing against the AI.
+Rules: "Two players (black and white) take turns, placing one stone on the board at a time."
+Objectives: "Make your territory larger than that of your opponent."
+Boundaries: The "magic circle" would be the game board. 
+Procedures: Placing a tile anywhere on the board, and making sure the tile is placed on an intersection.
+Resources: Territory/spaces on the game board, since they are a limited resource and valued in the game.
+
 WEEK 1
 I think that a game designer needs to be creative and have good ideas. However, knowing what to do with those ideas and being able to flesh them out is just as important, if not more important. Peter Molyneux says that ideas usually come to him as fully formed ideas, and then he "roll[s] this idea out to a small team of people who flesh the idea out and then talk through the areas of design" (22). I think that being able to tell a good story in the context of a game is also extremely important. Some of the most memorable games that I've played throughout my life have always been so due to their immersive story. 
 
