@@ -7,3 +7,8 @@ Inspiration can be found from anywhere. Successful games are usually those that 
 Monopoly is game that challenges opposing players to out earn each other. The game design skills relevant in designing it are money handling, the concept of luck in the property business world, player-player communication and extreme sense of competition. It can be said that monopoly is a battle of attrition 
 
 > ROBERT: wish you said more about the design skills required for monopoly... what do you mean by money handling? and how is luck a design skill? are these skills practiced by players, or by developers?
+
+#**Week 2: The Structure of Game**#
+
+The game "Go" is a difficult traditional Japanese board game that involves 2 players competing in taking the most pieces
+
