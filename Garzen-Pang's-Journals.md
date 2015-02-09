@@ -1,3 +1,28 @@
+# Week 2
+
+### Is Go a simple game, or a complex game? why?
+
+Go may seem like a simple game on the surface because of the rules and the simplicity of the board and the pieces. However, I believe that the game can be extremely complex and can take a lifetime to master. There seems to be endless strategies and options available to both trap and trick your opponents. Anticipation, awareness, and the ability to think many turns ahead are crucial in a game like Go. The difficulty of the game is further evidenced by the fact that no one has been able to program a computer to play the game better than the best human masters.
+
+### Did you win against the AI? if you didn't, why?
+
+I was not able to win against the AI. At times, I was very tunnel visioned in trapping certain pieces only to realize that I was the one being surrounded.  At other times, I made misplays and was not even aware of the territory that the AI was forming. In addition, I felt that my opening was not particularly strong as I found myself placing pieces randomly at the start of each game. The AI also seemed to capitalize on every mistake I made.
+
+### Identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+
+Players: One player controlling all the black circle pieces and one player controlling all the white circle pieces.
+
+Rules: Each player takes turns placing a circle piece representing their color on the board one at a time. 
+
+Objectives: A player wins by surrounding and capturing more of the opponent’s pieces and/or making your territory larger than that of your opponent.  
+
+Boundaries: Players may only place pieces on the board and on any unoccupied intersection point as long as it is not an illegal move.
+
+Procedures: A player may place a circle piece on the board, pass their turn, or resign.  
+
+Resources: The number of available spaces on the board that the players may place their pieces on.
+
+
 # Week 1
 
 ### What skills does a good game designer / developer need? Why?
