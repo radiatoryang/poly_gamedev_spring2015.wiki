@@ -17,7 +17,7 @@ In another play through, I formed eyes to keep my pieces alive and tried to cont
 * **Objectives** - Capture and/or surround opponent stones to get a larger total area/territory.
 * **Boundaries** - The board itself, with only placable positions being unoccupied crosshairs of the 9x9 grid.
 * **Procedures** - A turn consists either placing a stone on the board, resigning from the game, or passing the turn.
-* **Resources** - (Strategy) Players can form eyes with pieces to keep group alive.
+* **Resources** - The unoccupied crosshairs available on the board that can legally contain the player's stones (Abundant resource that grows scarce but is useful). Players can form eyes with pieces to keep group alive. (Strategy is scarce/difficult to implement, but useful).
 
 # Week 1: The Role of The Game Designer
 ### What skills does a good game designer / developer need? Why? 
