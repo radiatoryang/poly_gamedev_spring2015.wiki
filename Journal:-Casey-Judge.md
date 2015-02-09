@@ -1,7 +1,16 @@
 # Journal
 
 ## Week 2
-####
+#### Is Go a simple game, or a complex game? why?
+I would consider Go a simple-looking game with extremely complex rules for play. Initially, the game looks something like a game of reversi, with a square board made up of square spaces for pieces to be placed, and only black/white tile pieces, where each player is designated one of the colors. But when one starts trying to figure out the rules, there are many different, strange rules put in place for what moves can and cannot be done on the board space. The concept of capturing, especially at the edges, is quite strange, and the double pass rule to end the game is one of the strangest ways to end a game I've ever seen.
+
+
+#### Did you win against the AI? if you didn't, why?
+Of course not. "Go" is an infuriatingly difficult game, and after about 15 tries (most of which on the easy, 5x5 board) I still couldn't manage to capture a single white piece. The game is surprisingly complex and the means of winning/ending the game is unlike anything I've ever experienced before in a board game. Additionally, the AI player took an annoyingly long time to take its turn every time, making me even angrier at the game than I already was.
+
+
+#### Identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+There are 2 players in the game, each assigned to either black or white. A rule is that two resigns in a row means the game is over. Objective is to capture the most pieces before 2 resigns in a row occur. Boundaries of the game are the designated (in this case, 9x9) board space. The players alternate taking turns, until both players resign in a row. "Go" has many guides on how to play, some of them more complex than the game itself.
 
 ## Week 1
 #### What skills does a good game designer / developer need? Why?
