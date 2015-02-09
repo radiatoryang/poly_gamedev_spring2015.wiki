@@ -1,3 +1,20 @@
+## Week 2
+Is Go a simple game, or a complex game? Why?
+- At first glance, Go seems like an extremely simple game.  There are very few rules, and all of them are simple and easy to understand.  In addition, the procedure is straight forward and the objective is clear from the onset.  However, once you start playing, you quickly realize that this game is all about strategy.  There are many ways to set up traps to lure opponents in, and only a few ways to escape once trapped.  It takes a skilled player to set up a deceptive trap, and it takes another skilled player to get out of one.  It is also a necessity to be able to see many plays ahead in order to be successful in trapping/escaping, and ultimately at winning.  It also has not been “solved” yet.  It really does take minutes to learn, but a lifetime to master!
+
+Did you win against the AI? If you didn't, why?
+- I lost my first game against the AI because I wasn't thinking far enough ahead and I was too aggressive, while the AI played his pieces in seemingly “random” spots.  It turned out that the positions weren't so random and I lost about 25 pieces, and the game, in one turn, because he was outplaying me.  I fell right into the traps (ugh the ladder) that the lessons said to avoid without even realizing what was going on.  I was able to just barely win the second game, as I was able to realize that being over aggressive just gets you in traps.  Also, I was able to do the Crane in the Nest against the AI, which really felt rewarding, as the tutorial said it would.
+
+Identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+- Players: There are two players.  It is possible to do human vs. human, human vs. AI, and AI vs. AI.
+- Rules: Players may not play such that the end result of their turn leaves the board in the same position of two moves earlier.  This rule prevents the game from going on for eternity, ensuring that there will be a clear winner at some point, and indirectly enforcing a time boundary.
+- Objectives: The objective is to surround a larger area of the playing field than your opponent by the end of the game, when no valid moves are left or when one player resigns. 
+- Boundaries: Players may only place pieces on the intersections of the vertical and horizontal lines on the board, once per turn, and only in places where they do not commit suicide or produce the same board position (Ko).
+- Procedures: Each turn, the player must place a stone at a valid location on the board or pass their turn by sacrificing one of their prisoners.
+- Resources: The available intersections (spaces) players can play on.
+
+------------------------------------------------------------------------------------------------------------------
+
 ## Week 1
 
 What skills does a good game designer / developer need? Why?
