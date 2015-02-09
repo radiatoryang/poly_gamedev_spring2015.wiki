@@ -1,5 +1,8 @@
 # Journal
 
+## Week 2
+####
+
 ## Week 1
 #### What skills does a good game designer / developer need? Why?
 In addition to the abilities required to build a game (digitally/physically), a good game designer should have the ability to create, to think forward, and to adapt. Designers must be able to create new game components based on the people they are making the game for, and then they must be able to build upon existing ideas with pieces that strengthen the overall game.
