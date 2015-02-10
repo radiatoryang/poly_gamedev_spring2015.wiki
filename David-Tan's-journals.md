@@ -15,7 +15,7 @@ I lost quite a few times and had one draw. Even though it is a 0th level AI, it'
 
 * Players : 2 players, one plays black and one plays white
 * Rules : You cannot suicide your units unless it can capture a piece with the move to prevent it from dying
-* Objectives: To get as much points as possible
+* Objectives: To get as much points as possible by the time both players have passed or no more legal move can be made
 * Boundaries : The board's intersections are the only place to put the pieces
-* Procedures: Players can place stones on the board or surround empty intersections to have that territory or surround enemy pieces to capture prisoners
+* Procedures: Players alternate turns placing only one of their pieces on the intersection of the board, removing any pieces that they have captured through the placement of their piece on that turn
 * Resources : The board, the black and white pieces
