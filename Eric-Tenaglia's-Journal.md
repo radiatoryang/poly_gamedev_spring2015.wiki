@@ -1,4 +1,4 @@
-## **WEEK 3**
+## **WEEK 2**
 
 1)  
 Go is a simple game. The rules are elegant in the sense that they are simple and solve many problems that many occur without creating any new ones. The game provides a few avenues that a player can choose. Players can actively try to take opponents pieces, block opposing areas or create traps and areas in which to claim larger, or smaller pieces of territory.Planning ahead is a needed skill and randomly placing pieces will lead to a lose, or a miracle.The interesting part about Go isn't really the game rules in it of itself, but the complex strategies that emerge from the game itself.
