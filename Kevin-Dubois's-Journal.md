@@ -1,3 +1,18 @@
+# Week 2 - _GO_
+
+### is Go a simple game, or a complex game? why?
+Go is a simple game in the sense that there are very few explicit rules governing gameplay: two players take turns placing their respective pieces on intersections of a crossboard, and the goal of the game is to surround the other player's pieces in order to eliminate them. Of course, there are other smaller rules to keep in mind, such as the fact that you cannot place your piece in an area already surrounded by your opponent's pieces, among other smaller rules keeping the game in check. In this sense, it is a very simple game. As the game progresses, though, the number of possible moves and outcomes grow exponentially, and more and more things must be considered.
+
+### did you win against the AI? if you didn't, why?
+I did not win against the AI. It's too good! But seriously, I didn't win because I am inexperienced at the game and did not have a firm grasp of how to plan out my future moves. I kind just just thought in the moment as opposed to thinking ahead, and simply placed my pieces to stop the AI from advancing. This did not prove to be effective, though, because the AI was many steps ahead of me and knew where to place its pieces more effectively. This ended up forcing me to play on the defensive, and ultimately I was unable to catch up.
+
+### Formal elements in GO:
+**Players:** Two people playing on opposing sides.
+**Rules:** One side's must fully surround the opposing side's pieces in order to remove it from the game space.
+**Objectives:** Score more points than your opposing player by taking out more of his pieces than he takes out yours.
+**Boundaries:** The 9x9 grid, or however large the grid you choose to play is.
+**Procedures:** Your turn ends once you place a single piece on the playing board.
+**Resources:** Playing pieces (black/white).
 
 ***
 
