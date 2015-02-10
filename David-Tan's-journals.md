@@ -13,9 +13,9 @@ I would argue Go is a simple game. This is because the rules of the game are eas
 
 I lost quite a few times and had one draw. Even though it is a 0th level AI, it's probably been built to fight 30 Kyu players when I am barely 38th Kyu by the tutorial standards. It seems to be able to think ahead of where to go on the board so that late game, it would have surrounded most of my pieces if not all of them. Usually, it also passes when it knows it has won and I have no moves that would lead me to regain points.
 
--Players : 2 players, one plays black and one plays white
--Rules : You cannot suicide your units unless it can capture a piece with the move to prevent it from dying
--Objectives: To get as much points as possible
--Boundaries : The board's intersections are the only place to put the pieces
--Procedures: Players can place stones on the board or surround empty intersections to have that territory or surround enemy pieces to capture prisoners
--Resources : The board, the black and white pieces
+* Players : 2 players, one plays black and one plays white
+* Rules : You cannot suicide your units unless it can capture a piece with the move to prevent it from dying
+* Objectives: To get as much points as possible
+* Boundaries : The board's intersections are the only place to put the pieces
+* Procedures: Players can place stones on the board or surround empty intersections to have that territory or surround enemy pieces to capture prisoners
+* Resources : The board, the black and white pieces
