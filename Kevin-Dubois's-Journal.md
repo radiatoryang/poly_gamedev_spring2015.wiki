@@ -1,3 +1,5 @@
+***
+
 # Week 2 - _GO_
 
 ### is Go a simple game, or a complex game? why?
