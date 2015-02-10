@@ -10,12 +10,17 @@ I did not win against the AI on my first tries or any consecutive tries after. E
 
 ### Formal Elements of Go
 ***
-Players: The players of Go are two players willing to play. In my case I am one of the players and another person would be my opponent, but this time it was a computer AI.
-Rules: The two players take turns placing their piece on the board one at a time
-Objectives: Be the player to have the largest "territory."
-Boundaries: According to the book, the "magic circle" would be pertaining to the board itself.
-Procedures: The player can place a stone anywhere on the board as long as it is on the intersection.
-Resources: The resources of this are the black and white stones and the limited territory, board, that those stones will be occupying.
+**Players:** The players of Go are two players willing to play. In my case I am one of the players and another person would be my opponent, but this time it was a computer AI.  
+
+**Rules:** The two players take turns placing their piece on the board one at a time  
+
+**Objectives:** Be the player to have the largest "territory."  
+
+**Boundaries:** According to the book, the "magic circle" would be pertaining to the board itself.  
+
+**Procedures:** The player can place a stone anywhere on the board as long as it is on the intersection.  
+
+**Resources:** The resources of this are the black and white stones and the limited territory, board, that those stones will be occupying.
 
 ***
 ***
