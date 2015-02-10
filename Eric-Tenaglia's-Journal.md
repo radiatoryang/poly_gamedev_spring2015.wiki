@@ -1,3 +1,24 @@
+is Go a simple game, or a complex game? why?
+did you win against the AI? if you didn't, why?
+identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
+
+## **WEEK 3**
+
+1)  
+Go is a simple game. The rules are elegant in the sense that they are simple and solve many problems that many occur without creating any new ones. The game provides a few avenues that a player can choose. Players can actively try to take opponents pieces, block opposing areas or create traps and areas in which to claim larger, or smaller pieces of territory.Planning ahead is a needed skill and randomly placing pieces will lead to a lose, or a miracle.The interesting part about Go isn't really the game rules in it of itself, but the complex strategies that emerge from the game itself.
+  
+2)  
+For the first couple times I didn't win. Which is to be expected at my first couple attempts (and it being 2 am Sunday morning after finishing my animation homework), even against the AI at a low level. On my next attempt, I decided to be really serious, planning as far ahead as i could, making traps and blocking while not simply being aggressive.After sitting there for a long time, I won. The reasons why I lost was definitely because of lack of planning and playing way too aggressively.
+  
+3)  
+Players: 2 players, 1 player & 1 AI
+Rules: Once a stone is placed, you can't move it, unless removed due to it being surrounded
+Objectives: Claim the most territory
+Boundaries: Limited to only specific places on a grid with a board of certain size
+Procedure: Player must place a stone at a valid location each turn. They can also pass or resign.
+Resources: The amount of spaces on the board that a player can play on.
+
+## **WEEK 1**
 1)
 Good game developers need experience at looking through the eyes of the players. They need to focus on gameplay and not get hung up on secondary things such as story or looks. While passion and inspiration help in the process, designers should be willing to listen to feedback and communicate effectively, whether its to game testers or to his/her team. creativity can go a long way in coming up with mechanics and ideas, and lead to interesting outcomes. The ability to overcome hurtles that may appear is also an important ability, and not simply flounder. A good design process will surely help.
 
