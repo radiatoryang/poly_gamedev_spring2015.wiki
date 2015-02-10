@@ -1,3 +1,24 @@
+# **WEEK 2**
+
+### Is GO a simple game or a complex game? Why?
+***
+Go on the surface seems to be a simple game, but in reality its quite a complex game. I can compare it something like chess or checkers. It has a simple objective and set of standardize rules to follow just like in chess or checkers. However, learning the basics is what makes it simple. Applying what you learned is the complex part. The learning curve is quite a steep one, or at least for me it is. Surround the enemy piece, seems simple at first until I tried it against the AI. Going in without a strategy is usually how I start games to get a feel of the game. However, that brought upon rather a pathetic defeat. Go is a game, once again like checkers and chess, that mask its strategic and difficulty with its simplistic ideas.
+
+### Did you win against the AI? If you didn't, why?
+***
+I did not win against the AI on my first tries or any consecutive tries after. Even though the AI is at its weakest, applying the things I learned from the tutorials only made me fall victim to the enemy. Not only did I lose sight of the full battle, I slowly began to allow the enemy increase its gap from letting get "atari." Against an AI that can pinpoint and notice appropriate moves, I as a player who is barely able to notice certain attack patterns becomes at a great disadvantage. For the most part I feel that every time I tried to surround the AI's pieces, it tends somewhere else for a turn. That specific turn will end up somehow impede my grand scheme of surrounding a bunch of pieces. While I am trying to find a new way around, the AI will find a way to remove one of my pieces and then prevent a good movement for that turn. Basically it all comes down to me being a beginner and that I fail to see many good opportunities and conversely I fail to see traps set up against me.
+
+### Formal Elements of Go
+***
+Players: The players of Go are two players willing to play. In my case I am one of the players and another person would be my opponent, but this time it was a computer AI.
+Rules: The two players take turns placing their piece on the board one at a time
+Objectives: Be the player to have the largest "territory."
+Boundaries: According to the book, the "magic circle" would be pertaining to the board itself.
+Procedures: The player can place a stone anywhere on the board as long as it is on the intersection.
+Resources: The resources of this are the black and white stones and the limited territory, board, that those stones will be occupying.
+
+***
+***
 # **WEEK 1**
 
 ### What skills does a good game designer / developer need? Why?
