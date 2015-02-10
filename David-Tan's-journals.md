@@ -6,3 +6,16 @@ One skill needed to be a good game designer is to be open-minded. In the text, "
 Jenga is a game of survival, using blocks from the lower levels of the tower to build upwards, making sure not to topple it.  One skill these developers had was creativity. The set of Jenga consists of a set number of wooden blocks of the same shape. That's it really. You wouldn't expect you could make a game from wooden blocks but it turns out that it works quite well.  They definitely were also open-minded. Because it's just wooden blocks and nothing else, modifications to the game can come quite simply.  There seems to exist versions where you would drink while playing the game, in an attempt to make the game challenging as well as more fun for the players.
 
 > ROBERT: Can't any game be modded to add drinking though? Be more specific for Jenga... I believe many Jenga drinking game mods usually center around writing tasks on the blocks, and actually modifying the pieces themselves.
+
+#Week 2
+
+I would argue Go is a simple game. This is because the rules of the game are easy to understand, such as to capture enemies, surround all adjacent sides of the enemy, or to stop the game from going into a stalemate, you cannot play on a captured territory immediately and you cannot suicide by going into automatic capture territories. To win, you get as much points as possible. None of these mechanics really make the game complex because they're straight forward. It is the strategies that people come up with to win the game that some would argue makes the game complex.
+
+I lost quite a few times and had one draw. Even though it is a 0th level AI, it's probably been built to fight 30 Kyu players when I am barely 38th Kyu by the tutorial standards. It seems to be able to think ahead of where to go on the board so that late game, it would have surrounded most of my pieces if not all of them. Usually, it also passes when it knows it has won and I have no moves that would lead me to regain points.
+
+Players : 2 players, one plays black and one plays white
+Rules : You cannot suicide your units unless it can capture a piece with the move to prevent it from dying
+Objectives: To get as much points as possible
+Boundaries : The board's intersections are the only place to put the pieces
+Procedures: Players place one stone on the board during their turn and remove appropriate ones that are captured, and alternate their turns
+Resources : The board, the black and white pieces
