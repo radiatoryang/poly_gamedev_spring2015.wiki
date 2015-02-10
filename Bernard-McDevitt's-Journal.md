@@ -12,7 +12,7 @@ Go immediately struck me as an extremely complex, and deep game. Although the mo
 
 Go's formal elements are relatively simple, like the game:
 
-Players - 1 Player controls 1 stones of 1 color
+Players - 1 Player controls stones of 1 color
 
 Rules - You cannot play a stone inside of an already-surrounded area, unless it will result in breaking that wall
 
