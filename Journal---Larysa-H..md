@@ -6,3 +6,11 @@ Iteration, or the ‘Playcentric Approach’, is the act of playtesting and prot
 Jungle Speed: A game of ‘Snap!’ gone to the extreme, inflicting frustration, focus and fun. Instead of slapping your hand onto a pile when a match is present one must grab a totem pole: why? Why a totem pole? Obviously there was some playtesting involved where users decided that grabbing a totem elicits the most fun and the most satisfaction. This game is very centric to its design: for that is what elicits the emotional response from the game. Every card design has at least one other (usually 4) design that it can be very easily mistaken for (but not too easily) this process must have taken a lot of prototyping and testing as there is no way to tell except through play which designs are too easy to tell apart and which are too hard.
 
 > ROBERT: keep in mind that it's totally possible to make games alone, you'll just end up making very different types of games vs. games as a group, but it's totally possible and many developers work alone like that. I mostly work alone, for example. But when we do work in groups, then yes, we should pull together as a team. Remember that Fullerton presents a fairly large-scale mainstream picture of games, and there are many people who make games outside of that mainstream.
+
+
+
+
+
+## **Week 2**
+
+Go is a very complex game with multiple strategies, but has very simple rules and guidelines to follow. This means that beginner Go players can still occasionally win at the start meaning that there still is an element of fun. I did win against the AI but i think mostly it was luck of where i put my first two pieces, and I still wasn’t completely sure what i was doing. The resources for Go requires a game board either 9x9 or for more advanced players 19x19. also you need pieces of two different variations so that you can tell the difference between your pieces and the pieces of the opposing players. The game board needs and grid with intersecting lines so you know where to place your piece.
