@@ -23,3 +23,5 @@ Boundaries - You must place stones on the intersections of the vertical and hori
 Procedures - Each turn, both players move once, if one player makes a capture that stone is removed
 
 Resources - Go uses black&white stones and boards of varying size
+
+> Good reflection... very impressed that you won against the AI, congrats.
