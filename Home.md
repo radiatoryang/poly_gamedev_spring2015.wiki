@@ -13,26 +13,22 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
-<!---
 ## WEEK 3
-
 read:
 - if you are unfamiliar with basketball, watch this explanation: https://www.youtube.com/watch?v=wYjp2zoqQrs
 - read "The Heresy of Zone Defense" by Dave Hickey http://thomascummins.com/the-heresy-of-zone-defense/
 - read "MDA: A Formal Approach to Game Design and Game Research" by Robin Hunicke et al http://www.cs.northwestern.edu/~hunicke/MDA.pdf 
 - NBA 1980, Dr. J's Up and Under https://www.youtube.com/watch?v=fr0vwEEbTf4
 
-watch:
-- attend *IN-PERSON* an NYU Athletics basketball game (Men or Women) on Friday or Sunday at the Coles center in Manhattan; tickets are free with your NYU ID
-- take a photo of the game from where you are sitting (a selfie, if you wish) and link to it in your journal
-- perhaps go with classmates or friends, make a night of it
-
 journal:
-- identify a Mechanic, Dynamic, and Aesthetic of basketball
-- Hickey argues the coaches in basketball don't really matter. Do you agree? What does the NYU coach do?
-- at the NYU game, track at least 1 player... how many shots did they take, and how many points did they score? what is their play style -- are they aggressive or passive? in your opinion, did they play well or not?
--->
+- based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
+- notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game. what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
 
+design homework:
+- finish the game project you begin in lab; make sure you have a set of rules written out, 2 pages maximum
+- I *highly* recommend meeting in-person before Tuesday, especially since you are all accessible to campus. Meeting in-person goes faster because none of you want to be there; if you "meet" on Skype, none of you will be focused and you will get nothing done. In-person meetings often go much faster.
+
+***
 ## WEEK 2
 play: "Go"
 - first, do lessons 1-16 at The Interactive Way to Go (http://playgo.to/iwtg/en/)
