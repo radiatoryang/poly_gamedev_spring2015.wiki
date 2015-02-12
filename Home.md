@@ -13,6 +13,7 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+![](http://static1.squarespace.com/static/50db2752e4b03955129366a6/t/52134580e4b030489dbfe88d/1376994689864/beautiful-untranslatable-words-3.png?format=500w)![](http://static1.squarespace.com/static/50db2752e4b03955129366a6/t/521346afe4b00cd5639c336d/1376994993210/beautiful-untranslatable-words-5.png?format=500w)![](http://static1.squarespace.com/static/50db2752e4b03955129366a6/t/521349c7e4b0a807b6560b7c/1376995785469/beautiful-untranslatable-words-8.png?format=500w)![](http://36.media.tumblr.com/58c838bd96a75083e19da7fa19cb1f69/tumblr_mo6huwrw3m1qc0yn6o1_500.jpg)
 ## WEEK 3
 read:
 - if you are unfamiliar with basketball, watch this explanation: https://www.youtube.com/watch?v=wYjp2zoqQrs
