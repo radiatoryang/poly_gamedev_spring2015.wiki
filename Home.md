@@ -23,10 +23,11 @@ read:
 
 journal:
 - based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
-- notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game. what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
+- notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
 
 design homework:
-- finish the game project you begin in lab; make sure you have a set of rules written out, 2 pages maximum
+- finish the game project you begin in lab; make sure you have a set of rules written out, 2 pages maximum, diagrams are okay if you think it explains the game better
+- format: (1) game title, names of designers; (2) # of players, materials, average game duration, (3) goals and outcomes for each player, (4) how to setup the game, (5) how to play the game and recognize when the game ends
 - I *highly* recommend meeting in-person before Tuesday, especially since you are all accessible to campus. Meeting in-person goes faster because none of you want to be there; if you "meet" on Skype, none of you will be focused and you will get nothing done. In-person meetings often go much faster.
 
 ***
