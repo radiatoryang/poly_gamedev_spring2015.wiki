@@ -15,6 +15,8 @@ On one play through, I resigned after the AI separated my pieces, driving one gr
 * **Procedures** - A turn consists either placing a stone on the board, resigning from the game, or passing the turn.
 * **Resources** - The unoccupied intersections available on the board that can legally contain the player's stones (Abundant resource that grows scarce but is useful).
 
+> Good analysis of your losses in Go, and I like your use of "snapback."
+
 # Week 1: The Role of The Game Designer
 ### What skills does a good game designer / developer need? Why? 
 
