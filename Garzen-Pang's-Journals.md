@@ -22,6 +22,7 @@ Procedures: A player may place a circle piece on the board, pass their turn, or 
 
 Resources: The number of available spaces on the board that the players may place their pieces on.
 
+> Good analysis and incorporation of material from the lecture, and good reflection on how the opening of Go is crucial yet beginners have no idea of how to structure their opening.
 
 # Week 1
 
