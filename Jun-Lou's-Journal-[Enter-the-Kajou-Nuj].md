@@ -8,6 +8,8 @@ Go on the surface seems to be a simple game, but in reality its quite a complex 
 ***
 I did not win against the AI on my first tries or any consecutive tries after. Even though the AI is at its weakest, applying the things I learned from the tutorials only made me fall victim to the enemy. Not only did I lose sight of the full battle, I slowly began to allow the enemy increase its gap from letting get "atari." Against an AI that can pinpoint and notice appropriate moves, I as a player who is barely able to notice certain attack patterns becomes at a great disadvantage. For the most part I feel that every time I tried to surround the AI's pieces, it tends somewhere else for a turn. That specific turn will end up somehow impede my grand scheme of surrounding a bunch of pieces. While I am trying to find a new way around, the AI will find a way to remove one of my pieces and then prevent a good movement for that turn. Basically it all comes down to me being a beginner and that I fail to see many good opportunities and conversely I fail to see traps set up against me.
 
+> Good reflection and analysis. Keep in mind that most people would say checkers is several magnitudes less complex than Go... they wouldn't even put them in the same category even though both games are played with stones on a grid. Which is interesting.
+
 ### Formal Elements of Go
 ***
 **Players:** The players of Go are two players willing to play. In my case I am one of the players and another person would be my opponent, but this time it was a computer AI.  
