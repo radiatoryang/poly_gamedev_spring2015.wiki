@@ -13,6 +13,8 @@ Identify 1 example of each formal element in Go: Players, Rules, Objectives, Bou
 - Procedures: Each turn, the player must place a stone at a valid location on the board or pass their turn by sacrificing one of their prisoners.
 - Resources: The available intersections (spaces) players can play on.
 
+> Good reflection, and very impressive performance against the AI. Yes, the Ladder is a very common trap deployed against beginners, I'm glad you learned to see through it.
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Week 1
