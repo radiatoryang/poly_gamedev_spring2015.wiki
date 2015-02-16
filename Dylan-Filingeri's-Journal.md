@@ -10,6 +10,8 @@ Boundaries: The "magic circle" would be the game board.
 Procedures: Placing a tile anywhere on the board, and making sure the tile is placed on an intersection.
 Resources: Territory/spaces on the game board, since they are a limited resource and valued in the game.
 
+> Good analysis of outcomes... uh, it looks like you didn't quite finish your response and broke off with "this creates..."
+
 WEEK 1
 I think that a game designer needs to be creative and have good ideas. However, knowing what to do with those ideas and being able to flesh them out is just as important, if not more important. Peter Molyneux says that ideas usually come to him as fully formed ideas, and then he "roll[s] this idea out to a small team of people who flesh the idea out and then talk through the areas of design" (22). I think that being able to tell a good story in the context of a game is also extremely important. Some of the most memorable games that I've played throughout my life have always been so due to their immersive story. 
 
