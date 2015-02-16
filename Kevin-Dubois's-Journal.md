@@ -16,6 +16,8 @@ I did not win against the AI. It's too good! But seriously, I didn't win because
 * **Procedures:** Your turn ends once you place a single piece on the playing board.
 * **Resources:** Playing pieces (black/white).
 
+> Good reflection and analysis... planning is very important in Go. I wish you tried a round of Go where you plan ahead more, and see where that strategy takes you!
+
 ***
 
 # Week 1 - _The Role of the Game Designer_ reading
