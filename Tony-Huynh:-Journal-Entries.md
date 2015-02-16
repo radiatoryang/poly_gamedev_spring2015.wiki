@@ -28,6 +28,8 @@ A player may place a stone on a valid unoccupied intersection, pass their turn, 
 **Resources:**
 The number of available intersections to place pieces. 
 
+> Good analysis and reflection. Some would say that playing on a 5x5 is actually harder in some sense, because there's very little room for mistakes and picking yourself back up. Good observation about "eyes".
+
 ***
 
 # Week 1
