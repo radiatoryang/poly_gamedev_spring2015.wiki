@@ -12,6 +12,8 @@ Of course not. "Go" is an infuriatingly difficult game, and after about 15 tries
 #### Identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
 There are 2 players in the game, each assigned to either black or white. A rule is that two resigns in a row means the game is over. Objective is to capture the most pieces before 2 resigns in a row occur. Boundaries of the game are the designated (in this case, 9x9) board space. The players alternate taking turns, until both players resign in a row. "Go" has many guides on how to play, some of them more complex than the game itself.
 
+> The 5x5 board is probably too small, and ironically harder to beat the AI on, because you have less wiggle room and one mistake will cost you the entire game. You should've played on a 9x9, which is the standard beginner board. Also, the "double pass" outcome is standard in games like checkers and chess... if both players decline to play, then how can you play a game?
+
 ## Week 1
 #### What skills does a good game designer / developer need? Why?
 In addition to the abilities required to build a game (digitally/physically), a good game designer should have the ability to create, to think forward, and to adapt. Designers must be able to create new game components based on the people they are making the game for, and then they must be able to build upon existing ideas with pieces that strengthen the overall game.
