@@ -19,3 +19,5 @@ I lost quite a few times and had one draw. Even though it is a 0th level AI, it'
 * Boundaries : The board's intersections are the only place to put the pieces
 * Procedures: Players alternate turns placing only one of their pieces on the intersection of the board, removing any pieces that they have captured through the placement of their piece on that turn
 * Resources : The board, the black and white pieces
+
+> Good observations on the Go AI. Your argument about Go being simple is somewhat persuasive, but a counter-argument might look like this -- strategies are not invented, they are discovered as part of the universe of Go, those strategies are like "science" or "natural laws"... so you could say the complex strategies are inherent inside the game of Go.
