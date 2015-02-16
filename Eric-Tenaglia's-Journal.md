@@ -14,6 +14,8 @@ Boundaries: Limited to only specific places on a grid with a board of certain si
 Procedure: Player must place a stone at a valid location each turn. They can also pass or resign.
 Resources: The amount of spaces on the board that a player can play on.
 
+> Good analysis, very impressive that you won. The counter-argument against Go being simple would be something like: Go strategies are "discovered" like natural laws in science, therefore the complexity is inherent in the game of Go itself, and skilled players merely bring out that quality of Go.
+
 ## **WEEK 1**
 1)
 Good game developers need experience at looking through the eyes of the players. They need to focus on gameplay and not get hung up on secondary things such as story or looks. While passion and inspiration help in the process, designers should be willing to listen to feedback and communicate effectively, whether its to game testers or to his/her team. creativity can go a long way in coming up with mechanics and ideas, and lead to interesting outcomes. The ability to overcome hurtles that may appear is also an important ability, and not simply flounder. A good design process will surely help.
