@@ -11,7 +11,7 @@ I didn’t win against the AI, not at all, not even the simplest level. As I men
 5.Procedures: Players take turns, placing black and white stones on board.  Attempt to surround a stone or the territory of the same color stones by blocking its sides. Remove the stones if they are completely in trap. Connect your separated stones by removing opponent’s stone. Continue placing stones until either side dominate the board with his color stones.  
 6.Resources: the total stones you have remaining.  
 
-
+> Good reflection, but remember that the goal of Go is *NOT* to capture stones. The goal of Go is to get the most points, which you more commonly acquire by controlling territory at the end of the game.
 
 # WEEK 1 JOURNAL: Chapter 1 of "Game Design Workshop"
 **What skills does a good game designer / developer need? Why?**  
