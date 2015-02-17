@@ -1,3 +1,13 @@
+## **WEEK 3**
+
+1)  
+
+Hickey thinks that the game has clearly evolved since its conception. As it became more wide spread, basketball became more standardized in aspects such as the team sizes and court size, which are considered the mechanics of the game. Dribbling, shooting, passing also make up the mechanics and together made up the basic set of rules for the game. However, when players play in certain ways, it brings forth some exploits in these rules that may or more not be good for the game. This would be the dynamics to him. For example the rules originally had nothing to do with shot clocks, and certain defense styles, but when played, these behaviors emerged. The emergence of these behaviors negatively effected the aesthetics of the game, and basically made a boring game. As for the aesthetics, he feels that the game is physically expressing and makes players interact. He also feels joy from the game, which is an emotional response and a resulting aesthetic.
+
+2)  
+
+Going back to Hickey, he expresses his enjoyment when he sees an action that takes a high feat of skill and will, yet is also within the rules while seemingly pushing the border. To an extent he certainly is correct. Seeing an amazing feat of strength or acrobatic ability is surely shocking and awe-inspiring. But, at the same time, if you apply the basic logic to some other game, such as chess, go, or any highly thought out strategy game, it may not be as fun to watch such a move. Yet, fun is also a matter of perspective. To one person, fun may be watching a strategic and long term game build up and then end, while thinking basketball is boring, while another may like both, and yet another likes neither and instead wants to play bejeweled. For people who like the skill and physical activities of things, they might like basketball. For someone who likes psychology and espionage, or just has no clue whats going on and is watching the village burn around them but enjoys social games, they may enjoy werewolf.
+
 ## **WEEK 2**
 
 1)  
