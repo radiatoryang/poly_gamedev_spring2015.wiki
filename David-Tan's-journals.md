@@ -21,3 +21,19 @@ I lost quite a few times and had one draw. Even though it is a 0th level AI, it'
 * Resources : The board, the black and white pieces
 
 > Good observations on the Go AI. Your argument about Go being simple is somewhat persuasive, but a counter-argument might look like this -- strategies are not invented, they are discovered as part of the universe of Go, those strategies are like "science" or "natural laws"... so you could say the complex strategies are inherent inside the game of Go.
+
+#Week 3
+
+In reading Hickey's article, he argues that the basketball's:
+
+Mechanics are dribbling, passing, shooting, and defending another player.
+
+Dynamics are the plays that come out of the rules of the game such as the Julius Erving play that he is so fond of at the beginning of the article. "The rules, made by people who couldn’t begin to imagine Erving’s play, made it possible" ( paragraph 4 ). There are also the fact that the fears that came from rules would lead to certain advantages but in the end, does not as you can create strategies within the rules to counter them. The rule to block one person at all times would give advantage to the more athletic players if people didn't come up with the strategy to switch who they choose to defend.
+
+Aethestics are the marvels, joy, and intrigue at how the rules lead to all these dynamics, plays and strategies. Even he stated himself in the previous quote that the creator, James Naismith, couldn't have even begun to imagine the play that Erving, using the bare rules that slowly became them modern day basketball. Even the basic rules that Hickey posts show that Naismith couldn't quite seen that far ahead to see what basketball would become, a deliquent sport to a major league sport. 
+
+A game is only fun to watch when the current losing people have a chance or dynamics that people come up with that are within the rules. I don't think anybody likes seeing the current losing people lose even further. I don't think that would be fun to watch, more so it would be painful. In the MDA, to make something fun, you need to evoke that aesthetic through the dynamics and mechanics. Basketball evokes joy and marvel for our article writer Hickey, especially when they make plays that are within the rules.
+
+As the MDA article states, one game that's a bit unfun according to their procedure is Monopoly. You're only going to see winning players get more powerful and losing players lose as well as lose any motivation to go on once they know there's no chance. Even though that's reality, I don't believe that's fun to watch just like stated earlier. Nobody likes seeing the losing people lose even more, or even find it fun to watch.
+
+Basketball will be fun to watch according to the MDA following the idealogy that I stated earlier. Hickey expressed a lot of joy when Erving made his play, assuming joy is one of the emotions made when something is fun to watch. I would think Werewolf falls into this category as well since there is a chance for the villagers to catch the werewolves. In our game, we had werewolves fall every two rounds or so, leading the villagers to maintain majority of the village and eventually win the game. Of course, this is without mentioning the psychological debates that are interesting to watch, especially if you know which role is who.
