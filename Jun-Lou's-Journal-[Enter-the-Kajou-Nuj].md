@@ -1,3 +1,15 @@
+# **WEEK 3**
+
+### based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
+***
+According to Hickey the Mechanics of basketball are all the basics of basketball. This encompasses basics such as dribbling, shooting, 5 team members, court size, the basket, and etc. These are the concrete rules that the players listen to play the game. The dynamics of the game are all related to the variations of the sport itself. This comes in the form of educational basketball programs, coaches to teach various styles, and strategies. This in a sense creates in a sense the appeal of the game. As such the aesthetic of the game comes from the interesting and various of play styles and situations the players are in. As an audience we become quite enticed by the teamwork and desire to win. The fans feel that intangible feeling and get riled up and in return produce mental support and morale for the players. This cycle becomes appealing when more and more people become part of the "flow" of the game.
+
+### notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
+***
+
+What makes a game fun to watch? That honestly depends on the person as many different individuals have different taste. Not only that there are many aspects to what makes a game fun to watch in general. However there are many elements that are similar that make people become more interested and "hype" for a game. A game must be able to create a feeling of tension and uncertainty. Just like a movie, knowing the ending is downright less satisfying than finding out the end yourself. In games that feeling of tension and uncertainty preys on our curiosity and need to be satiated of it. While this aspects in a way fall under uncertainty/unpredictability, creativity and flexibility is what else that drags in an audience. "The rules, made by people who couldn’t begin to imagine Erving’s play, made it possible." When people manage to create these new creative plays within the pretext of the game adds another joy to watching. On the other end of the spectrum games that are not particularly fun are games usually associated with slow paced and aesthetically looks slow. Most people would find a game like chess boring and yet some do find it fun. The more "intellectual" kind of games or more often look down upon as boring compare to physical sports or video games. I personally like being an observer. As such most games are quite interesting and fun to watch. However, my mood, knowledge of the game, and taste plays a part in it being "fun" to watch. I find basketball fun to watch on occasion. A game like werewolf would be great to watch as it feeds into my enjoyment of psychological warfare. 
+
+
 # **WEEK 2**
 
 ### Is GO a simple game or a complex game? Why?
