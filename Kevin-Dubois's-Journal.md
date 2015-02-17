@@ -1,3 +1,5 @@
+***
+
 # Week 3 - Basketball and MDA
 
 ### based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
