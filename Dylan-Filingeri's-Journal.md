@@ -1,4 +1,4 @@
-WEEK 3
+**WEEK 3**
 
 MDA of Basketball based on Hickey:
 
@@ -20,7 +20,7 @@ In my opinion, basketball is fun to watch since I used to play it and I understa
 
 Werewolf is more fun to watch if you know who the werewolf's are, who the detective is, etc. This way you have information that the players don't have, and it may be fun to watch them struggle to find out the information that you already know. Game shows tend to do this a lot. Although, sometimes it can be just as fun to be without the information and try to figure it out just as the players are, such as with Jeopardy. 
 
-WEEK 2
+**WEEK 2**
 Go appears to be a simple game on the surface. The rules are simple, as there are only a limited number of operational rules. The procedures, or "the actions or methods of play allowed by the rules", are simple as they mostly just involve placing a tile anywhere on the board. Finally, the materials are simple as they only consist of two different types of game pieces (black and white), and a game board which is just a grid. However, looking beyond the surface, Go is a deceivingly complex game. This is due to the fact that there is a lot of strategy that can go into playing the game, and to be good at the game you need to be able to think many turns ahead of your current one.
 
 The outcome, which was both "measurable and unequal", was that I lost both games against the AI. This was because I didn't really have any strategy and I was just randomly placing my pieces on the board. The AI is always moving its pieces with a strategy in mind, so it's going to win every time, unless I get lucky or use a strategy of my own. This creates an added layer of depth for an experienced player, who knows strategies, vs. a new player, who doesn't know any strategies.
@@ -34,7 +34,7 @@ Resources: Territory/spaces on the game board, since they are a limited resource
 
 > Good analysis of outcomes... uh, it looks like you didn't quite finish your response and broke off with "this creates..."
 
-WEEK 1
+**WEEK 1**
 I think that a game designer needs to be creative and have good ideas. However, knowing what to do with those ideas and being able to flesh them out is just as important, if not more important. Peter Molyneux says that ideas usually come to him as fully formed ideas, and then he "roll[s] this idea out to a small team of people who flesh the idea out and then talk through the areas of design" (22). I think that being able to tell a good story in the context of a game is also extremely important. Some of the most memorable games that I've played throughout my life have always been so due to their immersive story. 
 
 Iteration means that you're constantly testing and evaluating your game throughout the entire process of making your game, and then "improving upon the gameplay or features" each time "until the player experience meets your criteria" (14). There is a flow chart for iteration that tells you to generate ideas, formalize ideas, test ideas, evaluate results, and then repeat the process for as many times until you meet your goal of the desired player experience.
