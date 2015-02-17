@@ -1,5 +1,13 @@
 # Journal
 
+## Week 3
+#### What does Hickey argue are the Mechanics, Dynamics, and Aesthetics of basketball?
+
+
+#### Notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
+
+
+
 ## Week 2
 #### Is Go a simple game, or a complex game? why?
 I would consider Go a simple-looking game with extremely complex rules for play. Initially, the game looks something like a game of reversi, with a square board made up of square spaces for pieces to be placed, and only black/white tile pieces, where each player is designated one of the colors. But when one starts trying to figure out the rules, there are many different, strange rules put in place for what moves can and cannot be done on the board space. The concept of capturing, especially at the edges, is quite strange, and the double pass rule to end the game is one of the strangest ways to end a game I've ever seen.
