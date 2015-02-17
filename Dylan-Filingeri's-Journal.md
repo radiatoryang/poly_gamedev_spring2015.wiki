@@ -1,7 +1,23 @@
+WEEK 3
+MDA of Basketball based on Hickey
+Mechanics: Running, Jumping, Passing, Shooting, Defending
+Dynamics: Jumping in the air and avoiding another player at the baseline, all while staying in bounds and making the shot (Dr. J's play), passing the ball to an open player so they can have an open shot at the basket, getting fouled and shooting a free throw, etc. 
+Aesthetics: Liberation, Improvisation, Joy, Complexity, Governing, Fairness, Excitement, Teamwork
+
+A game that is fun to watch is one that is competitive, complex with a lot of moving parts yet simple to understand, has a lot of action, and has the potential to root for someone or a team. Hickey mentions how the "shot-clock rule" prevents the team from just "holding the ball and doing nothing with it." If a team could do that then the game would not be very exciting to watch. Having that rule makes the game more exciting and fast paced.
+
+A game being fun to watch / not fun to watch depends largely on the spectator and their interest in the game. It also depends on whether the spectator understands the game and its rules, along with if they can see what the players are doing. A game that wouldn't be fun to watch would be a game where you don't know what the players are doing. For example, watching a game of poker and not knowing what the cards the players have is less fun to watch than if you know what cards the players have. 
+
+For me, a game like soccer isn't fun to watch, which millions of people would say I'm wrong for thinking. I don’t like the sport of soccer itself or like playing it, I don't understand all of the rules, there isn’t much action and only a few points are scored throughout the whole game, and it seems to go on forever (up to 120 minutes). 
+
+In my opinion, basketball is fun to watch since I used to play it and I understand the game. It’s a fast paced game, with a lot of action that is entertaining to watch (someone dunking, making a hard shot, a good pass, someone flopping for a foul, etc.); it seems as if something is always happening. For other people they might find basketball to be boring if they don’t understand the game or the rules, or may just see 10 people running back and forth on a court for 48 minutes. 
+
+Werewolf is more fun to watch if you know who the werewolf's are, who the detective is, etc. This way you have information that the players don't have, and it may be fun to watch them struggle to find out the information that you already know. Game shows tend to do this a lot. Although, sometimes it can be just as fun to be without the information and try to figure it out just as the players are, such as with Jeopardy. 
+
 WEEK 2
 Go appears to be a simple game on the surface. The rules are simple, as there are only a limited number of operational rules. The procedures, or "the actions or methods of play allowed by the rules", are simple as they mostly just involve placing a tile anywhere on the board. Finally, the materials are simple as they only consist of two different types of game pieces (black and white), and a game board which is just a grid. However, looking beyond the surface, Go is a deceivingly complex game. This is due to the fact that there is a lot of strategy that can go into playing the game, and to be good at the game you need to be able to think many turns ahead of your current one.
 
-The outcome, which was both "measurable and unequal", was that I lost both games against the AI. This was because I didn't really have any strategy and I was just randomly placing my pieces on the board. The AI is always moving its pieces with a strategy in mind, so it's going to win every time, unless I get lucky or use a strategy of my own. This creates
+The outcome, which was both "measurable and unequal", was that I lost both games against the AI. This was because I didn't really have any strategy and I was just randomly placing my pieces on the board. The AI is always moving its pieces with a strategy in mind, so it's going to win every time, unless I get lucky or use a strategy of my own. This creates an added layer of depth for an experienced player, who knows strategies, vs. a new player, who doesn't know any strategies.
 
 Players: I was the player, playing against the AI.
 Rules: "Two players (black and white) take turns, placing one stone on the board at a time."
