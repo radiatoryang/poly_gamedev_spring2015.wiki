@@ -1,12 +1,14 @@
 WEEK 3
 
-MDA of Basketball based on Hickey
+MDA of Basketball based on Hickey:
 
 Mechanics: Running, Jumping, Passing, Shooting, Defending
 
 Dynamics: Jumping in the air and avoiding another player at the baseline, all while staying in bounds and making the shot (Dr. J's play), passing the ball to an open player so they can have an open shot at the basket, getting fouled and shooting a free throw, etc. 
 
 Aesthetics: Liberation, Improvisation, Joy, Complexity, Governing, Fairness, Excitement, Teamwork
+
+To quote the reading on MDA, "Each component of the MDA framework can be thought of as a lens or a view of the game - separate but casually linked." 
 
 A game that is fun to watch is one that is competitive, complex with a lot of moving parts yet simple to understand, has a lot of action, and has the potential to root for someone or a team. Hickey mentions how the "shot-clock rule" prevents the team from just "holding the ball and doing nothing with it." If a team could do that then the game would not be very exciting to watch. Having that rule makes the game more exciting and fast paced.
 
