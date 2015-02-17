@@ -2,10 +2,13 @@
 
 ## Week 3
 #### What does Hickey argue are the Mechanics, Dynamics, and Aesthetics of basketball?
+He argues that the mechanics of basketball are the rules established early on in the game, such as the court size, ball, basket, basic rules. Shooting, dribbling, and 5 team members are additional mechanics of the game. The dynamics of basketball include the variations that basketball has acquired over time: coaches, "education" settings, basketball programs, basketball gyms. The aesthetics of basketball include teamwork, friendly competition, and the dream of the "pros" for children who grow up playing basketball.
 
 
 #### What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?
-Personally, I do not really enjoy watching basketball very much, but I can see how the ongoing competition in any basketball game can be fun for others to enjoy. I do rather like watching games like werewolf, especially when people I know are playing the game. I enjoy knowing more than any of the players in the game, and I like trying to guess what the outcome of each round will be, with the spectator knowledge I have when watching.
+Games are fun to watch because they're unpredictable, or because they involve high-energy or quick-paced situations.
+Games are NOT fun to watch when they involve repetitive movements, long or slow turns, or built-in predictability.
+Personally, I do not enjoy watching basketball very much, but I can see how the ongoing competition in any basketball game can be fun for others to enjoy. I do rather like watching games like werewolf, especially when people I know are playing the game. I enjoy knowing more than any of the players in the game, and I like trying to guess what the outcome of each round will be, with the spectator knowledge I have when watching.
 
 
 ## Week 2
