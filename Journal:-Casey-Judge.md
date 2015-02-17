@@ -4,8 +4,8 @@
 #### What does Hickey argue are the Mechanics, Dynamics, and Aesthetics of basketball?
 
 
-#### Notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
-
+#### What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?
+Personally, I do not really enjoy watching basketball very much, but I can see how the ongoing competition in any basketball game can be fun for others to enjoy. I do rather like watching games like werewolf, especially when people I know are playing the game. I enjoy knowing more than any of the players in the game, and I like trying to guess what the outcome of each round will be, with the spectator knowledge I have when watching.
 
 
 ## Week 2
