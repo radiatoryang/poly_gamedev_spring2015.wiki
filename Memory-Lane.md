@@ -24,7 +24,7 @@ Game Setup and Rules
 
 6. Once the guesser has guessed and their turn is over, the roles are shifted clockwise
 
-7.The number of correctly guessed dies are the movement points of the guesser. They can spend the current level’s 
+7. The number of correctly guessed dies are the movement points of the guesser. They can spend the current level’s 
 
 number that their piece is on (Level 1) of movement points to move one step ahead.
 
