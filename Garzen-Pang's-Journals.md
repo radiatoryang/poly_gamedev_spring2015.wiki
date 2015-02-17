@@ -1,3 +1,14 @@
+# Week 3
+
+### Based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
+
+Based on the Hickey reading, the Mechanics of basketball (the base components of the game) are the size of the court, five player teams, the addition of a backboard “to discourage spectators from goal tending” (Hickey), presence of a large ball, passing, dribbling, and the goal needing to be both horizontal and elevated. The Dynamics (behavior of mechanics based on players and other mechanics) include the ten-second rule, the shot-clock rule, and the illegal-defense rule. The Aesthetics (emotional response) of basketball originated as a form of “physical expression” (Hickey) for the working class youth to divert them and provide them with intense physical activity. Over time, basketball has greatly evolved with the game being exciting for both the players and the spectators. The flow of the game can be seen as an art with the players displaying their intense competitive drive and their amazing athletic feats.
+
+### Notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... what makes a game fun to watch? which game is especially NOT fun to watch? are basketball and werewolf fun to watch, and why?
+
+A game is fun to watch when there is strategy and competition involved. The game is usually also both exciting and entertaining. However, it is important to note that this is mostly based on an individual’s perspective. For example, I do not believe that watching a game of Connect Four is particularly interesting. Elements of strategy are involved in the game and there can be two very competitive players who are both very passionate about winning. However, my issue is that Connect Four has a lower skill ceiling compared to a game such as basketball and lacks the strategy, teamwork, exciting miracle plays (buzzer beaters), and variance. Another reason I believe that basketball is fun to watch is because of the athleticism required to play at a professional level. Not many people are able to attain this or perform many of the actions they perform on a regular basis (dunking, shooting 3 pointers, etc.). This makes the game fun to watch as we can be witnesses to impressive feats of strength, agility, and accuracy that we do not typically see. I believe that werewolf is another game that can be fun to watch. Similarly to basketball, the entertainment value of werewolf will depend greatly on the players playing the game. Instead of performing acrobatic movements, entertaining players in werewolf should be masters of manipulation, tell lies, and be unsuspecting to other players. 
+
+
 # Week 2
 
 ### Is Go a simple game, or a complex game? why?
