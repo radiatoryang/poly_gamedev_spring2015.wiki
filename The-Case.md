@@ -30,8 +30,9 @@ The game only has two outcomes - either the detective finds the crime scene or d
 
 ### Setup:
 
-The three players are divided into two teams. One player is a criminal, who also plays the role of an Interceptor. The other two players are the Detective and the Witness. Choose roles amongst yourselves. The players will then orient themselves around the map.
+The three players are divided into two teams. One player is a criminal, who also plays the role of an Interceptor. The other two players are the Detective and the Witness. Choose roles amongst yourselves. The players will then orient themselves around the map. Diagram:
 
+![](http://i.imgur.com/KfJK4Ld.png)
 
 Prepare some blank paper and a pen in the briefcase.
 
@@ -53,3 +54,6 @@ The Detective needs to uncover the crime based on locations on the map and notes
 6. the case is handed back to the interceptor who will add onto the previous note that lets the witness discover where the next crime takes place when the case is passed back to them (the note containing the new location MUST be removed upon being shared with the witness). The play continues into round 2.
 End Game:
 The game is over when the detective finds the scene of the crime or if three rotations occur and the criminal gets away.
+
+
+![](http://i.imgur.com/8VCILgR.jpg)
