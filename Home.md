@@ -12,7 +12,18 @@ TO TURN IN UNITY HOMEWORK:
 ***
 HOMEWORK STARTS BELOW HERE OK??
 ***
+        
+# WEEK 4, MIDTERM PROTOTYPES DUE ON TUESDAY
+### HOMEWORK:
+- have a PLAYABLE prototype to test on Tuesday... if you are finding this difficult to achieve, settle for making a smaller game right now, you can always add more to it later.
+- you will NOT talk while another group tests your game; you will just leave a ruleset and materials and then step back... if things go really off the rails, then you'll intervene, but otherwise no
 
+### JOURNAL: read Game Design Workshop ch. 3
+- what does the text mean by "invitation to play"?
+- what does Ian Bogost mean with his idea of "persuasive games"?
+- which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
+***
+      
 # MIDTERM PROPOSAL STUFF, INDIVIDUAL
 - midterm project: make some sort of track board game
 - bring a proposal tomorrow... set of 5 notecards, 1-2 sentences max:
