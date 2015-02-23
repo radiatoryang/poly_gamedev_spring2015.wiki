@@ -1,3 +1,15 @@
+## Week 4
+**What does the text mean by "invitation to play"?**
+- “Invitation to play” is the moment of entry into the game world.  In board and card games, this is done through social action.  One player invites the other players to play the game, and when the others accept, the game has begun.  However, in a digital game the invitation is sent by means of a start screen.  Certain games, such as Guitar Hero and Dance Dance Revolution, come with extra peripherals that help the player enter deeper into the game world.  It essentially creates another layer of immersion.  It is crucial to make this “invitation to play” interesting, exciting, and compelling for your target audience in order to have a lot of success.
+
+**What does Ian Bogost mean with his idea of "persuasive games"**
+- Ian Bogost believes that video games are different from other forms of media, and use different methods to try to persuade the player.  He says that every game has both a source system and a procedural model.  Video games create these procedural models of fantasy lives, and in the programming of this fantasy, game designers inherently leave their own opinions and bias in the game.  The game is modeled with ideas about how the world works in the subjective opinions of the designers.  Players bring their own idea of how the world works, and the model represents the same world, but with different properties that likely differ from the player’s.
+
+**Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)**
+- Our midterm prototype focuses on interactions between players as they move across the game space (the track).  The main goal for each player is to acquire as many planets as possible in order to survive.  Because the number of planets are limited, as is the space to travel, players are forced to negotiate and compete.  Resources is another formal element the prototype focuses on because they are limited, and this forces the player to make decisions based on how many he/she has left.  The resources are crucial for conquering planets, for defending already owned planets, and are lost in battle and movement.  The boundaries are the universe and the specific nodes and planets where players can land on.  
+
+------------------------------------------------------------------------------------------------------------------
+
 ## Week 3
 **What are the Mechanics, Dynamics, and Aesthetics of basketball, according to Dave Hickey?**
 - **Mechanics:** The mechanics of basketball, according to Dave Hickey, are the ground rules that were put in place within four years of Naismith’s inventing the game.  A few of these rules are: the size of the court, five-players per team playing at once, and having two baskets with backboards opposite each other with a main objective of putting a ball into the basket and scoring points.  Other rules were created to define how to travel with and without the ball, called dribbling and passing.
@@ -7,6 +19,8 @@
 
 **What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?**
 - Games that are competitive and quick paced, with a lot of action, are fun to watch.  Spectator sports, such as basketball, soccer, and football, all meet these characteristics.  In addition to the game itself, being in the arena where the game takes place is also extremely exciting because it is usually loud with great music and flashing lights, generating even more hype.  Furthermore, if a viewer has a personal connection to the game they may also enjoy watching it.  For example, I play basketball with friends pretty often, and I enjoy watching the NBA because I try to replicate what I see on TV.  I am a shooter, and I try to replicate Steve Novak in my game after seeing how clutch he is from the 3 point line.  A game like werewolf can also be fun to watch because once you die you immediately gain access to ALL the information in the game, and it is entertaining both to watch the villagers turn on each other and the mafia to try to stay hidden.  A game like go, in my opinion, is not as fun to watch.  There isn’t that much action, I don’t feel much of a personal connection, and I don’t know how to strategize like a pro, so I would have no idea what is going on, and I would get bored pretty quickly. 
+
+------------------------------------------------------------------------------------------------------------------
 
 ## Week 2
 **Is Go a simple game, or a complex game? Why?**
