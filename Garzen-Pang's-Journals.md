@@ -1,3 +1,18 @@
+# Week 4
+
+### What does the text mean by "invitation to play"?
+
+The “invitation to play” is the moment of entry into the world of the game. In a board or card game, the invitation is part of its social makeup. It is offered and accepted. In a digital game such as Guitar Hero, the invitation is instead to the player to become the guitarists to fulfill the fantasy of the game. Digital games have many ways of expressing its invitation such as through a start button or an entry screen. Many decisions are involved in creating an engaging invitation to get players to play your game. “One of the most important moments in a game is this invitation” (Fullerton 50). Similar to other mediums of art, “the dimming of the lights, the drawing back of the curtains…for games” it is the invitation to play (Fullerton 50). 
+
+### What does Ian Bogost mean with his idea of "persuasive games"?
+
+Persuasive games involve the interaction of player’s subjective opinions on source systems and the procedural models of that source system. In video games, code is written that simulates the behavior the developers want to focus on. In Madden Football, this would be the physical mechanics of human movement and in SimCity, this would be urban dynamics as well as social behavior. “One person’s idea of football or a city or any other subject for a representation of any kind is always subjective” (Fullerton 57). There is a “gap between the designer’s procedural model of a source system and the players subjectivity” (Fullerton 57). Because of how a player’s view of the world differs from how the game may originally intend to present itself, it allows the game to be more expressive by encouraging the player to “interrogate and reconcile their own models of the world with the models presented in a game” (Fullerton 57).
+
+### Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.) 
+
+Our midterm prototype focuses on the formal element of resources. Our game is essentially a race to see who is able to collect the most resources (treasure). Treasure is put in the four corners of the map and each represents a different numerical value with some treasure being worth more than the other. The paths to greater treasure are more treacherous and longer than paths that offer less reward. This makes the player decide what their priorities are and which paths to take. Resource management is an important skill in this game and deciding on how and when to proceed to certain parts of the map for the optimal reward total will determine the winner. 
+
+
 # Week 3
 
 ### Based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
