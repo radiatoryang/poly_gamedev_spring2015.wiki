@@ -12,6 +12,7 @@ Persuasive games involve the interaction of player’s subjective opinions on so
 
 Our midterm prototype focuses on the formal element of resources. Our game is essentially a race to see who is able to collect the most resources (treasure). Treasure is put in the four corners of the map and each represents a different numerical value with some treasure being worth more than the other. The paths to greater treasure are more treacherous and longer than paths that offer less reward. This makes the player decide what their priorities are and which paths to take. Resource management is an important skill in this game and deciding on how and when to proceed to certain parts of the map for the optimal reward total will determine the winner. 
 
+> ROBERT: good reflection on the reading, and thank you for the in-text citations from the reading!
 
 # Week 3
 
@@ -23,6 +24,7 @@ Based on the Hickey reading, the Mechanics of basketball (the base components of
 
 A game is fun to watch when there is strategy and competition involved. The game is usually also both exciting and entertaining. However, it is important to note that this is mostly based on an individual’s perspective. For example, I do not believe that watching a game of Connect Four is particularly interesting. Elements of strategy are involved in the game and there can be two very competitive players who are both very passionate about winning. However, my issue is that Connect Four has a lower skill ceiling compared to a game such as basketball and lacks the strategy, teamwork, exciting miracle plays (buzzer beaters), and variance. Another reason I believe that basketball is fun to watch is because of the athleticism required to play at a professional level. Not many people are able to attain this or perform many of the actions they perform on a regular basis (dunking, shooting 3 pointers, etc.). This makes the game fun to watch as we can be witnesses to impressive feats of strength, agility, and accuracy that we do not typically see. I believe that werewolf is another game that can be fun to watch. Similarly to basketball, the entertainment value of werewolf will depend greatly on the players playing the game. Instead of performing acrobatic movements, entertaining players in werewolf should be masters of manipulation, tell lies, and be unsuspecting to other players. 
 
+> ROBERT: good reflection on spectatorship, performance is certainly key to an entertaining show
 
 # Week 2
 
