@@ -9,6 +9,8 @@ According to Ian Bogost, video games represent the "behavior of systems" and in 
 
 Although our midterm prototype relies heavily on all the elements, it is most dependent on the player's resources and those of their fellow players. The game has, however, developed complexly enough to hold a number of resources that players need to be aware of, such as points, health, specialty cards, and equipments. Awareness of these resources allows a player not only to stay in the game (health) but prevent accumulation of failure tokens that work against them. In order to win, players must either collectively obtain a number of success tokens or alternatively defeat a common opponent. In this second method of winning, they must also be aware of the other players - whether they are their ally or their enemy and strategize based what the other players have. 
 
+> ROBERT: good reflection on the reading, and thank you for the copious quoting
+
 # Week 3: Mechanics, Dynamics, and Aesthetics (MDA)
 ### Based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
 
@@ -17,6 +19,8 @@ According to Hickey, basketball was Naismith's answer to the call for a game wit
 ### Notice that Chapter 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game. What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?
 
 When Hickey watched Julius Erving making his shot, he "rise into the air and hang there for an instant, held aloft by sympathetic magic," as though time stilled while he and his fellow spectators watched stunned before going "completely berserk." As with myself, the joy of witnessing such a triumph and performance as "the product of talent and will" (be it an intentional strategy or not) but also adhering to the rules is what makes it worthwhile being a spectator. A game that is especially not fun to watch, in my case, is a game where I do not know the rules or why the players are doing what they are doing - such as Chess. A spectator that knows the rules, although they may not learn of the strategy played until it is performed, may still marvel at the play and be hit with a "Why didn't I see that?" moment. As someone unfamiliar with the game, I wouldn't have known whether or not a strategy was played. Basketball, as a spectator who knows the rules, is an enjoyable experience when I am able to grasp the entire court and recognize their plays. Similarly with Werewolf, I enjoyed being a spectator more than a player because I was able to grasp the entire situation (who was werewolf and who wasn't) and base my experience off of that knowledge.
+
+> ROBERT: good association between spectatorship and knowledge in a game
 
 # Week 2: The Structure of Games
 ### Is Go a Simple Game, or a Complex Game? Why?
