@@ -1,3 +1,5 @@
+> ROBERT: there is no week 4 entry here, and so it has been marked as missing / late.
+
 ## **WEEK 3**
 
 1)  
@@ -7,6 +9,8 @@ Hickey thinks that the game has clearly evolved since its conception. As it beca
 2)  
 
 Going back to Hickey, he expresses his enjoyment when he sees an action that takes a high feat of skill and will, yet is also within the rules while seemingly pushing the border. To an extent he certainly is correct. Seeing an amazing feat of strength or acrobatic ability is surely shocking and awe-inspiring. But, at the same time, if you apply the basic logic to some other game, such as chess, go, or any highly thought out strategy game, it may not be as fun to watch such a move. Yet, fun is also a matter of perspective. To one person, fun may be watching a strategic and long term game build up and then end, while thinking basketball is boring, while another may like both, and yet another likes neither and instead wants to play bejeweled. For people who like the skill and physical activities of things, they might like basketball. For someone who likes psychology and espionage, or just has no clue whats going on and is watching the village burn around them but enjoys social games, they may enjoy werewolf.
+
+> ROBERT: good point with Hickey's valorization of athleticism... but also that "athleticism" is a very specific idea of how bodies are supposed to perform, etc.... like, by this idea, watching weight lifting or curling is really boring, even though body control is such an important part of it?
 
 ## **WEEK 2**
 
