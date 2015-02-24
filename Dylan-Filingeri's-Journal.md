@@ -1,3 +1,11 @@
+**WEEK 4**
+
+The “invitation to play” is the moment of entry into the game world. For a board or card game, this may be the “players [inviting] each other to play”, or in a digital game, there may be “a start button or an entry screen.” Guitar Hero for example, invites players to act out the fantasy of being a rock star while using the Guitar Hero controller.
+
+Ian Bogost writes that persuasive games “model ideas about the world and how it works in the subjective opinion of the game’s designer.” As players, we have our own preconceptions with how the world works, and our preconceptions of the world are most likely going to differ from the game’s world. This in turn can impact us and help us rethink/question the way in which we see the world ourselves. Bogost’s game “Airport Insecurity”, made players question the effectiveness of airport security practices of increased protection and reduced rights. The game did this by allowing the player to choose if they would dispose of an item before going through the x ray, or if they would test the limits of the screening process.
+
+Our midterm prototype focuses on resources. Resources are assets “that can be used to accomplish certain goals.” Our prototype requires a certain number of resources to perform most actions in the game. Players can use resources to move extra spaces, build defenses, take over planets, and battle with other ships. Special terrain acts as a resource as well, as players are competing to take over the most planets. Players must manage their resources and use them strategically to win.
+
 **WEEK 3**
 
 MDA of Basketball based on Hickey:
