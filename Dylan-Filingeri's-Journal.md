@@ -6,6 +6,8 @@ Ian Bogost writes that persuasive games “model ideas about the world and how i
 
 Our midterm prototype focuses on resources. Resources are assets “that can be used to accomplish certain goals.” Our prototype requires a certain number of resources to perform most actions in the game. Players can use resources to move extra spaces, build defenses, take over planets, and battle with other ships. Special terrain acts as a resource as well, as players are competing to take over the most planets. Players must manage their resources and use them strategically to win.
 
+> ROBERT: good reflection on the reading and use of in-text citations
+
 **WEEK 3**
 
 MDA of Basketball based on Hickey:
@@ -27,6 +29,8 @@ For me, a game like soccer isn't fun to watch, which millions of people would sa
 In my opinion, basketball is fun to watch since I used to play it and I understand the game. It’s a fast paced game, with a lot of action that is entertaining to watch (someone dunking, making a hard shot, a good pass, someone flopping for a foul, etc.); it seems as if something is always happening. For other people they might find basketball to be boring if they don’t understand the game or the rules, or may just see 10 people running back and forth on a court for 48 minutes. 
 
 Werewolf is more fun to watch if you know who the werewolf's are, who the detective is, etc. This way you have information that the players don't have, and it may be fun to watch them struggle to find out the information that you already know. Game shows tend to do this a lot. Although, sometimes it can be just as fun to be without the information and try to figure it out just as the players are, such as with Jeopardy. 
+
+> ROBERT: good reflection on spectatorship and the importance of knowledge / information for robust spectatorship
 
 **WEEK 2**
 Go appears to be a simple game on the surface. The rules are simple, as there are only a limited number of operational rules. The procedures, or "the actions or methods of play allowed by the rules", are simple as they mostly just involve placing a tile anywhere on the board. Finally, the materials are simple as they only consist of two different types of game pieces (black and white), and a game board which is just a grid. However, looking beyond the surface, Go is a deceivingly complex game. This is due to the fact that there is a lot of strategy that can go into playing the game, and to be good at the game you need to be able to think many turns ahead of your current one.
