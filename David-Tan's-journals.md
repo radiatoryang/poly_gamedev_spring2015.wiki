@@ -38,6 +38,8 @@ As the MDA article states, one game that's a bit unfun according to their proced
 
 Basketball will be fun to watch according to the MDA following the idealogy that I stated earlier. Hickey expressed a lot of joy when Erving made his play, assuming joy is one of the emotions made when something is fun to watch. I would think Werewolf falls into this category as well since there is a chance for the villagers to catch the werewolves. In our game, we had werewolves fall every two rounds or so, leading the villagers to maintain majority of the village and eventually win the game. Of course, this is without mentioning the psychological debates that are interesting to watch, especially if you know which role is who.
 
+> ROBERT: good reflection on spectatorship and outcome -- when the outcome is certain, then watching is boring, yes?
+
 #Week 4
 
 By invitation to play, the text refers to how the player is enticed to play the game. For board games, it would be the social invitation from others playing it. For digital games, it would be the prompt or even the controllers. By prompt, I mean that on the screen it displays press start to play. That is an invitation to play, as it entices the player to pick up the controller and start the game.
@@ -45,3 +47,5 @@ By invitation to play, the text refers to how the player is enticed to play the 
 What Ian Bogost meant by persuasive games is games that express ideas about how the world works. " One way to use video games in this fashion is for persuasion, to make arguments about the way the world works" ( pg 58 ). For his game that he created, it expressed the idea of what airport security is actually like with the exchange of protection and rights. For Cruel 2B Kind, another persuasive game according to Bogost, it's a game that tries to show how you would interact with another person, who may be a complete stranger.
 
 I would say that our prototype focused on resources. This is because we playtested it to try to get the balance of cards right so that neither side would overpower the other too quickly or too easily. At the same time, maintaining the health and resources that either teams have so that they are capable of using certain actions or strategies without forfeiting the game to one side. Early on, the game was one-sided for the one of the teams to win, making it near impossible to defeat them. As the game progressed, their resources were limited and soon it became a balance to see if the teams can be neutral and it cannot be determine knowing everything, who would win.
+
+> ROBERT: good reflection on the reading, and thank you for citing the reading
