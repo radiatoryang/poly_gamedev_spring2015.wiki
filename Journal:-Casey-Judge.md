@@ -1,5 +1,16 @@
 # Journal
 
+## Week 4
+#### What does the text mean by "invitation to play"?
+It means the element of the game, visual, mechanical, etc., that draws the player into the game. The element that makes the game attractive to play.
+
+
+#### What does Ian Bogost mean with his idea of "persuasive games"?
+"Persuasive games" refer to games that influence the personal ideas of the player. Monopoly was originally designed as a game to force players to experience the horrors of capitalism. The experience that players have during gameplay influences their viewpoints, and the interactive elements that games present can immerse players far more than other forms of communication.
+
+#### Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
+Our midterm focuses heavily on the resources of the game. The "loot" portion of the game, where individual ships can gain and lose loot and the loot affects the motion of the player throughout the game. The "winning" mechanism of the game is also based around the looting system, and the loot jumpstarts the competitive element of the game.
+
 ## Week 3
 #### What does Hickey argue are the Mechanics, Dynamics, and Aesthetics of basketball?
 He argues that the mechanics of basketball are the rules established early on in the game, such as the court size, ball, basket, basic rules. Shooting, dribbling, and 5 team members are additional mechanics of the game. The dynamics of basketball include the variations that basketball has acquired over time: coaches, "education" settings, basketball programs, basketball gyms. The aesthetics of basketball include teamwork, friendly competition, and the dream of the "pros" for children who grow up playing basketball.
