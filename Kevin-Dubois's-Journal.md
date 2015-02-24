@@ -1,3 +1,14 @@
+# Week 4: Game Design Workshop ch. 3
+
+### what does the text mean by "invitation to play"?
+When the text mentions "invitation to play" it's talking about the certain _thing_ that grabs your attention and makes you want to pick up the game. This could be a certain visual gimmick, or it could be an outstanding game mechanic that makes you want to try out the game. As for board games, both of these examples apply. For example, when I see the art to chutes and ladders, I want to play because of how fun it looks to go up those ladders, and how devastating it must be to fall down those chutes.
+
+### what does Ian Bogost mean with his idea of "persuasive games"?
+When Ian Bogost talks about persuasive games, he is talking about using the concept of our perception of life clashing with the game designer's perception of life to create something new and exciting. These types of games make the player question aspects of life that they wouldn't normally question, ultimately creating a unique game experience.
+
+### which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
+I would say that our midterm prototype game focuses on boundaries the most, because the layout of the board and how the board works is really what makes the game unique. The way our game makes us fight for control of certain spaces at certain times, combined with the option of choice of how to get there, and chance, makes the game an interesting experience.
+
 ***
 
 # Week 3 - Basketball and MDA
