@@ -8,6 +8,8 @@ Bogost begins by stating that video games "have a source system and a procedural
 ### Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.) ***
 In its current state, I would say that our midterm prototype is focused on resources since players needs to keep track of their unit(s), health, "currency", short-term powerups, and a limited number of actions per turn. Additionally, one of the possible objectives is to earn a certain number of tokens in order to win, but they can be removed by an opposing team, which makes the battle over resources more prominent. 
 
+> ROBERT: good reflection on the reading and materials... sounds like your midterm project might have too many resources though...
+
 ***
 
 # Week 3
@@ -16,6 +18,8 @@ Hickey seemed to suggest that the mechanics of basketball were the standardizati
 
 ### Notice that ch. 2 of Game Design Workshop does not really account for spectatorship, a key feature of any competitive game... What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?
 A game is "fun" to watch when the spectator is fully aware of the rules and information needed to decide the winner. The enjoyment comes from watching the strategies that the players are employing to gain advantages over their opponents. A game like Hide & Seek would not be very enjoyable to watch since there's no real strategy involved. Basketball is 'fun' to watch since the spectator can respect and be excited about the athletic ability of players to employ a strategy against other respectable players. This also applies to werewolf where spectators might enjoy seeing how the werewolves mask themselves or push blame onto others when conversation begins. Watching strategies in motion is the joy that comes from spectating games. 
+
+> ROBERT: good reflection, and thank you for the in-text citations from the reading... and good distinction about strategy being conducive to spectatorship
 
 ***
 
