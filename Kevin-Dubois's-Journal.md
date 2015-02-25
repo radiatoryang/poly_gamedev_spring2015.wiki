@@ -11,6 +11,8 @@ When Ian Bogost talks about persuasive games, he is talking about using the conc
 ### which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
 I would say that our midterm prototype game focuses on boundaries the most, because the layout of the board and how the board works is really what makes the game unique. The way our game makes us fight for control of certain spaces at certain times, combined with the option of choice of how to get there, and chance, makes the game an interesting experience.
 
+> ROBERT: good reflection... but I think you overgeneralize what Ian Bogost means by persuasive games / what he regards as unique affordances of games
+
 ***
 
 # Week 3 - Basketball and MDA
@@ -25,6 +27,8 @@ Hickey argues the following:
 Spectatorship is absolutely an important part of any game - if it's no fun to watch, why play it in the first place anyway? Every game should have some sort of entertainment value from the outside - that is, to anybody observing the game being played. A good game will have spectators feeling excited, anxious, nervous, among many other feelings, and a team game may have certain players rooting for a certain team to win for one reason or another.
 I would say that games like chess are not fun to watch - games that move very slowly, take  a long time to progress, and aren't exactly active. A typical chess game involves a lot of both sides staring at a board for minutes or even hours on end, while they just sit there. The Audience would get board very fast, unless they are trying to learn certain strategies or something.
 Basketball and werewolf are most certainly fun to watch, for different reasons. Basketball is more of a traditional sport, where many people from opposing teams are constantly moving around in a fast-paced environment, attempting to score a goal while simultaneously trying to keep the other team from scoring. Werewolf is fun to watch because of the interesting social interactions that take place throughout the game. One gets to observe how people act and react differently to various social situations, and the many possibilities of social manipulation is very intriguing and entertaining.
+
+> ROBERT: good reflection... but I think you are kind of suggesting that basketball doesn't really have any social manipulation / social situations, which obviously isn't true, right?
 
 ***
 
