@@ -8,6 +8,8 @@
 **Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)**
 - Our midterm prototype focuses on interactions between players as they move across the game space (the track).  The main goal for each player is to acquire as many planets as possible in order to survive.  Because the number of planets are limited, as is the space to travel, players are forced to negotiate and compete.  Resources is another formal element the prototype focuses on because they are limited, and this forces the player to make decisions based on how many he/she has left.  The resources are crucial for conquering planets, for defending already owned planets, and are lost in battle and movement.  The boundaries are the universe and the specific nodes and planets where players can land on.  
 
+> ROBERT: good reflection, and I appreciate you bringing up additional points from the reading during class
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Week 3
@@ -19,6 +21,8 @@
 
 **What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?**
 - Games that are competitive and quick paced, with a lot of action, are fun to watch.  Spectator sports, such as basketball, soccer, and football, all meet these characteristics.  In addition to the game itself, being in the arena where the game takes place is also extremely exciting because it is usually loud with great music and flashing lights, generating even more hype.  Furthermore, if a viewer has a personal connection to the game they may also enjoy watching it.  For example, I play basketball with friends pretty often, and I enjoy watching the NBA because I try to replicate what I see on TV.  I am a shooter, and I try to replicate Steve Novak in my game after seeing how clutch he is from the 3 point line.  A game like werewolf can also be fun to watch because once you die you immediately gain access to ALL the information in the game, and it is entertaining both to watch the villagers turn on each other and the mafia to try to stay hidden.  A game like go, in my opinion, is not as fun to watch.  There isn’t that much action, I don’t feel much of a personal connection, and I don’t know how to strategize like a pro, so I would have no idea what is going on, and I would get bored pretty quickly. 
+
+> ROBERT: Good reflection, especially the comparison to spectatorship of Go... but are games purely about information and mechanics, or can a game also be about something else?...
 
 ------------------------------------------------------------------------------------------------------------------
 
