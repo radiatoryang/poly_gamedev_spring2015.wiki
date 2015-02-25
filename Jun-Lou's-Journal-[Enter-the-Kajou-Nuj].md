@@ -1,3 +1,5 @@
+> ROBERT: There is no week 4 journal entry here, so it has been marked as missing / late.
+
 # **WEEK 3**
 
 ### based on the Hickey reading, what does he argue are the Mechanics, Dynamics, and Aesthetics of basketball?
@@ -9,6 +11,7 @@ According to Hickey the Mechanics of basketball are all the basics of basketball
 
 What makes a game fun to watch? That honestly depends on the person as many different individuals have different taste. Not only that there are many aspects to what makes a game fun to watch in general. However there are many elements that are similar that make people become more interested and "hype" for a game. A game must be able to create a feeling of tension and uncertainty. Just like a movie, knowing the ending is downright less satisfying than finding out the end yourself. In games that feeling of tension and uncertainty preys on our curiosity and need to be satiated of it. While this aspects in a way fall under uncertainty/unpredictability, creativity and flexibility is what else that drags in an audience. "The rules, made by people who couldn’t begin to imagine Erving’s play, made it possible." When people manage to create these new creative plays within the pretext of the game adds another joy to watching. On the other end of the spectrum games that are not particularly fun are games usually associated with slow paced and aesthetically looks slow. Most people would find a game like chess boring and yet some do find it fun. The more "intellectual" kind of games or more often look down upon as boring compare to physical sports or video games. I personally like being an observer. As such most games are quite interesting and fun to watch. However, my mood, knowledge of the game, and taste plays a part in it being "fun" to watch. I find basketball fun to watch on occasion. A game like werewolf would be great to watch as it feeds into my enjoyment of psychological warfare. 
 
+> ROBERT: good reflection, I wish you expanded more on what you mean by "psychological warfare"... are you saying basketball doesn't have psychological warfare?
 
 # **WEEK 2**
 
