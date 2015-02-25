@@ -26,9 +26,13 @@ According to Dave Hickey, the game of basketball has been evolving since its con
 
 Games that are long with little to no action that progresses the gameplay can be boring. In my opinion, some examples are, Baseball, Go, and Chess. Games that are fun to watch are those that the spectators understand and progress at a pace that appeases them. Basketball is an example of a fun game because it progresses at a pace that I, as well as other basketball fans, can enjoy. Werewolf on the other hand has times of boredom, especially during the night time. This is because almost nothing happens during night time and the spectators cannot comment on the actions. However, during the day, the game becomes interesting as the still living towns people argue and accuse each other.
 
+> ROBERT: good reflection, especially with rivalries being entertaining aspects of spectatorship!
+
 #**Week 4: Working With Formal Elements**#
 Invitation to play in this text means the whole package of inviting players to the game and offering them the chance to participate. This includes the players who are currently ready to play, the "hook" that the game showcases and the materials that the game provides. Examples are the rules for games such as Cards Against Humanity or the guitar controller for Guitar Hero. These materials, along with the participation of players promotes the invitation of players. 
 
 Bogost argues that videogames persuade players by offering a new perspective to a world, whether fantasy or reality. This is carried out by the game's mechanics, which is programmed by the game designer. So in a sense, the game developer is offering his or her opinion to the player thus persuading them with gameplay. 
 
 Our midterm project focuses on competitiveness/cooperativeness between players. This is done through the mechanics of the game where players are required to conquer planets in a galaxy. The more planets he or she collects, the more resources that will be at their disposal, which can be used to fight other planets or to explore further. The resources are blocks that are on planets and scattered throughout space. The boundaries are the board itself as well as the tracks that the players must move across. All these elements put emphasis on decision and player to player interaction. 
+
+> ROBERT: good reflection.. I think you overgeneralize bogost's argument though, it's not really about "offering a new perspective to a world, whether fantasy or reality"... it's more about making a novel and forceful argument about the systems that make up the world, not "offering"
