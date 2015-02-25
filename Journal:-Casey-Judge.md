@@ -4,23 +4,24 @@
 #### What does the text mean by "invitation to play"?
 It means the element of the game, visual, mechanical, etc., that draws the player into the game. The element that makes the game attractive to play.
 
-
 #### What does Ian Bogost mean with his idea of "persuasive games"?
 "Persuasive games" refer to games that influence the personal ideas of the player. Monopoly was originally designed as a game to force players to experience the horrors of capitalism. The experience that players have during gameplay influences their viewpoints, and the interactive elements that games present can immerse players far more than other forms of communication.
 
 #### Which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
 Our midterm focuses heavily on the resources of the game. The "loot" portion of the game, where individual ships can gain and lose loot and the loot affects the motion of the player throughout the game. The "winning" mechanism of the game is also based around the looting system, and the loot jumpstarts the competitive element of the game.
 
+> ROBERT: this journal was added after class, so it has been marked as late; please do the reading / journal assignments BEFORE class next time.
+
 ## Week 3
 #### What does Hickey argue are the Mechanics, Dynamics, and Aesthetics of basketball?
 He argues that the mechanics of basketball are the rules established early on in the game, such as the court size, ball, basket, basic rules. Shooting, dribbling, and 5 team members are additional mechanics of the game. The dynamics of basketball include the variations that basketball has acquired over time: coaches, "education" settings, basketball programs, basketball gyms. The aesthetics of basketball include teamwork, friendly competition, and the dream of the "pros" for children who grow up playing basketball.
-
 
 #### What makes a game fun to watch? Which game is especially NOT fun to watch? Are basketball and werewolf fun to watch, and why?
 Games are fun to watch because they're unpredictable, or because they involve high-energy or quick-paced situations.
 Games are NOT fun to watch when they involve repetitive movements, long or slow turns, or built-in predictability.
 Personally, I do not enjoy watching basketball very much, but I can see how the ongoing competition in any basketball game can be fun for others to enjoy. I do rather like watching games like werewolf, especially when people I know are playing the game. I enjoy knowing more than any of the players in the game, and I like trying to guess what the outcome of each round will be, with the spectator knowledge I have when watching.
 
+> ROBERT: good reflection on repetition in games / "knowing the players" being part of the enjoyment of spectatorship
 
 ## Week 2
 #### Is Go a simple game, or a complex game? why?
