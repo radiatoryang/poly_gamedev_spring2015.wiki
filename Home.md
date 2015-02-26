@@ -12,6 +12,24 @@ TO TURN IN UNITY HOMEWORK:
 ***
 HOMEWORK STARTS BELOW HERE OK??
 ***
+
+# WEEK 5, THINKING ABOUT PLAYERS, MIDTERM "BETA" RELEASE CANDIDATE DUE ON TUESDAY
+- remember there is NO CLASS next week, due to the Game Developer Conference
+
+### DEV HOMEWORK:
+- finish making your game, with complete instructions (setup + play + edge case FAQ + possible strategies)
+- we will do one more round of playtests on Tuesday (3/10)... final deliverable due on THURSDAY + informally present and demo on Thursday (3/12)... I will ask about your development process and why you made certain decisions
+
+### JOURNAL:
+- if you are not familiar with the rules and play of four square, maybe watch a short video on YouTube, it's important to know what four square looks like
+- read "Rooie Rules" http://kanagawa.lti.cs.cmu.edu/11780/sites/default/files/HP9100C_.pdf
+- CHEAT at a non-digital game outside of class and try not to get caught! you can confess at the end if you feel like it... remember that we define cheating as "knowingly breaking rules in order to win"
+- (1) what game did you cheat at, and how did you cheat at it? did you confess at the end? why?
+- (2) in Rooie Rules, how are the girls "trapped" at the end? why?
+- (3) who are the cheaters in Rooie Rules, if any? why?
+
+***     
+***            
         
 # WEEK 4, MIDTERM PROTOTYPES DUE ON TUESDAY
 ### HOMEWORK:
