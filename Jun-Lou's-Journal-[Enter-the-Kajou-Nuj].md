@@ -1,4 +1,26 @@
-> ROBERT: There is no week 4 journal entry here, so it has been marked as missing / late.
+# **WEEK 5**
+
+
+
+
+> ROBERT: There is no week 4 journal entry here, so it has been marked as missing / late.  
+
+**LATE Submission**
+# **WEEK 4**
+
+### what does the text mean by "invitation to play"?
+***
+The "invitation to play" is the gateway into the game's world. It is the place where the game entices the player to step into the world and let loose according to the rules of the game. For tabletop games, the invitation is the act of "inviting" someone else to play. In the case of digital games, most are often face with the start screen. One example is Guitar Hero. The aesthetics of the game starts with the plastic guitar controller and the theme of the game being about being a guitarist. By equipping this controller we have the excuse to "act" like a guitarist.
+
+### what does Ian Bogost mean with his idea of "persuasive games"?
+***
+
+Ian Bogost's idea of a persuasive game is the ability to challenge the players with ideas of the world versus the player's own experience. Bogost calls the ideas "source systems" Video games recreate that behavior on whatever the subject may be, whether it is football or urban dynamics. These source systems represent the general idea, and in games they make the player think and question the idea with the player's own preconceptions. In his game, Airport Insecurity, the player takes the role of a passenger at trafficked airports. The player simply has to follow the security line in an orderly fashion and the game generates items associated with the player. These items may be "questionable." This creates this feeling of understanding how security systems work at airports and give you an idea what the pros and cons are.
+
+###which formal element does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.) 
+***
+My group's midterm prototype focus mostly on resources. Our games main objective is to collect "treasure" in our current form is a star. The competition for these "resources" will in turn create the dynamics for the rest of the game. Not only is your own token or piece is racing the others on the map to the treasure, you take into account the possibility of getting more treasure somewhere else. In a way it becomes a bit of micro managing the players, the treasure count, and the distance on the grid to reach a "game changer."
+
 
 # **WEEK 3**
 
