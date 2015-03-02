@@ -1,3 +1,17 @@
+# Week 5
+
+### What game did you cheat at, and how did you cheat at it? did you confess at the end? why? 
+
+The game I cheated at was Chinese Poker. Typically, the game is played with 4 players each taking turns playing card/card combinations that are higher than the previous card/card combination. These cards are placed in a pile in the middle of the table for everyone to see and the person who empties their hand first is the winner. I cheated by placing cards I did not want/have low value behind other cards and playing it with 5 card combinations (straights, flushes, full house, etc.). By doing this, I was able to hide the cards I didn’t want behind my other card combinations and empty my hand quicker. This is hard to spot as 5 cards are quickly placed down in a fanned out style. I only hide one card at a time behind this fan so it is very difficult to notice. Alternatively, I can also hide cards behind single or double card combinations. This is trickier and requires the game to be moving fast for people not to realize. I did not confess at the end as once this trick is revealed, you won’t be trusted for future games of Chinese Poker and you will not be able to use this to win any more.
+
+### In Rooie Rules, how are the girls "trapped" at the end? why? 
+
+The girls are trapped at the end of Rooie Rules when they call Rooie Rules with holding. “The cornerstone of “Rooie Rules” is “no holding”. The call of “Rooie Rules-and there’s holding” is totally contradictory and unthinkable within the normal course of play” (Hughes 514). This happens in the girl’s attempts to exclude the boys from playing as they constantly use slams and wings which are not considered “nice”. By frequently handing out violations and adjusting the rules, the girls begin to dig themselves into a deeper hole. “In the process, the logic of the “real” rules has become paradoxical…the flow of the game…cannot survive such a rigid linking of rule and action” (Hughes 514). 
+
+### Who are the cheaters in Rooie Rules, if any? why?
+
+The girls are the cheaters in Rooie Rules. While I believe that laying out the ground rules in the beginning of the game by calling Rooie Rules is fine, modifying them mid game for the detriment of other players (the boys) and the rules themselves is cheating. It can be argued that the boys cheated as well for using wings and slams. However, the rules only encourage players not to do that (to help little kids), so they were not technically cheating. Anytime a rule’s focus is on being nice, it is very difficult to draw the line at what is right or wrong. 
+
 # Week 4
 
 ### What does the text mean by "invitation to play"?
