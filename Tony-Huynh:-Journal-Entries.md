@@ -1,3 +1,15 @@
+# Week 5
+### What game did you cheat at and how did you cheat at it? Did you confess at the end? Why?
+I had attempted to cheat at Star Fluxx, a game based on drawing and playing cards that will change the rules and objectives as play continues on. It seemed like an easy game to cheat in since the latter half of the game gets fairly hectic and rules become hard to keep track up which allows for opportunities to cheat in subtle ways. In the beginning, the only rules in play are to draw one card and then play one card. However, by the mid-game, the rules had been draw 4 cards, play 5, and various other rules that did not impact the way that I tried to cheat. I had attempted to draw 5 cards by doing sloppy job of grabbing a bunch off the top and managed to do so a few times. Had this been any other game than Star Fluxx, it might have mattered. In the end, the additional cards had no substantial effect and the other player did not seem to notice. I did confess after the game, but it did not seem to matter. Star Fluxx is usually a hectic game and mix ups, like drawing the wrong number of cards, happens often. 
+
+### In Rooie Rules, how are the girls "trapped" at the end? Why?
+They are "trapped" in the sense that the Rooie Rules are inherently about being "nice", even if the other players are not. When there are players who are violating the Rooie Rules, but only do so because they "can't help it", then it is excused. This becomes an unmanageable circumstance when the boys who play are constantly violating the rules such as "slams", "wings", or "rough play". However, for the sake of maintaining the Rooie Rules by being "nice", the girls continue on and only retaliate by become more explicit with the rule calls and direct more attention to violators. This eventually develops into trying to weigh the odds against the boys by allowing 'holding', which is what Rooie Rules was meant to prevent in the first place.
+
+### Who are the cheaters in Rooie Rules, if any? Why?
+The cheaters of Rooie Rules are the ones who exploit the subjective "rule" of allowing plays that "can't be helped". Beyond that, the ones who are obvious in their efforts to be rough with their plays are more along the lines of spoil-sports rather than cheaters. 
+
+***
+
 # Week 4
 ### What does the text mean by "invitation to play"?
 An invitation to play is the initial impression that the game presents to the player. The game's art, pieces, and pitch are what will entice the player to even consider trying the experience. One major aspect to the invitation is how "social" the game will be. Players interested in solo-play would not look for a cooperative game and vice-versa because they're aiming for a particular experience. This is why aiming for a particular niche of people is important when creating the game's pitch. "Crafting this invitation to play, making it visceral and compelling to your target audience, is an important part of playcentric design" (Fullerton, 49).
