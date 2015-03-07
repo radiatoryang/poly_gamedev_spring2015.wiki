@@ -1,3 +1,13 @@
+# WEEK 5 JOURNAL    
+2.  
+ In “Rooie Rules,” the girls are “trapped” at the end because under the pressure of boys they are forced to make the game’s rule explicit and rigid, contradictorily eliminating the leeway that “Rooir Rules” allow. Losing the tolerance of “Rooie Rules,” Four Squares’ fun gaming dynamics cannot survive. A clear statement of “ideal rule” paradoxically pegs the impromptu and creative actions of players. In the article, when Angie called out “Rooie Rules,” an implicit command for being nice to cheating, and “no holding,” an explicit prohibition of holding the ball (targeted to the rudeness of boys), at the same time, the logic of “Rooie Rules” was contradicted and the game could not continue.  
+
+3.   
+The cheaters in the game are those who do “purposed and rough stuff,” intentionally holding, slamming, and winging the ball in an attempt to chase other players out of the game. However, under the niceness of “Rooie Rules,” cheaters can disguise their action by claiming it as an accident. Cheaters pretend to be innocent, “I am sorry. I just couldn’t help it.” Violation of “Rooie Rules” is often tolerated because the rule itself doesn’t explicitly ban “rough stuff.” However, such niceness and vagueness constitute the continuous flow of gaming, which make the game playable.  
+
+
+
+
 # WEEK 4 JOURNAL    
 **What does the text mean by "invitation to play"?**  
 “Invitation to play” is an initiating action that draws players’ attention and interest into a game. It is an entry. In a board or card game, a player will begin the game by inviting other players. In a digital game, an opening screen, “start” button, or short animation serves to invite players. Some games also design a “visceral invitation” to intrigue players.  
