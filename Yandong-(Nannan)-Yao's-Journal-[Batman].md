@@ -36,3 +36,10 @@ Bogost argues that videogames persuade players by offering a new perspective to 
 Our midterm project focuses on competitiveness/cooperativeness between players. This is done through the mechanics of the game where players are required to conquer planets in a galaxy. The more planets he or she collects, the more resources that will be at their disposal, which can be used to fight other planets or to explore further. The resources are blocks that are on planets and scattered throughout space. The boundaries are the board itself as well as the tracks that the players must move across. All these elements put emphasis on decision and player to player interaction. 
 
 > ROBERT: good reflection.. I think you overgeneralize bogost's argument though, it's not really about "offering a new perspective to a world, whether fantasy or reality"... it's more about making a novel and forceful argument about the systems that make up the world, not "offering"
+
+#**Week 5: Thinking About Players**#
+1) I cheated at the game battleship. I cheated by moving the battleships around whenever my friend called the position it was on. I slowly moved the ships to blank spots that fit and were not previously called. I had to confess at the end when my friend asked me where I parked the ship because some of the ships were placed over previously missed targets. 
+
+2) The girls were trapped in the end because by inviting boys into the game, the boys played rough. The girls countered by playing within their nice parameter in an attempt to exclude boys, however, this method does not work because Rooie Rules requires all 4 players to participate. Since the girls are playing within their "nice" parameter, the boys can always take advantage of it.
+
+3) The boys who play "rough" are technically cheaters as well as the king. Because both boys and the king bend the rules of the game to satisfy their needs. However, the king is entitled to bend the rules to his or her needs, while the boys bend the rules by playing rough in order to win.   
