@@ -1,3 +1,19 @@
+## **WEEK 5**
+
+1)
+
+I cheated at the group game we are making for our midterm. This proved to be helpful, as it showed me how easy it was to cheat at an aspect of our game, and not get caught (although I think slide of handed helped a lot). During the show phase in our combat, both players are supposed to show what they bet at the same time, and instantly. When I cheated, I did a few different ways in order to test them against the game. First, I simply held the amount I was going to bet in my hand, ready to reveal, however I held a few between my top two fingers. When the show came, if the other player bet nothing (we were the two most powerful parties with a lot of resources, so that move would make sense), I would simply slide my thumb up, revealing 1-3 pieces in order to save my resources.This worked, I lost 1 resources, and blew up his ship. The second time I cheated was with a lot of resources in one hand, lined up so that they would fall evenly. I would drop them from the bottom of my hand at reveal by either releasing or easing my fingers. This allowed me to drop the new amount I wanted after seeing my opponents reveal (I had the same amount of resources held against my palm by each finger). The third way I cheated was when I actually had not bet enough. In this situation, I immediately noticed I was a few short,  as I opened my hand the same way I had before. Instead of easing each finger or opening a few I let them all go at once, knowing they would scatter when they landed if I did that. When they did, I used that hand as well as my other hand, which held the resources not bet, to gather them all together, dropping the needed amount to win the battle as I gathered them.
+
+While I initially did forget to bring up how I cheated, as it was late and we were tired, I eventually told the group.
+2) 
+
+The girls are trapped because all the rules made could be overturned if done on accident, "couldn't be helped". These rules weren't truly rules, but a loose direction to play "fair" or "nice". The player could simply say it was an accident and keep going forever, and it couldn't be stopped. Although, it seemed they were also trapped because they did not enjoy how the boys played, so they were more forgiving in order to avoid the slamming and wings from the boys.
+
+3)
+
+Because of the way the rules are, they all have an exception. Because of this exception, no rules were ever actually broken unless called out and the player accepted it as not an accident.The ending, where the girls made it so that they would stay in and no boys could get in, while undoubted infuriating and cheap to the boys, the girls made the rules that way. Once they could make the game so that the rules allowed that, then it was not cheating, as they could make an exception when needed and continue with what they wanted. While they broke the rules, accidentally, they were not broken since accidents made it an exception and just resumed play.
+
+
 > ROBERT: there is no week 4 entry here, and so it has been marked as missing / late.
 
 ## **WEEK 3**
