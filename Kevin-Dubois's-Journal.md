@@ -1,3 +1,14 @@
+# Week 5: Cheating and Rooie Rules
+
+###  what game did you cheat at, and how did you cheat at it? did you confess at the end? why?
+I cheated at cards against humanity. I cheated by, when it came my turn to judge cards, paying attention to who's cards were who's when they were putting them down on the table in front of me. I did this so I can declare the winner of that round someone who wasn't in the lead with points, so they wouldn't end up winning faster. This gave me more opportunities to win. I actually did not confess at the end, because the game still went on as normal, and the worst that happened was people thinking I had a weird sense of humor for picking the cards I picked. No one suspected a thing.
+
+### in Rooie Rules, how are the girls "trapped" at the end? why?
+They are "trapped" at the end because they contradicted their own rule set, and have impossible expectations for others playing the game, compared to themselves. They realized that the rules they've been trying so hard to enforce were extremely difficult, if not impossible, to follow, and that following them could take the fun out of the game. So many rules cannot be rigidly tied to specific player actions like that, or else the rule makers can become trapped.
+
+### who are the cheaters in Rooie Rules, if any? why?
+I think that both the boys and the girls were cheating in different ways. The boys were going against the agreed rules, but the girls were cheating by changing the rules at their own will - to what they think is "fair" at the time. But what they thought was "fair" was manipulation to the rules to their liking - this does not create a fair game.
+
 ***
 
 # Week 4: Game Design Workshop ch. 3
