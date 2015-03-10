@@ -1,5 +1,15 @@
 # Journal
 
+## Week 5
+#### What game did you cheat at, and how did you cheat at it? Did you confess at the end? Why?
+I convinced my roommates to play battle shots with me, and was going to cheat by... being the one pouring. Unfortunately, halfway through the game, I confessed the reason for why I was playing, because I'm terrible at lying. This led to my roommate cheating way worse than I did at the game, and resulted in my loss.
+
+#### In Rooie Rules, how are the girls "trapped" at the end? Why?
+The girls were forced to define their rules so precisely because of the boy playing rough, that they were unable to play the game amongst themselves without breaking their new rules.
+
+#### Who are the cheaters in Rooie Rules, if any? Why?
+I don't think anyone necessarily "cheated" in this situation, because the rules COULD be redefined. However, the boys were jerks for trying to ruin an otherwise fun game that the girls were playing peacefully.
+
 ## Week 4
 #### What does the text mean by "invitation to play"?
 It means the element of the game, visual, mechanical, etc., that draws the player into the game. The element that makes the game attractive to play.
