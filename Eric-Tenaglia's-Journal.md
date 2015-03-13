@@ -13,6 +13,7 @@ The girls are trapped because all the rules made could be overturned if done on 
 
 Because of the way the rules are, they all have an exception. Because of this exception, no rules were ever actually broken unless called out and the player accepted it as not an accident.The ending, where the girls made it so that they would stay in and no boys could get in, while undoubted infuriating and cheap to the boys, the girls made the rules that way. Once they could make the game so that the rules allowed that, then it was not cheating, as they could make an exception when needed and continue with what they wanted. While they broke the rules, accidentally, they were not broken since accidents made it an exception and just resumed play.
 
+> ROBERT: good reflection on the enforceability of rules... and next time, read the instructions more carefully -- your assignment was to play a game OUTSIDE of class, ideally with OTHER PEOPLE... cheating at your own game, while occasionally useful, is probably trivial, especially inside the protected emotional space of a playtest
 
 > ROBERT: there is no week 4 entry here, and so it has been marked as missing / late.
 
