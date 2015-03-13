@@ -57,3 +57,5 @@ I cheated at chinese chess by moving a few of my pieces around into more favorab
 At the end, the girls are "trapped" because they themselves have allowed the rules to be bended so that even if they play "nice", they don't have to completely play "nice", leading to them to break their own original rules. Originally, Rooie Rules was a "nice" ruleset, but by allowing one "bad" action ( holding in this case ), they are essentially exploiting the rules so that they no longer have to do the apologetic act for doing something accidentally.
 
 The cheaters in Rooie Rules are that there are none. The main rule determined by the game FourSquare is that the king decides the rules at the beginning of the round. If the king does not invoke RooieRules, they are simply not "playing" nice but following the main rule. If they choose to append RooieRules, they are not cheating but they are exploiting the main rule in their favor, which is usually not what FourSquares was "intended" to do.
+
+> ROBERT: good reflection... interesting that you absolve yourself of guilt in cheating if you lose!
