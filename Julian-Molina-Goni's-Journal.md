@@ -8,6 +8,8 @@
 **Who are the cheaters in Rooie Rules, if any? Why?**
 - I believe that no one is a cheater in Rooie Rules, because Rooie Rules themselves basically allow any kind of play to occur without much punishment.  It is designed to be “nice” but doesn’t penalize players strongly enough for not being nice.  It sounds like a game where anyone can accuse anyone else of cheating for the smallest things, and as such, the game inherently has cheating in it that is unavoidable.  If everyone is a cheater, then no one is cheating and the rules aren’t strong enough.  I also believe the girls are being slightly unfair by trying to exclude the boys, but at the same time, the way the boys are playing isn’t fair either.  They say two wrongs don’t make a right, but in this case two wrongs don’t make playing the game an enjoyable experience for any party involved, and I’m surprised it is still so popular on the playground.  It sounds like a miserable game for everyone to play, especially with the constant rule changes and accusations of cheating that do nothing to cause a different outcome.
 
+> ROBERT: wow, very gripping tale of cheating... be careful, don't do such dangerous things for this class!!
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Week 4
