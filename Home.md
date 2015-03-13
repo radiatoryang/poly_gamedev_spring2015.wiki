@@ -16,6 +16,7 @@ HOMEWORK STARTS BELOW HERE OK??
 ### prep for the second half of this class
 - from now on, BRING A LAPTOP TO CLASS... there are workstations in the back of the classroom, but they are rarely updated and the lack of admin access means it breaks some things in Unity
 - on your laptop, DOWNLOAD AND INSTALL AND ACTIVATE UNITY, just the free "personal" edition is fine
+
 ### reading / journal
 - watch the Beginner Editor videos 1-7 http://unity3d.com/learn/tutorials/modules/beginner/editor each video is only a few minutes long, but it is important for you to familiarize yourself with the terminology and editor layout
 - read The Door Problem by Liz England http://www.lizengland.com/blog/2014/04/the-door-problem/
