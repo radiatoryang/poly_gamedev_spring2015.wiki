@@ -15,7 +15,7 @@ HOMEWORK STARTS BELOW HERE OK??
 # WEEK 6/7, GET READY FOR UNITY
 ### prep for the second half of this class
 - from now on, BRING A LAPTOP TO CLASS... there are workstations in the back of the classroom, but they are rarely updated and the lack of admin access means it breaks some things in Unity
-- on your laptop, DOWNLOAD AND INSTALL AND ACTIVATE UNITY, just the free "personal" edition is fine
+- on your laptop, DOWNLOAD AND INSTALL AND ACTIVATE UNITY, just the free "personal" edition is more than enough for our purposes http://unity3d.com/get-unity
 
 ### reading / journal
 - watch the Beginner Editor videos 1-7 http://unity3d.com/learn/tutorials/modules/beginner/editor each video is only a few minutes long, but it is important for you to familiarize yourself with the terminology and editor layout
