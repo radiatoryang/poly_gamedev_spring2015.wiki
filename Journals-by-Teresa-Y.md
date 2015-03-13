@@ -10,7 +10,7 @@
 3.   
 The cheaters in the game are those who do “purposed and rough stuff,” intentionally holding, slamming, and winging the ball in an attempt to chase other players out of the game. However, under the niceness of “Rooie Rules,” cheaters can disguise their action by claiming it as an accident. Cheaters pretend to be innocent, “I am sorry. I just couldn’t help it.” Violation of “Rooie Rules” is often tolerated because the rule itself doesn’t explicitly ban “rough stuff.” However, such niceness and vagueness constitute the continuous flow of gaming, which make the game playable.  
 
-
+> ROBERT: good reflection... I wish you wrote about your friend's reaction to your cheating! did she care or did she not care? also, re: cheating in rooie rules, I don't think that's exactly right -- the point is that they all violate the rules all the time, and they all know they are pretending to be innocent -- how can that still be cheating if they all know they are cheating, and it is accepted in their play? etc.
 
 
 # WEEK 4 JOURNAL    
