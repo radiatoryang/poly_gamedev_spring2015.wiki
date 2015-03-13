@@ -10,6 +10,8 @@ The girls were forced to define their rules so precisely because of the boy play
 #### Who are the cheaters in Rooie Rules, if any? Why?
 I don't think anyone necessarily "cheated" in this situation, because the rules COULD be redefined. However, the boys were jerks for trying to ruin an otherwise fun game that the girls were playing peacefully.
 
+> ROBERT: good reflection, I wish you wrote more though... in what ways can the rules be redefined and why does that preclude the possibility of cheating? how were the boys being jerks? what do you mean by peacefully?
+
 ## Week 4
 #### What does the text mean by "invitation to play"?
 It means the element of the game, visual, mechanical, etc., that draws the player into the game. The element that makes the game attractive to play.
