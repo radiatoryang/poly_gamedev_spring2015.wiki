@@ -11,6 +11,8 @@ They are "trapped" at the end because they contradicted their own rule set, and 
 ### who are the cheaters in Rooie Rules, if any? why?
 I think that both the boys and the girls were cheating in different ways. The boys were going against the agreed rules, but the girls were cheating by changing the rules at their own will - to what they think is "fair" at the time. But what they thought was "fair" was manipulation to the rules to their liking - this does not create a fair game.
 
+> ROBERT: interesting notion of cheating in CAH... well, CAH is strange because how do you define winning in CAH? is it about being the funniest / best judge, or is it really about "scoring" the most rounds, etc.? also interesting idea of "fairness" for Rooie Rules, but I would counter that it was never supposed to be fair, and both the boys and girls understand that, maybe?
+
 ***
 
 # Week 4: Game Design Workshop ch. 3
