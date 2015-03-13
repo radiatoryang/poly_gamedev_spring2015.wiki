@@ -5,6 +5,8 @@
 
 (3) Technically there are no cheaters in rooie rules, since all of the rules can be broken if they are done accidentally, or they can’t help it. However, one of the boys was called out of the game for breaking Rooie Rules. Rooie Rules are more strictly enforced in playing nice, rather than individual rules. If someone breaks a rule accidentally or makes it look like an accident, then it is okay and its not cheating. If someone continually breaks a rule on purpose, such as the boy who continually slammed the ball, then this is considered to be cheating, and the boy was called out of the game. 
 
+> ROBERT: interesting choice of game to cheat at! and good reflection on the context of cheating in rooie rules
+
 **WEEK 4**
 
 The “invitation to play” is the moment of entry into the game world. For a board or card game, this may be the “players [inviting] each other to play”, or in a digital game, there may be “a start button or an entry screen.” Guitar Hero for example, invites players to act out the fantasy of being a rock star while using the Guitar Hero controller.
