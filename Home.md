@@ -20,7 +20,7 @@ HOMEWORK STARTS BELOW HERE OK??
 ### reading / journal
 - watch the Beginner Editor videos 1-7 http://unity3d.com/learn/tutorials/modules/beginner/editor each video is only a few minutes long, but it is important for you to familiarize yourself with the terminology and editor layout
 - read The Door Problem by Liz England http://www.lizengland.com/blog/2014/04/the-door-problem/
-- in your journal, answer the following: (1) define "game development" in a digital context... what skills does it generally require? (2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? (3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?      
+- in your journal, answer the following in 150+ words: (1) define "game development" in a digital context... what skills does it generally require? (2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? (3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?      
       
 ***        
              
