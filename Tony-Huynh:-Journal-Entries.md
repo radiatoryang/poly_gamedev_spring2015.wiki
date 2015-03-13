@@ -8,6 +8,8 @@ They are "trapped" in the sense that the Rooie Rules are inherently about being 
 ### Who are the cheaters in Rooie Rules, if any? Why?
 The cheaters of Rooie Rules are the ones who exploit the subjective "rule" of allowing plays that "can't be helped". Beyond that, the ones who are obvious in their efforts to be rough with their plays are more along the lines of spoil-sports rather than cheaters. 
 
+> ROBERT: interesting choice of game to cheat at? as we mentioned in class, maybe Fluxx is one of the more cheat-resistant games, given how often the game changes? or maybe cheating at Fluxx would involve something different, like colluding with a partner or something
+
 ***
 
 # Week 4
