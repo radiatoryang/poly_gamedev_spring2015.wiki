@@ -12,6 +12,8 @@ The girls are trapped at the end of Rooie Rules when they call Rooie Rules with 
 
 The girls are the cheaters in Rooie Rules. While I believe that laying out the ground rules in the beginning of the game by calling Rooie Rules is fine, modifying them mid game for the detriment of other players (the boys) and the rules themselves is cheating. It can be argued that the boys cheated as well for using wings and slams. However, the rules only encourage players not to do that (to help little kids), so they were not technically cheating. Anytime a rule’s focus is on being nice, it is very difficult to draw the line at what is right or wrong. 
 
+> ROBERT: good cheating strategy and good reflection... interesting that you thought changing rules mid-game was cheating... but isn't that part of the game? do the boys want to win, or do the boys just want to mess things up? what is "winning" here?
+
 # Week 4
 
 ### What does the text mean by "invitation to play"?
