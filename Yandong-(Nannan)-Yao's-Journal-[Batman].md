@@ -43,3 +43,5 @@ Our midterm project focuses on competitiveness/cooperativeness between players. 
 2) The girls were trapped in the end because by inviting boys into the game, the boys played rough. The girls countered by playing within their nice parameter in an attempt to exclude boys, however, this method does not work because Rooie Rules requires all 4 players to participate. Since the girls are playing within their "nice" parameter, the boys can always take advantage of it.
 
 3) The boys who play "rough" are technically cheaters as well as the king. Because both boys and the king bend the rules of the game to satisfy their needs. However, the king is entitled to bend the rules to his or her needs, while the boys bend the rules by playing rough in order to win.   
+
+> ROBERT: as we discussed before, battleship seems cheat resistant because the logic is deterministic and maintained on a board, there is no "fuzziness" to it, your ship either got hit or it didn't... also, it's weird that you announced it was "moving battleship" and your intent to play a different variant of battleship? in this sense, there was little deceit involved, more just misunderstanding?
