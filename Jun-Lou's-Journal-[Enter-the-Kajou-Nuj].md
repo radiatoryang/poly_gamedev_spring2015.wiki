@@ -8,7 +8,7 @@ The girls are "trapped" at the end because the situation they have created for t
 ###(3) who are the cheaters in Rooie Rules, if any? why?
 While I would say people who like being jerks or trolls would be considered cheaters, in Rooie Rules it is impossible to say anyone is a cheater. The rules itself is too lenient and is bend to allow more leisurely play. Everything that would be considered bad is justified under the guise of not being able to help it and "it was an accident." Anyone can play ignorant and create a social group to back up there claim. This in turn make accusations pointless and according to the Rooie Rules is already not something that is "nice." 
 
-
+> ROBERT: good reflection on niceness, and I'm shocked that you "usually" cheat in poker??? 
 
 > ROBERT: There is no week 4 journal entry here, so it has been marked as missing / late.  
 
