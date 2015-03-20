@@ -1,3 +1,18 @@
+# Week 6
+
+### (1) Define "game development" in a digital context... what skills does it generally require? 
+
+Game development is the process of creating a game. There are many steps, challenges, and problems when creating a game and these jobs are usually divided among a team of people who specialize in a certain area such as programming, art, testing, design, etc. Within each area, different skills are required. For example, in programming, a gameplay programmer would be concerned with how objects in the game interact with players. An AI programmer on the other hand, would be concerned with how enemies and allies understand and interact with these objects. Network programmers, engine programmers, and tools programmers are also involved in different aspects of programming. The same variety of jobs within a certain area also applies to the many other skills mentioned earlier (art, testing, sound, etc.) required in game development.
+
+### (2) In the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you?
+
+None of the different industry roles Liz England wrote about surprised me as they all seemed to accurately portray a realistic example of each of the roles. The one that sounded the best to me was the “QA Tester” as I believe that doing all those things would be ideal for someone in that position. The one that sounded the worst was “Customer Support”. Through my personal experiences, customer support varies greatly and not all of them give “detailed instructions”. 
+
+### (3) Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+
+The role I chose is the AI Programmer. The AI programmer will first be using the project panel in unity to import the project and assets that he/she will be working on to begin their work. Next, they will be working on the game object list and the many components in unity to manipulate certain behaviors. They may add scripts for bot control and any triggers. They may also use the inspector panel for doing any transformations on objects as necessary in order to test the AI on that object. They will be using both the scene and game view while working. 
+
+
 # Week 5
 
 ### What game did you cheat at, and how did you cheat at it? did you confess at the end? why? 
