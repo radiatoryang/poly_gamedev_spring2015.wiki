@@ -1,4 +1,4 @@
-# Week 6
+# Week 6/7
 
 ### (1) Define "game development" in a digital context... what skills does it generally require? 
 
