@@ -6,6 +6,12 @@ In a digital context, game development is process of completing or working on a 
 Some that did surprise me were the legal person, release engineer, localization, tools programmer, and community manager because they appear to be the most overlooked (and made me think of MMORPGs). For creatives, the best roles that appear to be the case are sound designers and various artists because, although there are many drafts to finalize, once they have their list of things to create, it's a linear path from there. Based on experience, I've seen more developers and programmers pull over-nighters while running on Monster on the release date.
 
 ### Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+Role: Q&A Tester
+* **Scene View**: Test game from default view, while also testing special cases such as gameplay from a different starting position while considering visual constructs. For example, "would I get stuck on the map by moving the starting position here?"
+* **Hierarchy Panel**: Identify objects possibly causing an issue or bug in the game, and reporting to the person responsible about said bug. For example, "I rant into object X and was stuck. You can find it as an object under parent Y. Can you fix it?"
+* **Game View**: Test gameplay frame by frame and/or in real time via utilizing the play controls. This would be the main part of the Unity editor used by the tester.
+* **Project Panel**: Similar to the Hierarchy panel, it can be used to identify assets used.
+* **Inspector Panel**: Change particular properties of assets or such to fit different conditions of testing. For example, "I realized that I'd get stuck when I collide with object X. When I changed X's size, the collision works fine."
 
 # Week 5
 ### 1. What game did you cheat at, and how did you cheat at it? Did you confess at the end of the game? Why?
