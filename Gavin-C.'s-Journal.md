@@ -1,3 +1,12 @@
+# Week 6
+### Define "game development" in a digital context. What skills does it generally require?
+In a digital context, game development is process of completing or working on a digital game by an individual or a group of people with different skills to fulfill attributes of the game, such as a writer for the storyboard, an artist for the visuals and sounds, and a developer for tying it together. Elements of the games must be defined, and then brought to "life" on a digital platform via code and assets while operating within the bounds of technical constraints. For instance, don't develop a game for virtual reality when the technology doesn't exist. Other skills, in a digital context, include programming, animation, graphics and sound production, and a working knowledge of the platform to be played on.
+
+### In the Door Problem, Liz England talks about different industry roles. Were there any that surprised you? which sounds the best to you, and which sounds the worst to you? 
+Some that did surprise me were the legal person, release engineer, localization, tools programmer, and community manager because they appear to be the most overlooked (and made me think of MMORPGs). For creatives, the best roles that appear to be the case are sound designers and various artists because, although there are many drafts to finalize, once they have their list of things to create, it's a linear path from there. Based on experience, I've seen more developers and programmers pull over-nighters while running on Monster on the release date.
+
+### Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+
 # Week 5
 ### 1. What game did you cheat at, and how did you cheat at it? Did you confess at the end of the game? Why?
 The game I cheated at this week's end was one I am most familiar with, King of Tokyo, because I thought a game with that many game pieces would be interesting to manipulate.
@@ -15,6 +24,8 @@ The girls were 'trapped' at the end because they intended to play by Rooie's Rul
 Cheaters in Rooie Rules were the ones that directly violate the rules, while taking advantage of the 'niceness' of the game (the leeway excuse of being unable to help it). The game's niceness prevented players from directly calling out violations, while the violators play to the extent of stretching the excuse under the guise of "accidents." Although there is a fine line, I considered the cheaters to be those who purposely and obviously violates the rules after warnings. If upon learning of the explicit rules and getting used to the game (other players should know of the experience level of the one accused), the "I couldn't help it" excuse should no longer by valid because they are mentally able to prevent against it. 
 
 > ROBERT: good cheating narrative, and interesting take on rooie rules -- but I notice that you didn't answer the question... so who do you think were the cheaters here? what is an "explicit rule" in rooie rules, where the explicit rule seems to be "there are no explicit rules"?
+
+I guess it wasn't clear. I considered the boys who continued their roughness cheating because they violated the rules even after warning. A violation is a violation, regardless if they're new at the game. Explicit implies a clarified rule, verbal or written, after it's been made clear. I wouldn't say the explicit rules are that there are none but rather they're developed as the game goes on.
 
 # Week 4: Working with Formal Elements
 ### What does the text mean by "invitation to play"?
