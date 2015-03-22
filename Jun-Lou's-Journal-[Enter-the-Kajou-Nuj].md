@@ -1,3 +1,13 @@
+# **WEEK 6**
+###(1)define "game development" in a digital context... what skills does it generally require?
+I personally feel that game development in a digital context at the base level is tge same as game development for something tabletop. There is a need to understand 
+
+###(2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? 
+I am for the most part well aware of most of the industry roles, but I was quite surprise at the Legal role. I didn't think someone's job to was to find copyrighted material. I thought it was natural to not do something as dangerous as that. 
+
+###(3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+
+
 # **WEEK 5**
 ###(1) what game did you cheat at, and how did you cheat at it? did you confess at the end? why?
 I decided to cheat in a game of poker with my friends(no gambling just play). Whenever we play a game in the game room, there is always something random happens that distracts us. I took that time to steal cards from the deck. When I play any kind of card game I always like to keep my cards or the number of my cards hidden. I usually hide in places like my sleeve or under my leg if I am sitting on the floor. And other times I simply put all the cards in a pile and hold the cards vertically so no one knows exactly the number of cards I have. With this kind of play style that my friends are quite accustomed to, I use it to my advantage and slickly switch cards for a better hand. Normally I would tell my friends that I cheated after a game, but I decided to not to, to see if I can get away with it. I think the reason I normally confess is because I have a sense of fairness, but at the same time the reason I cheat is the exact opposite. That reason is to create excitement.  
