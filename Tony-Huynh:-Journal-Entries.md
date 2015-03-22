@@ -1,3 +1,18 @@
+# Week 6
+### Define "game development" in a digital context... what skills does it generally require? 
+
+Digital game development is being able to simulate a play environment and present a particular experience through digital means. It requires all the same skills as a traditional game developer, but with the additional requirement of being able to work with digital "tools", such as Unity. This involves understanding the basics of coding and using that to enforce the rules of your game rather than just describing them to the player. 
+
+### In the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? 
+
+There weren't too many surprising ones, but the 'Lighter' seemed pretty interesting. I never thought too much of it, but lighting in scenery and lighting as a visual cue are fairly important tasks that change a game's feel. I usually associated that task with the environment artist or the ui designer. As for which role sounds the 'best' to me, I would have to lean towards the game-play programmer since it dives deeply into the implementation of mechanics that define the game. On the other hand, the QA tester seems like the least appealing role since the act of stress testing features is incredibly tedious, albeit important. 
+
+### Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+
+The lighter would spend a great deal of time in the scene view and hierarchy panel. In the scene view, the lighter will adjust the light objects into positions that seem appropriate. This could be to provide enough vision to the player or to highlight a particular object of interest. In conjunction with that movement, the lighter may choose to rearrange the hierarchy of the light objects in order to keep the light moving in relation to other objects, such as the player. 
+
+---
+
 # Week 5
 ### What game did you cheat at and how did you cheat at it? Did you confess at the end? Why?
 I had attempted to cheat at Star Fluxx, a game based on drawing and playing cards that will change the rules and objectives as play continues on. It seemed like an easy game to cheat in since the latter half of the game gets fairly hectic and rules become hard to keep track up which allows for opportunities to cheat in subtle ways. In the beginning, the only rules in play are to draw one card and then play one card. However, by the mid-game, the rules had been draw 4 cards, play 5, and various other rules that did not impact the way that I tried to cheat. I had attempted to draw 5 cards by doing sloppy job of grabbing a bunch off the top and managed to do so a few times. Had this been any other game than Star Fluxx, it might have mattered. In the end, the additional cards had no substantial effect and the other player did not seem to notice. I did confess after the game, but it did not seem to matter. Star Fluxx is usually a hectic game and mix ups, like drawing the wrong number of cards, happens often. 
