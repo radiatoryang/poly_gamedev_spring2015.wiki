@@ -1,4 +1,5 @@
 **WEEK 6**
+
 1.) Being a game developer requires numerous skills, especially if you’re working by yourself or on a small team. Some skills can include being an artist, designer, 3d modeler, animator, lighter, sound designer, programmer, writer, or gamer. 
 
 2.) The Monetization Designer surprised me the most. The example given was, “We could charge the player $.99 to open the door now, or wait 24 hours for it to open automatically.” I find it hard to believe that that is actually someone's job somewhere. Though when I think about it, it might make sense in a game such as The Simpsons:Tapped Out. The game is made by EA, which is a large company that can afford to have a large team. The game integrates premium content into their game in such a way that you can either wait a certain amount of time for something to finish, or pay to have it finished early, such as building the Kwik-E-Mart. Someone has to determine how many donuts (premium content) it will cost to finish something early instead of waiting. There are also premium items in the game that cost donuts, and those prices need to be figured out as well. 
