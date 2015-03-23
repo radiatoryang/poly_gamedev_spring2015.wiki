@@ -1,3 +1,23 @@
+## **WEEK 6**
+
+in your journal, answer the following in 150+ words: (1) define "game development" in a digital context... what skills does it generally require? (2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? (3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
+
+1)
+
+Game development in a digital context can be described as simply as non-digital context, making a game. However, in digital game design requires a whole different area of possibly needed things. The basic idea of programming, would cover a large part of this area, but the issue now is there are many different things to do within this broad spectrum. There are people who are needed for AI, for scripting, for everything you see on the screen. Unless you have a large team, it would require a large area of knowledge, covering anything from data structures to A* to everything inbetween and beyond... or stackoverflow.
+
+2)
+
+I have read about the door problem before, so I can't say it surprised me this time. The first time, however, I found it humorous, and thought some jobs were basically the same and could be done by the same person (it was a year ago so I wasn't as knowledgeable).
+
+The best to me would be anything more logic based, or modeling animation based, so jobs like Animator or anything with the word programmer. Also QA tester, I love and will find a way to break the game within the boundaries of the game... and sometimes by editing the files... but if theres a way to break it, i will try to find it.
+
+The worse would be Customer Support.... never. And that's that.
+
+3)
+
+
+
 ## **WEEK 5**
 
 1)
