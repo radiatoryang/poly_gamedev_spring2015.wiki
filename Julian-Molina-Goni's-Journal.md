@@ -1,4 +1,7 @@
 ## Week 6/7
+
+> Unity is installed and activated on my laptop!
+
 **Define "game development" in a digital context... what skills does it generally require?**
 - Game development in a digital context is not that much different from game development in a non-digital context.  All of the steps and tips we learned earlier in this class still apply. In a digital context though, there are extra steps and extra roles that need to be filled into order to launch a successful game.  Some of the new skills are programming, sound design, animating, and debugging.  In general it requires for all involved to be very knowledgeable on the software they have to use, such as Unity or GameMaker.  For the programmers this means knowing how to code.  For the sound guys this means knowing how to read/write/perform/record music and sound effects, as well as knowing how to use music editing tools like Audacity and GarageBand.  Debugging becomes a lot more difficult and a lot more important because the players now have to interact with a system/device, instead of just their body, other players, and maybe a board or cards.  This essentially adds another few layers of things that can and will go wrong.
 
