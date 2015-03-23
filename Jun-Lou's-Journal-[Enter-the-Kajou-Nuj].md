@@ -1,12 +1,13 @@
 # **WEEK 6**
 ###(1)define "game development" in a digital context... what skills does it generally require?
-I personally feel that game development in a digital context at the base level is tge same as game development for something tabletop. There is a need to understand 
+I personally feel that game development in a digital context at the base level is tge same as game development for something tabletop. There is a need to understand the Mechanics, Dynamics, and Aethetics of the game you are making. And more so understand what is the direction of the game itself. 
 
 ###(2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? 
-I am for the most part well aware of most of the industry roles, but I was quite surprise at the Legal role. I didn't think someone's job to was to find copyrighted material. I thought it was natural to not do something as dangerous as that. 
+I am for the most part well aware of most of the industry roles, but I was quite surprise at the Legal role. I didn't think someone's job to was to find copyrighted material. I thought it was natural to not do something as dangerous as that. The Composer and the Character Artist are the best to me due to its comedic nature. The worse is the Monetization Designer because the idea of paid content bugs me greatly as consumer; however from the eyes of a designer, people need to get paid.
 
 ###(3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
 
+Most of the conceptual positions like creative director will have little to no personal interaction with Unity unless its supervising someone else. Then there are positions that create things that are not in Unity and must be imported to it. These positions would be working with the Assets tabs frequently importing and working with the Scene to apply whatever the asset is to be applied to.
 
 # **WEEK 5**
 ###(1) what game did you cheat at, and how did you cheat at it? did you confess at the end? why?
