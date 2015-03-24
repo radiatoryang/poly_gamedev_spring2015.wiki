@@ -5,8 +5,8 @@
 Game development involves problem solving skills, planning, playtesting, and a series of iterations of the games.
 
 ####In the Door Problem, Liz England talks about different industry roles... were there any that surprised you? Which sounds the best to you, and which sounds the worst to you?
-(Obvious) #1 choice: “Player: “I totally didn’t even notice a door there.” – I’m very good at not noticing things, especially when they’re necessary to gameplay.
-#2: Animator/FX Artist – I like making things interact and look cool. Movement makes things interesting. The gratification of having an object react, like emitting sparks from a door, makes games more enjoyable to play, and makes it easier for the player to understand if their actions were successful or not.
+(Obvious) 1st choice: “Player: “I totally didn’t even notice a door there.” – I’m very good at not noticing things, especially when they’re necessary to gameplay.
+2nd: Animator/FX Artist – I like making things interact and look cool. Movement makes things interesting. The gratification of having an object react, like emitting sparks from a door, makes games more enjoyable to play, and makes it easier for the player to understand if their actions were successful or not.
 
 ####Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. What task(s) would the developer do in each part of the Unity editor?
 Lighter: the lighting guy would use the lighting elements of Unity to light each area/environment of the game. Often, they’d take an environment that was already made and light it to enhance the game elements that the rest of the team previously created.
