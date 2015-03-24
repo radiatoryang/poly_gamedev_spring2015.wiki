@@ -9,7 +9,7 @@ Game development involves problem solving skills, planning, playtesting, and a s
 2nd: Animator/FX Artist – I like making things interact and look cool. Movement makes things interesting. The gratification of having an object react, like emitting sparks from a door, makes games more enjoyable to play, and makes it easier for the player to understand if their actions were successful or not.
 
 ####Pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. What task(s) would the developer do in each part of the Unity editor?
-Lighter: the lighting guy would use the lighting elements of Unity to light each area/environment of the game. Often, they’d take an environment that was already made and light it to enhance the game elements that the rest of the team previously created. Inspector/Lighting/Scene/Light (various different types of light)
+Lighter: the lighting guy would use the lighting elements of Unity to light each area/environment of the game. Often, they’d take an environment that was already made and light it to enhance the game elements that the rest of the team previously created. Inspector/Lighting/Scene/Light (various different types of light), Light/lens flare, Rendering, 
 
 
 ## Week 5
