@@ -38,3 +38,10 @@ Basketball is a fun game to watch because the action is nonstop by design. Posse
 > ROBERT: there's no week 4 assignment here, so it's been marked as missing
 
 > ROBERT: there is no week 5 assignment here, so it's been marked as missing
+
+##Homework 5
+In a digital context, game development requires the same skills required to make analogue games, such as patience for balancing and communication between developers, to figure out how different elements of the game can fit together. Digital games, however, seem to require a much keener eye for the minutiae within every asset of the game; there's just so many things involved in a video game to keep in mind. Game development, in a digital context, means using all of the abstract skills involved in analogue game development and applying them carefully with new technology, to make a potentially more immersive and expansive experience.
+
+I laughed at the bit about the Monetization Designer suggesting charging the player or making them wait in order to open a door. One that had entirely slipped my mind until I saw it was Localization, to me it sounds like a very tedious and lengthy process not only translating games but explaining or altering cultural references in it, to make sense to players in different places. 
+
+The environment artist would likely spend most of his time working in the inspector panel, as it features many of the tools needed to tweak and alter objects' appearances and preview them in real-time. I can't imagine how much time must be sunk into playing with every object's color or interaction with lighting to make it look as it should within the game.
