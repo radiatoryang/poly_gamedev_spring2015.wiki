@@ -59,3 +59,10 @@ At the end, the girls are "trapped" because they themselves have allowed the rul
 The cheaters in Rooie Rules are that there are none. The main rule determined by the game FourSquare is that the king decides the rules at the beginning of the round. If the king does not invoke RooieRules, they are simply not "playing" nice but following the main rule. If they choose to append RooieRules, they are not cheating but they are exploiting the main rule in their favor, which is usually not what FourSquares was "intended" to do.
 
 > ROBERT: good reflection... interesting that you absolve yourself of guilt in cheating if you lose!
+
+#Week 6
+Based on a great game known as "Game Dev Tycoon", digital game development requires people that are able to make a story and the dialogue that comes along with it, audio, graphics to design the world and levels, and programming for the mechanics,gameplay, and AI. 
+
+In the article, "The Door Problem", one of the roles that surprised me was the Usability Researcher. I thought QA testers were enough. I didn't expect you need someone to find people to do to be considered a role. The other ones that surprised me were the ones dealing with the production of the game in the sense of monetizing it. I always thought that it would all fall to the publishers job and not the game developers.
+
+Let's take the Gameplay Programmer. One tab that the gameplay programmer is going to use is the inspector. This way the gameplay programmer can insert the scripts to the correct objects which can be found in the hierarchy view.  To find these scripts, they're going to need to go through the project view, where they placed it. Though not completely neccessary, they could use the play scene to do some basic testing to make sure that the script works properly. Nothing too extensive compared to the QA tester.
