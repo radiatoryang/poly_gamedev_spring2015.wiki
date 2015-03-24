@@ -1,22 +1,20 @@
 ## **WEEK 6**
 
-in your journal, answer the following in 150+ words: (1) define "game development" in a digital context... what skills does it generally require? (2) in the Door Problem, Liz England talks about different industry roles... were there any that surprised you? which sounds the best to you, and which sounds the worst to you? (3) pick a role from Door Problem, and imagine which Unity tabs / panels that developer would use to do their job. what task(s) would the developer do in each part of the Unity editor?
-
 1)
 
-Game development in a digital context can be described as simply as non-digital context, making a game. However, in digital game design requires a whole different area of possibly needed things. The basic idea of programming, would cover a large part of this area, but the issue now is there are many different things to do within this broad spectrum. There are people who are needed for AI, for scripting, for everything you see on the screen. Unless you have a large team, it would require a large area of knowledge, covering anything from data structures to A* to everything inbetween and beyond... or stackoverflow.
+Game development in a digital context can be described as simply as non-digital context, making a game. However, in digital game design requires a whole different area of possibly needed things. The basic idea of programming, would cover a large part of this area, but the issue now is there are many different things to do within this broad spectrum. There are people who are needed for AI, for scripting, for everything you see on the screen. Unless you have a large team, it would require a large area of knowledge, covering anything from data structures to A* to everything in between and beyond. Also, the addition of stories, narratives, etc. adds more elements to games (not to say there are non in non-digital games).
 
 2)
 
-I have read about the door problem before, so I can't say it surprised me this time. The first time, however, I found it humorous, and thought some jobs were basically the same and could be done by the same person (it was a year ago so I wasn't as knowledgeable).
+I have read about the door problem before, and basically had the same reaction as the first time, I found it humorous, and thought some jobs were basically similar and could be done by the same person, although it may be more efficient for a large company to delegate responsibilities like that. Although what annoyed me then still annoys me now, the Monetization Designer. While a game obviously needs to make money, the mind set they make fun of is what I think is so wrong with companies like EA or many app store games.
 
-The best to me would be anything more logic based, or modeling animation based, so jobs like Animator or anything with the word programmer. Also QA tester, I love and will find a way to break the game within the boundaries of the game... and sometimes by editing the files... but if theres a way to break it, i will try to find it.
+The best to me would be anything more logic based, creative based or modeling/animation based. That is a large encompassing area, but I literally can't decide. I want to be involved in creating the ideas and mechanics, but I also like to implement things and create them. Also QA tester, I love and will find a way to break the game within the boundaries of the game... and sometimes by editing the files... but if theres a way to break it, i will try to find it.
 
 The worse would be Customer Support.... never. And that's that.
 
 3)
 
-
+I chose AI programmer (nothing to do with the fact that I've been studying for the midterm before doing this...). The AI programmer would use the project panel like everyone, but would need to use the inspection panel to go through what is needed for the object. They would have to find scripts and such from their project view, and use the game view a lot in order to test the AI.
 
 ## **WEEK 5**
 
