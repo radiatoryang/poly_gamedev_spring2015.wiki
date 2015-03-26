@@ -23,10 +23,11 @@ answer the following questions in ~100+ words:
 
 ### DEVELOP: "poetic landscape"
 * (make sure you imported the "Environment" standard assets via "Assets > Import Package > Environment")
+* a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
+* build some sort of artificial structure out of cubes / 3D primitives (a house? ancient ruins? a blimp? a car?)
 * compose a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
 * add accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html) that fits with your poem
-* a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
-* add water
+* add water (after importing Environment assets, look in \StandardAssets\Water\, etc.)
 * add fog (in the Lighting tab)
 * create a game object with a directional Wind Zone, to make trees sway
 * use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment lol**
