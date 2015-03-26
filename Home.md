@@ -27,7 +27,7 @@ HOMEWORK STARTS BELOW HERE OK??
 
 ### ADD WEEK 9 HOMEWORK (links to Unity web players) BELOW HERE ###
 
-* example: Robert, https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+* example of pasting a link: Robert (this isn't actually a poetic landscape) https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
 
         
 *** 
