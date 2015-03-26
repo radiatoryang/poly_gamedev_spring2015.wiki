@@ -13,7 +13,15 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
-# WEEK 9, POETIC LANDSCAPE
+# WEEK 9
+
+### JOURNAL: play "Proteus" and read Game Design Workshop ch. 13 "Stages of Development"
+answer the following questions in ~100+ words:
+- in the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
+- how does Proteus begin, and how does it end? is Proteus "poetic" even though there's no words, and why? what kind of emotional experience was intended?
+- do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+
+### DEVELOP: "poetic landscape"
 * (make sure you imported the "Environment" standard assets via "Assets > Import Package > Environment")
 * compose a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
 * add accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html) that fits with your poem
