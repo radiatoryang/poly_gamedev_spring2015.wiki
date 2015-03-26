@@ -12,6 +12,28 @@ TO TURN IN UNITY HOMEWORK:
 ***
 HOMEWORK STARTS BELOW HERE OK??
 ***
+
+# WEEK 9, POETIC LANDSCAPE
+* (make sure you imported the "Environment" standard assets via "Assets > Import Package > Environment")
+* compose a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
+* add accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html) that fits with your poem
+* a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
+* add water
+* add fog (in the Lighting tab)
+* create a game object with a directional Wind Zone, to make trees sway
+* use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment lol**
+* post a link to a working Unity web player, hosted on a web server (remember to upload BOTH files, .HTML and .UNITY3D), or use Itch.io (free) if you don't have a server
+* if you need extra help, first watch Beginner video lessons 1-7 and 10 here: http://unity3d.com/learn/tutorials/modules/beginner/editor
+
+### ADD WEEK 9 HOMEWORK (links to Unity web players) BELOW HERE ###
+
+* example: Robert, https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+
+        
+*** 
+      
+***     
+      
 # WEEK 6/7, GET READY FOR UNITY
 ### prep for the second half of this class
 - from now on, BRING A LAPTOP TO CLASS... there are workstations in the back of the classroom, but they are rarely updated and the lack of admin access means it breaks some things in Unity
