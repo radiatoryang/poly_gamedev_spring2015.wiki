@@ -1,3 +1,19 @@
+# Week 9
+
+### In the story about developing Flow for PS3 by *thatgamecompany*, what point(s) is Kellee Santiago making about the game development process?
+
+Santiago strongly expressed that the game development process requires passion, strict objectives, and an ability to compromise. It is one thing to feel strongly towards a game's intended features and feel, but sometimes the task is too overwhelming or unfeasible within the constraints of the publisher's deadline which is, more often than not, non-negotiable. Therefore, the team must outline the most essential aspects of the game and compromise any luxuries that might have previously been in their sights. 
+
+### How does Proteus begin, and how does it end? Is Proteus "poetic" even though there's no words, and why? What kind of emotional experience was intended?
+
+Proteus begins with the character opening their eyes to an island from the ocean and ends with their ascent into the sky as their eyes close. The journey in between can definitely be described as poetic because of its abundance of scenic landscapes and energetic wildlife. It does not take long to experience awe from the game's aesthetics and to appreciate the accompanying music. 
+
+### Do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+
+I do think the creation of Proteus took a substantial amount of time since I can imagine that the "feel" of the experience took a lot of trial and error. The art style and music are both critical for Proteus, which makes me think that the pre-production phase was the most important. Without early prototypes and play tests, it is hard to imagine that the development team knew that this particular style of art and music would achieve the experience they wanted to express. 
+
+---
+
 # Week 6
 ### Define "game development" in a digital context... what skills does it generally require? 
 
