@@ -40,7 +40,7 @@ answer the following questions in ~100+ words:
 
 * Gavin's: https://dl.dropboxusercontent.com/u/104319776/Poetic%20Landscape/Poetic%20Landscape.html
 
-* Garzen's: http://garz3n.itch.io/poetic-landscape?secret=L7i5hQ1kqBHBzYJez6tNt7g084M
+* Garzen's: http://garz3n.itch.io/poetic-landscape
 
 * Tony's: http://th1142.itch.io/poetic-landscape
 
