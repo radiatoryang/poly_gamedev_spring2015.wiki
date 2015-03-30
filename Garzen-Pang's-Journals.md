@@ -1,3 +1,17 @@
+# Week 9
+
+### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
+
+In developing Flow for the PS3, Kellee Santiago makes several important points. The first is in regards to the deadline. “You make it, or you die” (Fullerton 380). The deadline was extremely important and stressful as the game had to be shippable, not crash, meet requirements, and stand alongside other Sony games in development. In addition, bug fixing and optimizations had to be accounted for as it took up a chunk of production time. The strict deadline was the “huge difference between academic and professional development” (Fullerton 380). Santiago also learned the importance of simplifying and made sure that the core of the game and how the game and the players felt was the highest priority. Santiago was not afraid to cut things to make sure the core game was fun. Santiago also provides a “word of warning: a simple, elegant design solution is often the most complicated to implement” (Fullerton 381). 
+
+### How does Proteus begin, and how does it end? is Proteus "poetic" even though there's no words, and why? what kind of emotional experience was intended?
+
+Proteus begins with the player opening their eyes to a large, mysterious world before them. There is water all around you and an island in front of you. After making your way to the island, you are in a bright, colorful world full of nature and “life”. As you explore the island, you end up traveling to other mysterious islands as well. Proteus ends with the player closing their eyes and leaving the dream state of the island. I think Proteus is very poetic. Throughout the game, the player becomes fully immersed into the world because of its combination of accurate sounds of wildlife and day/night cycle affecting everything around you. The game’s strong soundtrack is also cleverly placed so you can really feel like you are entering into a different landscape. For example, the soundtrack stops and resumes when you enter a snowy mountaintop and leave it, respectively. The views of the world are also very beautiful and I found myself stopping sometimes to hear the crickets chirping and the rain dropping while looking at the landscape from a mountaintop. I believe Proteus is supposed to make the player feel relaxed and meditative. 
+
+### Do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+
+I think Proteus took a long time to make. While the concept of the game may seem simple, a lot of thought was put into the game. I believe that the pre-production phase was the most important part of the game. Having an initial prototype to playtest will help determine if the game should even continue in production. In addition, during this time, the team can see if they can successfully capture the feel of the game and make sure the core of the game can be felt by the player. During this phase, the team may also take risks and see what works and what doesn’t. 
+
 # Week 6/7
 
 ### (1) Define "game development" in a digital context... what skills does it generally require? 
