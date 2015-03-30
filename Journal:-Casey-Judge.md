@@ -1,5 +1,14 @@
 # Journal
 
+## Week 8
+#### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
+
+#### How does Proteus begin, and how does it end? is Proteus "poetic" even though there's no words, and why? what kind of emotional experience was intended?
+
+#### Do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+
+
+
 ## Week 6/7
 ####Define "game development" in a digital context... what skills does it generally require?
 Game development involves problem solving skills, planning, playtesting, and a series of iterations of the games.
