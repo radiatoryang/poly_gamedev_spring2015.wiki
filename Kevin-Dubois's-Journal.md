@@ -1,3 +1,14 @@
+# Week 9: Proteus
+
+### in the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
+One big point that Kellee Santiago made in her story was the importance of deadlines, and how crucial they are to the success of your game. She summed it up in one sentence: "_You make it, or you die._" She described that there are so many factors that you have to account for in the game-making process that could screw up your deadline goal. Sometimes, you may have to simplify your idea in order to get it finalized in time.
+
+### how does Proteus begin, and how does it end? is Proteus "poetic" even though there's no words, and why? what kind of emotional experience was intended?
+Proteus begins with the player opening his or her eyes just off the coast of a vast, vibrant, randomly generated landscape. The player is free to explore the lush, colorful, low-resolution terrain before them. As the game progresses, the expressive background music grows ever more eerie, along with the landscape, until the player is met with a climax of some sort at the end. The player begins to levitate as he/she begins to notice a giant bright strip across the sky. At this point, the player feels as if he/she is in a trance, and shortly after the game ends. I would say that the game is extremely poetic - I feel a range of emotions as I go through the game. I feel like this game was intended to feel spiritual, intoxicating, and mysterious.
+
+### do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+I certainly think Proteus took a long time to make, because, while at first glance the game is simple and short, but in reality it took much skill to craft the finished product it became. I believe that the production phase of Proteus's development probably took the longest, because this is where all the ideas needed to come together. All the intricate audio and sound effects needed to sync with the player's actions, they needed to make sure that the randomly generated maps didn't break, among many other things.
+
 ***
 
 # Week 5: Cheating and Rooie Rules
