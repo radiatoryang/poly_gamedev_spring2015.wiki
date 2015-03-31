@@ -1,4 +1,18 @@
-## **WEEK 6**
+## **WEEK 9**
+
+1)
+
+Basically, know the whole idea and don't just jump into it excited about one aspect of the game, with nothing else thought out. Making a game isn't easy and designing every aspect, including what players feel, the mechanics and even the style, should be planned out before you start.
+
+2)
+
+Proteus begins with you somewhere unknown, floating offshore of some island. It end with you floating into the sky, yet there seems to be different endings, depending on what you had done. Honestly, I don't know what was meant to be felt, I honestly don't get feelings from art and this game felt more like an art game to me, as it focused more on sound design and visuals (not meant negatively, I enjoyed the sound design). As for what I think of it, you are dead, and that is your spirit, why else can you float on water, teleport and at the end float away. I'm probably wrong on that.
+
+3)
+Proteus took a while to make because it was a small team who made it. As for what they focused on, it was clearly the aesthetics of the game. The sound and imagery are always most obvious and attention grabbing as the most important aspect. There's basically no complex mechanics in the game, players walk, get to objective, watch visual, repeat.
+
+
+## **WEEK 6/7**
 
 1)
 
