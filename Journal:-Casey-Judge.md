@@ -4,8 +4,11 @@
 #### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
 
 #### How does Proteus begin, and how does it end? Is Proteus "poetic" even though there's no words, and why? What kind of emotional experience was intended?
+Proteus begins by dropping the player into a green, semi-forested, semi-meadow landscape. The player wanders around this landscape in a 1st person view, watching the landscape change as they explore. By the time one reaches the end of the game, things start looking more abstract, and the sky looks like a blueish-toned version of the Aurora Borealis. The ground is foggy and it's hard to tell where you're supposed to be, then it ends abruptly in a pixelated eye-shutting motion and moves on to the credits.
+I would consider Proteus poetic, yes. It doesn't necessarily need words to create a story and a setting for the player, it uses other elements, like visuals and music, to convey the same feelings that words might convey in a classic written poem.
 
 #### Do you think Proteus took a long time to make? Which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+I can imagine that yes, Proteus DID take a long time to make. It seems the more stylized and simplistic-LOOKING something is, the more time and effort it actually took to make. The game is unique, and used graphical elements unlike most other games. I would say that the concept phase most likely took the most time for this game, considering its unique visual style and the gameplay is very different from most popular games. Getting a game like Proteus going must be a huge challenge for the game designers.
 
 
 
