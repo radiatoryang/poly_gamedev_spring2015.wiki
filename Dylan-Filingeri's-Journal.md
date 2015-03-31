@@ -1,4 +1,5 @@
-**WEEK 7**
+**WEEK 9**
+
 Kellee Santiago is making the point that you need to know the core of the game you are making from the very beginning, as it will help you handle the “difficult design and production challenges of developing a video game.” It is important to know what you want the player to feel and what the fun in your game is. 
 
 Proteus begins with you in the water, at a distance from an island. You walk to the island and explore the area that was randomly generated. Proteus ended for me when I got tired of walking around. I’m not entirely sure if there is a “winstate” in the game, although I did make it to the second level, so maybe there is. Proteus is “poetic” because of its aesthetic. The game’s use of colors, simple shapes, and sounds manages to create a beautiful world to explore. The kind of emotional experience intended for the player is one of intrigue in exploring the world and looking at everything in wonder. 
