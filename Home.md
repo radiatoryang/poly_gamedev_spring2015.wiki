@@ -70,7 +70,9 @@ http://et926.itch.io/hw1-poetic-landscape
 
 * Julian's:
 http://julianmg.itch.io/jmg-poetic-landscape
-        
+
+* David's:
+  http://davidtannyu.itch.io/poet-scene      
 *** 
       
 ***     
