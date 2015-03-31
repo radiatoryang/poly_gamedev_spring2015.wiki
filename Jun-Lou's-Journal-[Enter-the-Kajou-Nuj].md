@@ -1,5 +1,14 @@
 # **WEEK 9**
 ###in the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
+I believe Kellee Santiago was trying to point out that the development process of creating a game is somewhat unpredictable. Throughout the stages of development, Kellee encounter new obstacles and had to find different ways to cope with the process. There was the fact that they were developing the game alongside the development of the PS3. A lot of unknown variables and risks were taken to get the development process rolling. 
+
+###how does Proteus begin, and how does it end? is Proteus "poetic" even though there's no words, and why? what kind of emotional experience was intended?
+Proteus begins with placing the player, in first-person view, on a generated piece of land. The player explores the colorful world until they reach an area with an aurora. The player can walk towards over clouds until the game ends. Proteus is extremely poetic and has this adventure vibe to it. The use of music and vibrant colors allows the player to submerge into a world of "art." The areas the player explores makes the player feel different moods and experiencing many emotions as their "journey" goes on. I personally believe that I was suppose to feel a feeling relaxation and tranquility; to feel one with our surroundings.
+
+###do you think Proteus took a long time to make? which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
+
+A game like Proteus seems like it didn't take too long to make, but from what I learned from the story about the development of flOw, I believe that it probably took a couple of years possibly to make. In Kellee Santiago's story, she said that trying to keep a game simple is actually harder to make. I think that Proteus probably prioritized the pre-production stage and the production stage to be the most important. During those stages it was up to the team to create and modify their pitch to become what they want it to be. And like most teams that work together, there will be colliding ideas. Some ideas will be scrapped and others implemented; however, Proteus is a very simple game so the direction they were heading had to be finalize before anything else.
+
 
 
 # **WEEK 6**
