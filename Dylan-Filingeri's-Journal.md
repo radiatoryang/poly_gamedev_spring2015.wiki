@@ -1,3 +1,11 @@
+**WEEK 7**
+Kellee Santiago is making the point that you need to know the core of the game you are making from the very beginning, as it will help you handle the “difficult design and production challenges of developing a video game.” It is important to know what you want the player to feel and what the fun in your game is. 
+
+Proteus begins with you in the water, at a distance from an island. You walk to the island and explore the area that was randomly generated. Proteus ended for me when I got tired of walking around. I’m not entirely sure if there is a “winstate” in the game, although I did make it to the second level, so maybe there is. Proteus is “poetic” because of its aesthetic. The game’s use of colors, simple shapes, and sounds manages to create a beautiful world to explore. The kind of emotional experience intended for the player is one of intrigue in exploring the world and looking at everything in wonder. 
+
+Looking up the Proteus development, Ed Key began developing the game in 2008 and it wasn’t released until 2013. If the game were developed by a large team then the game wouldn’t not have taken a long time to make. However, since it was only developed by two people, the game took a significant amount of time to make. I think that the production of the game was the most important in developing Proteus since it is the aesthetic that makes the game significant. Yes, the pre-production was important in getting the code to randomly generate a world, have a player walk around it, etc., but it is the polished sound effects, the simple but beautiful environment, the animations, the use of colors, that makes it truly great. The aesthetic of the game is the entirety of the game, since there aren’t any mechanics to the game besides just walking around and looking for objects in the game that will do something when you walk into or near them.
+
+
 **WEEK 6**
 
 1.) Being a game developer requires numerous skills, especially if you’re working by yourself or on a small team. Some skills can include being an artist, designer, 3d modeler, animator, lighter, sound designer, programmer, writer, or gamer. 
