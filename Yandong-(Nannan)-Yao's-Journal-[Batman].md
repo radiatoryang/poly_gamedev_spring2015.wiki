@@ -54,7 +54,7 @@ Our midterm project focuses on competitiveness/cooperativeness between players. 
 
 3) In the scene view, the developer will place a door and edit its position and size. The game view will present the door in its final form to the gamer when the game is running. The other panels will handle how the door is handled in a hierarchy in reference to other objects, how certain components of the door reacts to in game scenarios or items.  
 
-Week 9
+#**Week 9**#
 
 Kellee Santiago describes the game development process as challenging and narrowing the news into 3 points. Designing controls for the player, developing a game on a platform and finding compatibility in graphics. These can be elaborated as identifying all aspects of the game and then begin developing, allocating time for this process. When the deadline approaches, the game development should be almost complete and all efforts go polishing and into bug fixing before releasing the game to public. 
 
