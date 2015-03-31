@@ -58,7 +58,7 @@ http://kajounuj.itch.io/poetic-landscape-forest-of-unknown
 * Dylan:
 http://dylanfilingeri.itch.io/poeticlandscape
 
-*Nannan:
+* Nannan's:
 http://nanofication.itch.io/poetic-landscape-homework
         
 *** 
