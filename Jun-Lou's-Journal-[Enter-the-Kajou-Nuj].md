@@ -11,7 +11,7 @@ A game like Proteus seems like it didn't take too long to make, but from what I 
 
 
 
-# **WEEK 6**
+# **WEEK 6/7**
 ###(1)define "game development" in a digital context... what skills does it generally require?
 I personally feel that game development in a digital context at the base level is tge same as game development for something tabletop. There is a need to understand the Mechanics, Dynamics, and Aethetics of the game you are making. And more so understand what is the direction of the game itself. 
 
