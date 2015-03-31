@@ -64,6 +64,9 @@ http://nanofication.itch.io/poetic-landscape-homework
 * Larysa's:
 http://lary5a.itch.io/poetic-landscape
 [but I lost my trees :( ]
+
+* Eric's"
+http://et926.itch.io/hw1-poetic-landscape
         
 *** 
       
