@@ -27,6 +27,8 @@ HOMEWORK STARTS BELOW HERE OK??
 - change all the default Unity colors
 - let us press [Space] to start the machine
 - camera: you choose! either (a) zoomed-out static cam, or (b) dynamic cam, a cam parented to a falling physics cube? etc.
+- Rube Goldberg machine example: https://www.youtube.com/watch?v=qybUFnY7Y8w
+- Unity video resource tutorial about Rigidbodies: http://unity3d.com/learn/tutorials/modules/beginner/physics/rigidbody
 
 ### ADD WEEK 10 HOMEWORK BELOW HERE ###
 
