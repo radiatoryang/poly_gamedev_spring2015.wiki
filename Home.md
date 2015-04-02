@@ -13,6 +13,24 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+# WEEK 10
+
+### JOURNAL: read ch. 8 of Game Design Workshop, and play "Crayon Physics" for 30+ minutes (demo is ok)
+* Crayon Physics:
+
+### DEVELOP: a Rube Goldberg machine
+- 7+ phases (1 domino != 1 phase, 20 dominos == 1 phase)
+- add school appropriate music (Ok Go is banned)
+- change all the default Unity colors
+- let us press [Space] to start the machine
+- camera: you choose! either (a) zoomed-out static cam, or (b) dynamic cam, a cam parented to a falling physics cube? etc.
+
+### ADD WEEK 10 HOMEWORK BELOW HERE ###
+
+     
+      
+          
+
 # WEEK 9
 
 ### JOURNAL: play "Proteus" and read Game Design Workshop ch. 13 "Stages of Development"
