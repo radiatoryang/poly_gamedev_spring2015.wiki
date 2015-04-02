@@ -25,7 +25,7 @@ HOMEWORK STARTS BELOW HERE OK??
 - 7+ phases (1 domino != 1 phase, 20 dominos == 1 phase)
 - add school appropriate music (Ok Go is banned)
 - change all the default Unity colors
-- let us press [Space] to start the machine
+- let us press [Space] to start the machine!... you will need to use CODE (look on the main github repo page for examples), maybe it will move a box to push a ball, or maybe it will move a platform to let a cube drop below, etc.
 - camera: you choose! either (a) zoomed-out static cam, or (b) dynamic cam, a cam parented to a falling physics cube? etc.
 - Rube Goldberg machine example: https://www.youtube.com/watch?v=qybUFnY7Y8w
 - Unity video resource tutorial about Rigidbodies: http://unity3d.com/learn/tutorials/modules/beginner/physics/rigidbody
