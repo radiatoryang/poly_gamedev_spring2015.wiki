@@ -1,3 +1,19 @@
+***
+
+# Week 10: Crayon Physics / Prototyping
+
+### according to Fullerton, what are the 4 different types of prototypes?
+Fullerton cites the four different types of prototypes as game mechanics, aesthetics, kinesthetics, and
+technology. Game mechanics are discrete features of the formal aspects of the game, and prototyping of game mechanics are usually done to test out a gameplay question you have that cannot be answered conventionally. Aesthetics are the visual and aural dramatic elements of your game, and can sometimes help with the prototyping of game mechanics. Kinesthetics are the “feel” of the game, how the controls feel, and how responsive the interface is, among other things, and can only be prototyped digitally. Technology prototypes are models of all of the software that it will take to make the game work technically.
+
+### what kind of prototype was Crayon Physics, do you imagine? why do you say that? cite specific features or aspects of the game.
+I would say that Crayon Physics was a game mechanics prototype. I would say this because one of the biggest aspects of the game is how the game's objects react with the objects that the user creates. Since the user draws in whatever he/she would like, this creates tons of different possibilities of how objects can react with user-created objects. The game needs to realize what kind of shape the user has drawn, and then apply physics to that object. These game mechanics are unique to this game.
+
+### which type of prototype is most important to you, personally as a developer, and why?
+I would say that game mechanics are the most important prototype to me as a developer. Game mechanics are the bulk of what makes a game actually good. You could have great aesthetics , kinesthetics, and game technology, but without great game mechanics, the game will be boring. They're what make the game fun and addicting - unique or interesting game mechanics that hook you to the game itself.
+
+***
+
 # Week 9: Proteus
 
 ### in the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
