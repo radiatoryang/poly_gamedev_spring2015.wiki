@@ -1,3 +1,11 @@
+**WEEK 10**
+
+The four different types of prototypes are game mechanics, aesthetics, kinesthetics, and technology. Game mechanic prototypes focus on the “discrete features of the formal aspects of the game”, aesthetic ones focus on the visual and aural elements of the game, kinesthetic ones focus on the “feel” of the game (controls, interface responsiveness, etc.), and technology ones focus on the models of the software that it will take to make the game work.
+
+Crayon Physics seems like it was a technology prototype. The game relies on drawing 2D shapes and having them become 2D physics objects in the game. This technology had to be invented and it is the basis for the whole game. It reminds me of something like Scribblenauts, which lets you type any word of an object and have it appear in the game. The aesthetics for Crayon Physics could be prototyped quickly in photoshop or on paper, the game mechanics involve basic level design, and the feel of the game just involves drawing the objects and rolling the ball. The technology of Crayon Physics is what makes it innovative and fun.
+
+The prototype that is most important to me would be prototyping technology. My roommate (a comp science major) and I had wanted to make a specific game for over a year, but I had no idea how to code so I didn’t think I could make it without him. However, I started to learn Game Maker by watching an RPG tutorial series online, and started making the game by copying the code in the tutorials, and tweaking it to get it to fit my game. More and more the code started to make sense, and I was able to learn the basics of coding through Game Maker. Without prototyping the technology, I would not have been able to make a digital game, as before that I was just drawing out the levels and story boarding the game on paper. 
+
 **WEEK 9**
 
 Kellee Santiago is making the point that you need to know the core of the game you are making from the very beginning, as it will help you handle the “difficult design and production challenges of developing a video game.” It is important to know what you want the player to feel and what the fun in your game is. 
