@@ -1,6 +1,9 @@
 # Journal
 
-## Week 8
+## Week 10
+
+
+## Week 8/9
 #### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
 Santiago notes that when trying to meet deadlines on games, especially on complex games, that developers need to simplify their game and their process to get to the basics of what they want the player to experience. She states that the core objective of the game, and how the player experiences the game, is what should drive the game development process from the very beginning.
 
