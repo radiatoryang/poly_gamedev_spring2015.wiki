@@ -1,3 +1,13 @@
+# Week 10
+### According to Fullerton, what are the 4 different types of prototypes?
+According to Fullerton, the four different types of prototypes are 'game mechanics,' 'technology,' 'kinesthetics,' and 'aesthetic.' Game mechanics value the 'discrete features of the formal aspects,' such as how the physical procedure of how the game is played impacts gameplay. Aesthetics concentrates on 'the visual and aural dramatic elements,' such as with storyboards to show a visual sequence and structure. 'Kinesthetics' describes and focuses on 'the feel' of the game, such as 'how responsive the interface is.' Lastly, 'technology' focuses on the 'models of all the software that it will take to make the game work technically.'
+
+### What kind of prototype was Crayon Physics, do you imagine? Why do you say that? Cite specific features or aspects of the game. 
+I would imagine that that Crayon Physics is primarily a technology prototype, more than the other categories. This is primarily because, from a developmental process, their program needs to be able to recognize the player's intent - whether they want to draw an axis (circle-stroke) or if they are drawing an object/shape. It was almost as if the program knew or learned quickly because colors associate to the different types of strokes available to the player quickly changes to the player's intent. That implies that the AI system for the game, which is associated with technological prototypes, is implemented intensively. The aesthetics were minimally colored and primarily paths. The kinesthetics, which is the responsiveness of the interface, can be prototyped with drawing (because the game requires you to "draw"). Similarly, the game mechanics prototype, with the focus on gameplay, is done through perhaps paper drawings of level designs. Thus, the technological prototype is the best suited category because that is what makes Crayon Physics unique.
+
+### Which type of prototype is most important to you, personally as a developer, and why? 
+As a developer and a player, I believe gameplay is the most important aspect that sells a game to me. Thus, I believe that game mechanics is important to hook a player into a game and, similarly, a developer develops for themselves and the players. Of course, the interface is important as well because I don't want to get frustrated with the controls (but that can be adjusted quickly on a digital platform).
+
 # Week 9
 ### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
 
