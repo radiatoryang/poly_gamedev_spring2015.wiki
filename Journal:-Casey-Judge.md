@@ -22,7 +22,7 @@ I would consider Proteus poetic, yes. It doesn't necessarily need words to creat
 #### Do you think Proteus took a long time to make? Which of the 5 "stages of development" (the upside down pyramid diagram) do you think was most important to developing Proteus, and why?
 I can imagine that yes, Proteus DID take a long time to make. It seems the more stylized and simplistic-LOOKING something is, the more time and effort it actually took to make. The game is unique, and used graphical elements unlike most other games. I would say that the concept phase most likely took the most time for this game, considering its unique visual style and the gameplay is very different from most popular games. Getting a game like Proteus going must be a huge challenge for the game designers.
 
-
+> ROBERT: good reflection on the reading and the poetry of Proteus, and how it doesn't rely on words!
 
 ## Week 6/7
 ####Define "game development" in a digital context... what skills does it generally require?
