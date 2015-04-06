@@ -1,3 +1,14 @@
+# **WEEK 10**
+###according to Fullerton, what are the 4 different types of prototypes?
+The 4 different types of prototyping are Game Mechanic, Aesthetics, Kinesthetics, and Technology. We define game mechanics as the "Discrete features of the formal aspects" of the game. When we are prototyping for this we make many different prototypes and see what works and what doesn't and use that knowledge to either keep the feature or improve on it. Aethetics deals with the "visual and aural dramatic elements" in the game. Although, most of the time we don't worry about this, sometimes you want to appeal to people a little better. Kinesthetics is the "feel" of the game. And finally the technology prototyping deals seeing if the models of the software works or not.
+
+###what kind of prototype was Crayon Physics, do you imagine? why do you say that? cite specific features or aspects of the game.
+I felt that Crayon Physics was probably a technology prototype. Without the working software to make drawings or 2D drawings to be exact come to life and be used, the other prototypes would not happen. Game mechanics would simply just the level design, the aesthetics is something that could have been anything related to "drawing" and would worked fine, and Kinesthetics comes with the free will of drawing something. In a way it reminds me of early days of Scribblenauts, where I could draw whatever I want for certain parts of the story. I had so much fun making the most elaborate spaceship, only for it to fly as fast as the box the kid next to me drew.
+
+###which type of prototype is most important to you, personally as a developer, and why?
+As a developer, I personally find that game mechanics prototyping is important. Many have said countless times, but a game doesn't need to look so high quality to be fun so aesthetics wouldn't be so high. But prototyping on game mechanics prepares to make the game that you make, unique. I as a developer also want to feel as the player feels. If the player enjoys certain features of a game, I would like to give it to them. If they don't like a mechanic, get rid of it or redo it. The player's experience at the end of the day revolves around what the player can do in the game within the game's rules.
+
+
 # **WEEK 9**
 ###in the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
 I believe Kellee Santiago was trying to point out that the development process of creating a game is somewhat unpredictable. Throughout the stages of development, Kellee encounter new obstacles and had to find different ways to cope with the process. There was the fact that they were developing the game alongside the development of the PS3. A lot of unknown variables and risks were taken to get the development process rolling. 
