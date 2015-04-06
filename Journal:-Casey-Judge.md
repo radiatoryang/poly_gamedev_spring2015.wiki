@@ -1,6 +1,11 @@
 # Journal
 
 ## Week 10
+#### According to Fullerton, what are the 4 different types of prototypes?
+
+#### What kind of prototype was Crayon Physics, do you imagine? Why do you say that? Cite specific features or aspects of the game.
+
+#### Which type of prototype is most important to you, personally as a developer, and why?
 
 
 ## Week 8/9
