@@ -12,6 +12,8 @@ Proteus begins with the character opening their eyes to an island from the ocean
 
 I do think the creation of Proteus took a substantial amount of time since I can imagine that the "feel" of the experience took a lot of trial and error. The art style and music are both critical for Proteus, which makes me think that the pre-production phase was the most important. Without early prototypes and play tests, it is hard to imagine that the development team knew that this particular style of art and music would achieve the experience they wanted to express. 
 
+> ROBERT: good reflection on reading and Proteus... indeed, I imagine the art and music and feel DID take a lot of time to iterate and get right!
+
 ---
 
 # Week 6
