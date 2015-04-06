@@ -2,10 +2,13 @@
 
 ## Week 10
 #### According to Fullerton, what are the 4 different types of prototypes?
+Game mechanics, kinesthetics, aesthetics, technology.
 
 #### What kind of prototype was Crayon Physics, do you imagine? Why do you say that? Cite specific features or aspects of the game.
+I would assume the Crayon Physics focused mainly on the game mechanics prototype. The game features very basic shapes and aesthetic elements, with limited instruction for the user. However, the physics aspect of the game is highly accurate, and the game's drawing and dropping shape technique seems to be the focus for the prototype. The purpose of the game is to knock a circular "ball" off of a platform and knock it into a star placed somewhere in the layout of the level. The shapes are crude, but the mechanics that help the player to knock the ball into the star are spot on.
 
 #### Which type of prototype is most important to you, personally as a developer, and why?
+I would say the kinesthetics element, the "feel" of the game, is most important. If a game doesn't feel fun to play, almost every other element in the game will be ruined. One can be playing a beautifully designed game with state of the art technology, but if the game makes the player feel uncomfortable and angry while playing, there's no point in moving forward with the prototype before it's made enjoyable to play.
 
 
 ## Week 8/9
