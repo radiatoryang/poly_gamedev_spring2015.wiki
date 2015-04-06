@@ -11,6 +11,8 @@ Proteus begins with the creation of the environment and the slow fade-in from bl
 
 I definitely think Proteus took a long time to make because when I was playing with a colleague, the emergence scene took place in different locations. This implies that, rather than the pre-production phrase, the production phase probably took the longest. It appeared that flOw already knew what its intended purpose was and creating/play-testing the initial prototype didn't appear too hard. But because the number of assets required (sprites, color, music), I would assume the production phase would take the longest but also in the development, developers would need to test whether the scenes generated fit with the initial prototype's mood. Reason being, each "world"'s combination of atmosphere should create that poetic purpose.
 
+> ROBERT: good analysis and reflection, sorry Proteus didn't affect you more!
+
 # Week 6
 ### Define "game development" in a digital context. What skills does it generally require?
 In a digital context, game development is process of completing or working on a digital game by an individual or a group of people with different skills to fulfill attributes of the game, such as a writer for the storyboard, an artist for the visuals and sounds, and a developer for tying it together. Elements of the games must be defined, and then brought to "life" on a digital platform via code and assets while operating within the bounds of technical constraints. For instance, don't develop a game for virtual reality when the technology doesn't exist. Other skills, in a digital context, include programming, animation, graphics and sound production, and a working knowledge of the platform to be played on.
