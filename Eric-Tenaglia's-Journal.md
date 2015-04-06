@@ -11,7 +11,8 @@ Proteus begins with you somewhere unknown, floating offshore of some island. It 
 3)
 Proteus took a while to make because it was a small team who made it. As for what they focused on, it was clearly the aesthetics of the game. The sound and imagery are always most obvious and attention grabbing as the most important aspect. There's basically no complex mechanics in the game, players walk, get to objective, watch visual, repeat.
 
-
+> ROBERT: good reflection, and I think you interpretation of the ending is reasonable -- you should reconsider your feelings about art though, maybe you just need to find the right art that speaks to you, keep looking at art and you'll find it
+     
 ## **WEEK 6/7**
 
 1)
