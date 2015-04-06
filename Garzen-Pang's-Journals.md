@@ -12,6 +12,8 @@ Proteus begins with the player opening their eyes to a large, mysterious world b
 
 I think Proteus took a long time to make. While the concept of the game may seem simple, a lot of thought was put into the game. I believe that the pre-production phase was the most important part of the game. Having an initial prototype to playtest will help determine if the game should even continue in production. In addition, during this time, the team can see if they can successfully capture the feel of the game and make sure the core of the game can be felt by the player. During this phase, the team may also take risks and see what works and what doesn’t. 
 
+> ROBERT: good analysis and reflection, and I think your interpretation of Proteus is reasonable!
+
 # Week 6/7
 
 ### (1) Define "game development" in a digital context... what skills does it generally require? 
