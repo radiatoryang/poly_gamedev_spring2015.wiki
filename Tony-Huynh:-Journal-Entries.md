@@ -1,3 +1,15 @@
+# Week 10
+### According to Fullerton, what are the 4 different types of prototypes?
+Fullerton states that the four different types of prototypes are broken down to focus on "game mechanics, aesthetics, kinesthetics, and technology" (Fullerton, 213). Prototyping game mechanics means addressing the core features of the game that the user will be executing regularly, but doing so with just the bare minimum in mind. The primary actions and elements of the game are present, but not necessarily perfected. This carries true to the other kinds of prototypes as well. In aesthetic prototypes, the focus is on the "visual and aural dramatic elements of your game", but only to the extent where the essence of the game can emerge (Fullerton, 216). This can include the primary storyboards, simplified character models, and music, but not to a great extent. This also somewhat ties into the kinesthetic prototypes that aim to achieve the "feel" of the game, which might lead it to simply be an animation of what should be the final result. Lastly, technology prototypes aim to create a first-look at what tools will be needed to compose the final game. 
+
+### What kind of prototype was Crayon Physics, do you imagine? Why do you say that? Cite specific features or aspects of the game.
+Crayon Physics feels like a game mechanics prototype since it is so oriented towards being able to draw your own objects to affect the environment. For example, there is minimal influence from the other objects in the game that leads to a non-linear style of gameplay. There is free range on how you can use the game's mechanics to complete any level. 
+
+
+### Which type of prototype is most important to you, personally as a developer, and why?
+I feel like kinesthetics is most important to me since I can only enjoy development when I know what to aim towards. The "feel" of the game needs to be fleshed out so that I can clearly identify when the result of some code is not right. Having a kinesthetic prototype (or even game mechanic prototype) is crucial to being able to speed up development and make the process more enjoyable and satisfying. 
+
+---
 # Week 9
 
 ### In the story about developing Flow for PS3 by *thatgamecompany*, what point(s) is Kellee Santiago making about the game development process?
