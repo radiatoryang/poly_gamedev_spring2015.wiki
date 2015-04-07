@@ -2,6 +2,21 @@
 
 1)
 
+Technology, mechanics, kinesthetics, and aesthetics. Technology is the software that makes the game work. Mechanics are the formal features of the game. Kinesthetics is how the game feels to players. Aesthetics is how the game is designed, such as looks and sound.
+
+2)
+
+ Crayon Physics was most likely a technology prototype. The game needed to have software that was able to interpret user input, translate that into game objects and apply the appropriate use of that object. It needed to work properly and provided and entertaining game. The rest of the game, while important, was clearly as focused on in prototyping. The aesthetics are fairly simple, but provide the appropriate vibe in the kinesthetics area. Mechanics are fairly simple, shape and 2D physics.
+
+3)
+
+This is both an easy and hard question, but I would prioritize technology first. If a game has no backbone and cannot run the way it is intended to, then it is doomed to fail. Since my ideas tend to be more complex, it is important to have the base working before expanding too far into others. Of course I personally would not be anywhere near satisfied with just a technically good game. All four aspects would have to be completed to equal before I would be satisfied with it ( I could go on for hours about world building and how mechanics of a game I'm working on would make players feel... still only in planning stages sadly...).
+
+
+## **WEEK 9**
+
+1)
+
 Basically, know the whole idea but never know what to expect. Making a game isn't easy and designing every aspect, including what players feel, the mechanics and then optimizing it and fixing bugs can be extremely stressful. Not to mention making the deadlines. Not being afraid to cut things from a game it important, and making something that works seems more important that a giant game full of bugs.
 
 2)
