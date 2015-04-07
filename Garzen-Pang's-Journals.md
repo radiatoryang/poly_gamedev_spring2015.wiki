@@ -1,3 +1,17 @@
+# Week 10
+
+### According to Fullerton, what are the 4 different types of prototypes?
+
+The 4 different types of prototypes are game mechanics, kinesthetic, technology, and aesthetics. Game mechanics are the “discrete features of the formal aspects of the game” (Fullerton 214). The aesthetics are the “visual and aural dramatic elements of your game” (Fullerton 216). Kinesthetic is how the game feels in regards to the controls, the interface, etc. and technology prototypes are the models of the software that is required to make the game work technically. 
+
+### What kind of prototype was Crayon Physics, do you imagine? why do you say that? cite specific features or aspects of the game. 
+
+I believe that Crayon Physics is a game mechanics prototype. The game places a lot of emphasis on drawing figures, the physics of each drawn object, and how they interact with other objects in the game world. During the game, players may draw and create any figure they can think of to help guide a ball to reach a star (usually in another location). By creating a bridge perhaps to link two objects in the game world, the ball is able to reach the star on that particular level. 
+
+### Which type of prototype is most important to you, personally as a developer, and why?
+
+I believe that the kinesthetic prototype is the most important to me. The “feel” of the game is incredibly important. Among many similar games of the same genre, the game that “feels” the best will stand out to me and keep me playing it compared to its competitors. As a developer, this is also important as you want the player to be engaged in your game and enjoy playing it.  
+
 # Week 9
 
 ### In the story about developing Flow for PS3 by thatgamecompany, what point(s) is Kellee Santiago making about the game development process?
