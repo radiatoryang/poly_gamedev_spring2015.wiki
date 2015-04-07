@@ -68,3 +68,12 @@ Proteus welcomes its user by awakening it into it’s bright yet simplistic worl
 Proteus took forever to make, in my mind. Everything is coherent and synchronised which is not a easy feat, using to mediums and so smoothly weving them together. I believe that this had to have been acomplished in the production phase. For proteus has a unique yet cimple concept yet it has complex fabrications: everything is simplistic but in order to achieve this simplicity they had to go through many many many rounds of prototyping in order to get the right effect without over-simplificating and losing the “fun” part of the game.
 
 > ROBERT: good reflection on Proteus and the process, and the lack of clear instruction as a crucial feature
+
+
+## **Week #10**
+
+kinesthetics, aesthetics, technology and mechanics. Kinesthetics is the feelings the user feels while playing the game, aesthetics is the design of the game, technology is about the software which essentially the game couldn’t run without, and mechanics focus on the features and aspects of the game that control how it works.
+
+For me, Crayon physics feels like a technology prototype because the way it works is very unique. The software does so much even though you don’t really think about it much. Not only does it take in the player’s actions but it has to translate from controls into objects and then draw them in real timing allow them to be used by the player. The physics and the collision detection are very important to the entire game and have to be run by the software. the mechanics are not that unique, and even though the kinesthetics and aesthetics do make the game stand out they aren’t that complex.
+
+I believe the most important prototype is the mechanics, because it also has an effect on the kinesthetics and it’s becoming increasingly harder to create mechanics that really make your game stand out, and so people don’t spend as much time on it as they should. the mechanics can make or break a game, much like all the other types, but the mechanics are the hardest to really get right without constant prototyping and a lot of attention to detail. In my opinion mechanics are the hardest to master.
