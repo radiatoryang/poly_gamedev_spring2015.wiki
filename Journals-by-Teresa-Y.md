@@ -1,6 +1,9 @@
 # ASSIGNMENT 1  
 Self Portrait:http://teresayang.itch.io/my-character  
 
+#WEEK 10 JOURNAL   
+1. According to Fullerton, there are four types of digital prototype: game mechanics, kinesthetics (the feeling), technology, and aesthetics (how does the game look like).
+2. I think Crayon Physics is a kinesthetic prototype. Kinesthetic prototype is the feeling of a game. It tests the interactive experience of players with the digital game-- How they are going to play the game and control the movement of object, with mouse, keyboard, or tap, and how their actions are going to build an effect on the rest of the game content.
 #WEEK 9 JOURNAL  
 Kelly Santiago talks about the challenges he encountered during his first game development project Flow, and how her learned from those challenges. First of all, game development is all about changing—evolving the game alongside the developing gaming platform (the PS3 in this case) and changing, deleting or adding features (such as from 2D to 3D and increase in characters) according to the will of publisher and result of testing. However, Santiago also mentions that while game development is subject to changes, it is important to keep the essence and flow of the game the same. The spirit of a game is sacred. To better keep the core concept on track, Santiago created a Flash Version of Flow at the very beginning, probably the pre-production period, as a reminder throughout the lengthy production process.    
   
