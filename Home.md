@@ -13,6 +13,33 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+# WEEK 11
+
+final project:
+- make a simple 2-4 player local multiplayer / hotseat "party game"
+- no controllers allowed (student projects should use standard inputs)
+
+precedents / examples:
+- elbow room
+- BUTTON / JS Joust
+- chicanery? musical chairs? pin the tail on the donkey? apple bobbing?
+- a Mario Party mini-game
+
+GROUPS: same as your midterm groups
+
+for THURSDAY, bring 3 notecards:
+- PLAYER CONTROLS / CAMERA: "1 button game; mouse vs. keyboard; top-down; side-scroller WASD vs. Arrow Keys; split screen views"
+- PLAYER GOAL: "knock all players out; capture the flag; collect most items; cross finish lines"
+- THEME: basically anything other than the following banned themes...
+	fantasy, medieval, pirate, sci-fi, militarized war, anime, comics, zombies, any licensed property
+	BAD: Star Wars, Fast and Furious, Game of Thrones
+	GOOD: samurai western, urban street racing, renaissance court intrigue
+
+*** 
+     
+***  
+
+     
 # WEEK 10
 
 ### JOURNAL: read ch. 8 of Game Design Workshop, and play "Crayon Physics" for 30+ minutes (demo is ok)
