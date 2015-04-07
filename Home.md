@@ -40,6 +40,7 @@ HOMEWORK STARTS BELOW HERE OK??
 * Nannan: http://nanofication.itch.io/rubegoldberg-homework  
 * Dylan: http://dylanfilingeri.itch.io/rube-goldberg-machine    
 * David: http://davidtannyu.itch.io/rube-goldberg
+* Bernard: http://mcdeeda.itch.io/rube-goldberg-machine
           
 
 # WEEK 9
