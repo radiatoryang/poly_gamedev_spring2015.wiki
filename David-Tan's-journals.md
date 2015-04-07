@@ -70,3 +70,11 @@ Let's take the Gameplay Programmer. One tab that the gameplay programmer is goin
 > ROBERT: good reflection on the readings... being a "good QA tester" is also definitely a vital skill, one that is probably undervalued in the game industry
 
 > ROBERT: your week 9 journal is not here, so it has been marked as missing
+
+#Week 10
+
+According to Fullerton, the four types of prototyping are kinesthestics - "feels", game mechanics, aesthetics - look, sound and technology. Game mechanics is what the player is capable of doing. Aesthetics is the environment of the game. Technology is the engine the game is running. Kinesthetics is how the players feel about the game.
+
+I feel that Crayon physics is kinesthetic. This is because of how simple the game is. In the game, you have to create shapes to collect stars to advance levels. To create these shapes, you have to draw them using a mouse. Similar to Katamari Damacy, there is a "simplicity and charm of the game" ( Fullerton 218 ). Using a mouse to draw shapes, you would be really frustrated being unable to churn out the right shape. That's why the interface for crayon physics had to be reactive and have a high accuracy, allowing players to be able to feel that they are actually able and capable of creating what they want to create.
+
+Personally as a developer, game mechanics are the way to go. This is because my favorite game is Dwarf Fortress, a game with a ton of game mechanics. There is world generation, history generation and when you play, you create stories on your own. It's a vast and complex game that doesn't give way to aesthetics (it's ASCII), technology ( ASCII ), and kinesthestics ( it took me several hours to learn the UI ). After going through the trials of learning and getting used to the "graphics of the game", I was able to learn to play and enjoy the game.
