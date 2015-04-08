@@ -69,6 +69,7 @@ for THURSDAY, bring 3 notecards:
 * David: http://davidtannyu.itch.io/rube-goldberg
 * Julian: http://julianmg.itch.io/jmg-rube-goldberg-prototype
 * Larysa: http://lary5a.itch.io/rude-goldberg-1
+* Teresa:http://teresayang.itch.io/rubegoldbergmachine  (got it Tues last min= =)
           
 
 # WEEK 9
