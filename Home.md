@@ -68,6 +68,7 @@ for THURSDAY, bring 3 notecards:
 * Dylan: http://dylanfilingeri.itch.io/rube-goldberg-machine    
 * David: http://davidtannyu.itch.io/rube-goldberg
 * Julian: http://julianmg.itch.io/jmg-rube-goldberg-prototype
+* Julian (with camera fix): http://julianmg.itch.io/jmg-rube-goldberg-prototype-camera-fix (yay! :D)
 * Larysa: http://lary5a.itch.io/rude-goldberg-1
 * Teresa:http://teresayang.itch.io/rubegoldbergmachine  (Press D to start. got it Tues last min= =)
           
