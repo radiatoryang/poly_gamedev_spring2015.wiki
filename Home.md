@@ -17,23 +17,16 @@ HOMEWORK STARTS BELOW HERE OK??
 
 final project:
 - make a simple 2-4 player local multiplayer / hotseat "party game"
-- no controllers allowed (student projects should use standard inputs)
+- no gamepads allowed (student projects should prioritize standard input, gamepads are optional)
 
-precedents / examples:
-- elbow room
-- BUTTON / JS Joust
-- chicanery? musical chairs? pin the tail on the donkey? apple bobbing?
-- a Mario Party mini-game
+### DEVELOP: your aspect prototype / portion of the final project
+- bring something prototyped in UNITY tomorrow... it's okay if it doesn't work, I still want to see your scene and code
 
-GROUPS: same as your midterm groups
-
-for THURSDAY, bring 3 notecards:
-- PLAYER CONTROLS / CAMERA: "1 button game; mouse vs. keyboard; top-down; side-scroller WASD vs. Arrow Keys; split screen views"
-- PLAYER GOAL: "knock all players out; capture the flag; collect most items; cross finish lines"
-- THEME: basically anything other than the following banned themes...
-	fantasy, medieval, pirate, sci-fi, militarized war, anime, comics, zombies, any licensed property
-	BAD: Star Wars, Fast and Furious, Game of Thrones
-	GOOD: samurai western, urban street racing, renaissance court intrigue
+### JOURNAL: read ch. 7 Game Design Workshop, play Spaceteam
+- Spaceteam is an award winning free party game for iOS / Android; you will need at least 4 players, so get your friends to help out http://www.sleepingbeastgames.com/spaceteam/
+- imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping
+- could Spaceteam be easily paper/physically prototyped? how?
+- read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
 
 *** 
      
