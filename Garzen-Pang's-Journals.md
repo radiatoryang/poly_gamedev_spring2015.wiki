@@ -1,3 +1,17 @@
+# Week 11
+
+### Imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping 
+
+If we had to physically prototype our final project, we could build two model wheels and attach a rope connecting them. Since our game is primarily a tug of war, we could physically simulate the actions of the game (pulling the rope or moving forward) and the possible physics of our unicycle. This will help us visualize our core gameplay. 
+
+### Could Spaceteam be easily paper/physically prototyped? how? 
+
+### Read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
+
+“Don’t get too attached to your work that you can’t be honest about it. Change everything if it needs changing, even down to the roots. Also, become addicted to simplicity…it’s better to take bad rules away” (Fullerton 209). This is an important rule that I constantly remind myself when I am making game design decisions. If something is not working, I am not afraid to (sometimes completely) throw it away and start over again. I am a big fan of simplicity when it comes to game design and I always strive to make games that are simple to pick up and fun to play. Another advice that is useful is that “it’s easy to copy what you see in the market, but it’s more productive to look for what isn’t there” (Fullerton 209). I like to draw inspiration from existing games on the market. However, it is important to differentiate your game and be more innovative in order for your game to be successful. 
+
+
+
 # Week 10
 
 ### According to Fullerton, what are the 4 different types of prototypes?
