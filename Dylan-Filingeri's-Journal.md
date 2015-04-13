@@ -1,3 +1,33 @@
+**WEEK 11**
+1. The physical prototype of our game could be the following (prototyping gameplay mechanics):
+
+A timer is counting down, and goes off every 30 seconds, marking the end/beginning of a round. (Decreases by 5 seconds at the end of every round) [30, 25, 20, 15]
+
+Each player has 4 small squares of paper, face up, each with a different letter on it.
+
+If there are 4 player there are 16 small squares of paper, face down, on the “control panel”. Each small square of paper matches a piece of paper that the player has.
+
+Each player draws a card at the beginning of the 15 second round. This will have a letter on it. The player must now find the letter on the control panel that matches their card. Once they find it, they place the letter that they have on the button (making a pair).
+
+Players must work together to match all the pieces for the cards they drew. If there are 3 failures to match the letters, then the space ship launch was a failure. The player who matches perfectly is named the most valuable astronaut. 
+
+2. Spaceteam could be easily prototyped, very similarly to our game since they are very similar ideas. 
+
+A timer is counting down, for a specific amount of time per round.
+
+Every round, each player could draw a card with an action on it.
+
+Each player has 4 cards or actions that they can do.
+
+Players are communicating to each other as to what cards/actions they drew. The player who has the matching card and can perform the action must flip over that card to perform the action. 
+
+Spaceteam has sliders and knobs with different levels and numbers, so that can be prototyped as well by having paper squares with different numbers, and then a blank square next to it, acting as the slider or knob. 
+
+3. James Ernest argues that, “if a game is going to have a theme or a story, you need to settle on that part first because it’s so much harder to do it last”. He also writes, “a good theme usually suggest new mechanics that I would otherwise never have considered.” This has been a big factor in coming up with ideas in our group. When were trying to come up with a board game, we couldn’t decide on anything when were trying to come up with a game purely based off of game mechanics. It was only until we decided on the theme of a ship taking over planets that we were able to come up with the game and fun game mechanics. The same thing happened when coming up with the idea for our digital game. It was only until we decided on the theme of having a space ship launch that we were able to think of a game and think of the game mechanics that would support the game and make it fun.
+
+Katie Salen writes that, “sometimes the prototypes are incredibly simple— a few chits or cards used to model a core mechanic or balancing scheme.” This is something that our group needs to focus on for prototyping our game: to keep our prototypes as simple as possible. We don’t have a lot of time left in the semester to make our game, so we need to keep our prototypes as simple as possible and be efficient with our time. This is so we do not lose precious time making a game that isn’t fun or doesn’t work properly.
+
+
 **WEEK 10**
 
 The four different types of prototypes are game mechanics, aesthetics, kinesthetics, and technology. Game mechanic prototypes focus on the “discrete features of the formal aspects of the game”, aesthetic ones focus on the visual and aural elements of the game, kinesthetic ones focus on the “feel” of the game (controls, interface responsiveness, etc.), and technology ones focus on the models of the software that it will take to make the game work.
