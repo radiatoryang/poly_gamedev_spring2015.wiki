@@ -1,5 +1,20 @@
 # Journal
 
+## Week 11
+
+#### Imagine you had to paper/physically prototype your final project; Describe what it would be in 1-2 sentences, and what aspect it would be prototyping.
+
+A prototype of our final game would probably end up being some sort of 3-dimensional marble-shooting game, where players take turns shooting a marble at an object on a gameboard. It would be prototyping either mechanics, or kinesthetics, giving us and players a feel for how the game functions and feels when playing.
+
+
+#### Could Spaceteam be easily paper/physically prototyped? How?
+I feel like it would be extremely difficult to physically prototype something like Spaceteam, due to its quick-paced cooperation component of gameplay. A team of people physically interacting with a game all at the same time is almost impossible to coordinate, ESPECIALLY with the chaos that Spaceteam creates during gameplay.
+
+
+#### Read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
+
+
+
 ## Week 10
 #### According to Fullerton, what are the 4 different types of prototypes?
 Game mechanics, kinesthetics, aesthetics, technology.
