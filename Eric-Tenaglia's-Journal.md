@@ -1,5 +1,5 @@
-## **WEEK 10**
-
+## **WEEK 11**
+(fixed the week #, had wrong one, late edit)
 1)
 
 Probably with a deck of cards for actions. Players get a list of them and must perform them quickly. All players have to do them at once, potentially while others are doing theirs. They have to work together or fail. Communication is key and important. It would be prototyping the feel and basic mechanics.
