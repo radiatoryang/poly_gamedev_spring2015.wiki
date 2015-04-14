@@ -1,3 +1,15 @@
+# Week 11: Spaceteam / Chapter 7
+
+### imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping
+If I had to paper prototype my final project, it would be a design of the layout of the map from one camera angle, complete with rough aesthetics such as sketches of the characters, the unicycles, and perhaps illustrations of what happens when one person performs a specific action.
+
+### could Spaceteam be easily paper/physically prototyped? how?
+It would be very difficult to physically prototype Spaceteam, because the core gameplay involves each player receiving different instructions that change every few seconds. On top of this, the players' interfaces change every round. The gameplay relies on a computer (3rd party) giving the players instructions at a very quick pace. I suppose you could have a 3rd party yelling out commands to certain players, and giving the players different interfaces each round, but that would be very tedious.
+
+### read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
+Advice that seems useful to me right now is to always ask questions with every new design feature you would like to have, and to form a hypothesis and test it out right away. By doing this, you will figure out how the design feature works, and if it is even necessary in the first place. This will save lots of time later on, and get any disagreements out of the way early as well. Also, getting attached to your work is a bad idea, because you will be less willing to let it go if it doesn't work, or your group doesn't agree with it. Keep an open mind throughout the entire process.
+
+
 ***
 
 # Week 10: Crayon Physics / Prototyping
