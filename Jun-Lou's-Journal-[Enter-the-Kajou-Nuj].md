@@ -1,3 +1,14 @@
+# **WEEK 11**
+###imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping
+We could simply get 2 small wheels and have rope connected to each other. We can have more ropes to simulate the physics of the unicycles.
+
+###could Spaceteam be easily paper/ prototyped? how?
+I imagine that Spaceteam would be easy to prototype in theory, but harder to execute. We could get 4 pieces of papers, each with different buttons and functions. The players will have cards that will dictate what to press. Then there will be an additional set of cards that will simulate "activating" a button by putting it on top of the function on their cards. Then there should be referees and timers to oversee the game's flow and the player's actions.
+
+###read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
+"A lot of game designers will tell you to borrow liberally from existing games, and you can, but only when
+you understand what you’re doing." I find this advice very useful to me right now. Almost everything is derive from something else. And when I create something I first need to understand what I am making. Since most of the time the idea I am thinking of is derived from something else, in order to emulate I need to understand. I can more or less be able to let go of ideas that I work on. However, when it comes to actually designing something, I need to be aware of what it entails to "create" and "how to create."
+
 # **WEEK 10**
 ###according to Fullerton, what are the 4 different types of prototypes?
 The 4 different types of prototyping are Game Mechanic, Aesthetics, Kinesthetics, and Technology. We define game mechanics as the "Discrete features of the formal aspects" of the game. When we are prototyping for this we make many different prototypes and see what works and what doesn't and use that knowledge to either keep the feature or improve on it. Aethetics deals with the "visual and aural dramatic elements" in the game. Although, most of the time we don't worry about this, sometimes you want to appeal to people a little better. Kinesthetics is the "feel" of the game. And finally the technology prototyping deals seeing if the models of the software works or not.
