@@ -71,3 +71,11 @@ The four types of prototypes in digital prototyping are Game Mechanics, Technolo
 Crayon Physics Prototyping would probably be a Kinesthetics Prototyping, because it focuses heavily on user interaction with the game. The user literally draw things in the game to get the ball into the target zone. Because drawing is more of a "feeling" and with real physics as a prerequisite to the game, Kinesthetics must be stressed heavily in the game. 
 
 The most important prototype in my opinion is Game Mechanics. Game mechanics governs how the other prototypes will end up. For instance, if I want to build an FPS game, my game mechanic's prototype base is FPS. On top of this, I will specify the UI in Aesthetics must be a first person view with a reticle of the gun. The Kinesthetics will be balancing out how each weapon feels, if I fire my weapon, the gun must feel powerful. From all these information, I will determine the technology to run my idea. Since FPS consumes a lot of memory and requires large maps, I may use the Unreal Engine that handles fast paced FPS games.
+
+#**Week 11: Project Prototyping**#
+
+I will sketch out the cockpit on one sheet of paper and draw a space shuttle on another paper. Then I will describe how the shuttle reacts to the buttons on the paper.
+
+Spaceteam can be paper prototyped because it involves users communicating with each other. The prototyping will probably be the the layout of all the buttons and what each button does. The developers can write a script of what is going on to and how the button clicking can affect the game.
+
+Prototyping is the best advice given by James Earnest and Katie Salen. Prototyping is a physical representation of what a game will become. It allows developers to see early what will work and what will not. This is important in failing early or else losing the game when it is almost complete. Because we are doing a simulator game, prototyping is going to be very important, especially for balancing the controls and splitting it to a group of players. 
