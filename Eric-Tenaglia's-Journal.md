@@ -1,3 +1,17 @@
+## **WEEK 10**
+
+1)
+
+Probably with a deck of cards for actions. Players get a list of them and must perform them quickly. All players have to do them at once, potentially while others are doing theirs. They have to work together or fail. Communication is key and important. It would be prototyping the feel and basic mechanics.
+
+2)
+
+Yes, It can be prototyped on paper. Commands could be drawn, a timer could force the players to act quickly. It might not have the fancy shaking or moving buttons, but it will have the basic feel and mechanics. Every player could have their own set of abilities they could do and have to do so or else the team loses.
+
+3)
+
+James says that many designers create the mechanics first, then the theme comes after. It is much harder to create a theme from a game than to make a game fitting for the theme. But of course that does not mean it should be totally done one after the other and such. Its important to me since games should not be done at one thought. There are many things needed and things change. Also, Katie stresses to prototype all the elements, no matter how small.
+
 ## **WEEK 9**
 
 1)
