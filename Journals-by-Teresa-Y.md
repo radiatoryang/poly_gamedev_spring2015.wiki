@@ -5,7 +5,7 @@ My final project is going to be a multiplayer shooting game in which a target wi
    
 I think the mechanics of Spaceteam is easy to paper prototype. There are certain tasks in the game such as answering quizzes and shouting at each other that can be play tested without interacting with digital devices. The mechanics of game rules and dynamics brought by the teamwork of players under the urging excitement to finish task in short amount of time can be tested physically.    
    
-The most important thing I learn from James Earnest and Katie Salen is that no matter how far we go or how ambitious we are, keep things simple. Players like simplicity. To make a simple but smart game is hard. Also considering my current coding skill and time allowance, I should put effort on the creation of game concept, mechanics, and strategy, which should be easy, relaxing, joyful, and clever. I should also myself close to player’s experience, knowing how they feel and interact with my game so that I can propose changes.  
+The most important thing I learn from James Earnest and Katie Salen is that no matter how far we go or how ambitious we are, keep things simple. Players like simplicity. To make a simple but smart game is hard. Also considering my current coding skill and time allowance, I should put effort on the creation of game concept, mechanics, and strategy, which should be easy, relaxing, joyful, and clever. I should also put myself close to player’s experience, knowing how they feel and interact with my game so that I can propose changes.  
  
 
 #WEEK 10 JOURNAL   
