@@ -12,6 +12,7 @@ I feel like it would be extremely difficult to physically prototype something li
 
 
 #### Read the "Designer Perspectives" at the end of the chapter, from James Earnest and Katie Salen -- which pieces of advice seem useful to you right now, and why?
+I like what Ernest had to say on the topic of keeping games simple. I don't necessarily think that games need to be simple to be enjoyed, but I do think that simplicity is necessary to make a game that's lasting and easy for many people to pick up quickly... which is a VERY necessary element to a party game. I think this is useful advice for our game, seeing as if we keep our game simple now, we'll be able to add more complex elements later on, assuming time limitations allow for it. I'd much prefer to deliver a finalized simple game than half of a complex game, any day.
 
 
 
