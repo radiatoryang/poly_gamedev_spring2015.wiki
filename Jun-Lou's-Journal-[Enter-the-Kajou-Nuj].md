@@ -1,3 +1,10 @@
+# **WEEK 12**
+###in what ways is Papers Please "fun"? why?
+
+###are there any "dilemmas" in Papers Please? if so, what makes that situation a dilemma?
+
+###what is the difference, if any, between "accessibility" and "usability"?
+
 # **WEEK 11**
 ###imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping
 We could simply get 2 small wheels and have rope connected to each other. We can have more ropes to simulate the physics of the unicycles.
