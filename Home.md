@@ -13,6 +13,17 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+# WEEK 12
+
+### READ: read ch 11 Game Design Workshop, play Papers Please
+- Papers Please is a very famous and good game that you should definitely play all the way through; but you can play just the free beta demo if you want: http://dukope.com/
+- in what ways is Papers Please "fun"? why?
+- are there any "dilemmas" in Papers Please? if so, what makes that situation a dilemma?
+- what is the difference, if any, between "accessibility" and "usability"?
+
+### DEVELOP: playable final project prototype
+- next week, people from OUTSIDE of your project group will playtest your digital prototype... please have something ready to test. it's okay if it has bugs or if it's not complete yet
+
 # WEEK 11
 
 final project:
