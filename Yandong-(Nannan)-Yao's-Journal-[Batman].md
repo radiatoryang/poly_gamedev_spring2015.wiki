@@ -79,3 +79,11 @@ I will sketch out the cockpit on one sheet of paper and draw a space shuttle on 
 Spaceteam can be paper prototyped because it involves users communicating with each other. The prototyping will probably be the the layout of all the buttons and what each button does. The developers can write a script of what is going on to and how the button clicking can affect the game.
 
 Prototyping is the best advice given by James Earnest and Katie Salen. Prototyping is a physical representation of what a game will become. It allows developers to see early what will work and what will not. This is important in failing early or else losing the game when it is almost complete. Because we are doing a simulator game, prototyping is going to be very important, especially for balancing the controls and splitting it to a group of players. 
+
+#**Week 12: Glory To Arstotzka**#
+
+The game "Papers Please" is a fun challenging game. It is fun because the player becomes an immigration inspector who checks the validity of incoming immigrants. As the game progresses, more elements are added into checking the validity of the people immigrating while the time limit feels more or less the same. Because this is your "job" to check the documents, it also acts as an income for your household and forcing you to choose whether to have food or heat for your home in order to keep your family alive. 
+
+The main dilemma in Papers Please is admitting people into the country. You have to keep a good eye out for detail discrepancies in the documents handed to you. But at the same time, you have to be quick in letting the right people into the country because the more people you let into the country the higher your paycheck will be. Another dilemma is what resources you can provide for your family. In order to keep them alive, all parts of the rent including food and heat must be paid. 
+
+  
