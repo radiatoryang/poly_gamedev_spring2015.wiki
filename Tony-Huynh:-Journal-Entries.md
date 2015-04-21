@@ -1,3 +1,15 @@
+# Week 12
+### In what ways is Papers Please "fun"? Why?
+Papers Please is "fun" in the sense that it forces the player to challenge themselves to keep up with the game's pace. Despite the easy-to-grasp mechanics (approving or denying someone's papers), 'Papers Please' reaches a point where there is a lot to keep in mind as your workspace becomes filled with various forms with values and symbols to look out for. These variables change as the story's current events progress, forcing the player to continually adjust what is allowed through the checkpoint. Later on, there is also the worry of detaining potential criminals. However, there is incentive to move as quickly as possible since the day's performance will reflect in your payment, which funds your rent, heating, food, and family medical expenses. 
+
+### Are there any "dilemmas" in Papers Please? If so, what makes that situation a dilemma?
+There are the "dilemmas" of deciding if some expenses should be restrained in order to make it through to the next day, such as a family member's medicine versus paying for future heating. The cost-benefit managing in this game forces the player to either push themselves to work even faster than they have been or to force them to cut costs. The balance is difficult to maintain as the game continues, which is what gives the feeling of being in a constant "dilemma". There are also events such as terrorist attacks that threaten the checkpoint and cuts the day short, reducing your pay and possibly forcing you cut some losses. 
+
+### What is the difference, if any, between "accessibility" and "usability"?
+In terms of game development, accessibility is the initial "learning curve" that the game has while the usability is how savvy a user becomes with the game after overcoming that learning curve. The game becomes accessible when a first-time user can know how to exercise the basic features that are offered. On the other hand, a game is usable when they continue to play the game and can remain comfortable with exercising a majority of the features.
+
+---
+
 # Week 11
 ### Imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping.
 I would imagine the paper prototype of our group's final project would be a drawing of a track fiend on a long piece of paper with obstacles spread throughout. Players would need to use a pen to navigate the track while their partner tries to disrupt the opponent. This would aim to prototype the kinesthetics of the game and make the user feel reliant on their team mate to do their job for their team to succeed. 
