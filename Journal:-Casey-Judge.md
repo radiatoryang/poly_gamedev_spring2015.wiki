@@ -1,5 +1,15 @@
 # Journal
 
+## Week 12
+#### In what ways is Papers Please "fun"? Why?
+I suppose it's fun in the same way a mystery novel would be fun to read... it's enjoyable simply because you want to know what happens next in the narrative of the game. What choices will lead to what outcomes? What's going to happen next?
+
+#### Are there any "dilemmas" in Papers Please? If so, what makes that situation a dilemma?
+There are many dilemmas in the game... and many strange choices the player needs to make. The game doesn't give too much information on what outcomes will come from the choices the player makes, either, which makes things even harder. Do I stamp the visa, or do I not? What will happen to the person if I do? What will come from this? It also turns the game into something that could be played repeatedly, where the player would try various outcomes to see what would happen in the game.
+
+#### What is the difference, if any, between "accessibility" and "usability"?
+Usability usually refers to the ease of use of something for users in general, such as how quickly a user can learn to navigate through the interface, and how straightforward the components are to use. Accessibility is usually used in terms of disabled people, referring to how easily people with different disabilities may be able to use a product-- is there alt text on images for the blind, or are there closed captions for the deaf?
+
 ## Week 11
 
 #### Imagine you had to paper/physically prototype your final project; Describe what it would be in 1-2 sentences, and what aspect it would be prototyping.
