@@ -10,6 +10,9 @@ There are plenty of “dilemmas” in Papers Please. In the beginning, you get s
 
 ### What is the difference, if any, between "accessibility" and "usability"?
 
+Accessibility is basically the idea of “can your players pick up your game and understand it without any help from you and, realistically, without much help from the directions?” (Fullerton 337).  It is important to be able to anticipate the problems that your players might be encountering when they are playing your game. Testing for accessibility is very similar to testing for usability. The difference is in who is doing the testing as for usability, “tests are generally done by specialists in usability labs” (Fullerton 337).
+
+
 # Week 11
 
 ### Imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping 
