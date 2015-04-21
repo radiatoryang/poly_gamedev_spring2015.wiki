@@ -1,9 +1,12 @@
 # **WEEK 12**
 ###in what ways is Papers Please "fun"? why?
+Papers Please is actually fun in a couple of ways. I personally found that the idea personal goals to be one of the main things that make it fun. You could try to go for a perfect run with no mistakes on stamping visas. Some might just try to play as if they are the person stamping and give their own personal judgement. I tried playing a little like this and it was quite fun. The fact that I may stamp someone for unreasonable reasons kinda made it appealing. It helps that the game isn't completely repetitive and that different days play out differently with some minor nuances appearing frequently.
 
 ###are there any "dilemmas" in Papers Please? if so, what makes that situation a dilemma?
+There are a lot of dilemmas in Papers Please. Dilemmas are "situations where players must weight the consequences of their choices carefully, and in many cases, where there is no optimal answer." There are many times where an event will occur that will make you face a moral choice. There was a situation where I stamped a man to go through and he mentions that to treat his wife as nice. But when the wife came, she didn't have a permit and I was left with the choice of splitting the two or not. She begged me that she would die if she stayed, which only tried to make me really think about my decision on breaking the rules and gain more money or not and keep the integrity safe.
 
 ###what is the difference, if any, between "accessibility" and "usability"?
+Accessibility and usability are essentially the same. It really depends on who is doing the testing, usability tests are done by specialists. 
 
 # **WEEK 11**
 ###imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping
