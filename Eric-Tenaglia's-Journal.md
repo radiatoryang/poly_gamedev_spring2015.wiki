@@ -1,3 +1,19 @@
+## **WEEK 12**
+
+1)
+
+
+I found it enjoyable. A lot to keep track of, trying to go as fast as possible. Its visually pleasing and has nice sound and style. It kept my mind occupied and had a good flow to it.
+
+2)
+
+Sometimes the characters give a scripted interaction, attempt bribery, etc. Some of these are meant to pull at your heart but could also lead to people's deaths. currupted government makes you do illegal things and you have to choose between exposing corruption through the secret order, or stay nationalistic.
+
+what is the difference, if any, between "accessibility" and "usability"?
+
+Accessibility is basically can you pick up and play. Example, paper please is easy to pick up.
+Usability is can you play this for extended period of time. Paper please also satisfies this.
+
 ## **WEEK 11**
 (fixed the week #, had wrong one, late edit)
 1)
