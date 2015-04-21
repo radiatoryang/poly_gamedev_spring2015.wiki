@@ -1,5 +1,12 @@
 # ASSIGNMENT 1  
 Self Portrait:http://teresayang.itch.io/my-character  
+#WEEK 12 JOURNAL 
+“Papers Please” is fun because it simulates real life situation, the passport inspection, while provides players thrill on giving them the rights to monitor the inspection, react to all the discrepancies on passports and documentaries in their own ways, such as deciding who to pass and who to reject, birding, earning money and buying weapons to safeguard yourself and your family. Those actions might not be morally acceptable and legal in real world. The fun comes from the fact that you are doing something that cannot be done in real world.  
+
+There is dilemma in the game. Players need to decide what to do with the passengers. You might pass a dangerous person because of the limitation of time and the need of money.   
+
+Accessibility is an object in a game interface that can be touched and interacted with but does not contribute actual progress to the game. Usability refers to game object that can be used. It performs a certain action.    
+
 #WEEK 11 JOURNAL   
 My final project is going to be a multiplayer shooting game in which a target will be moving horizontally across the screen in a gradually increasing speed as players progress levels. It is hard to physically prototype the mechanics of an automatically moving object. If I were to paper or physically prototype, I would do aesthetic prototype to see what kind of layout or camera view is more intriguing. Or, I can have a person acting as target and running in straight line in front of four players who try to shoot the person when he gets right in front of their positions. This might test level of enjoyment.   
    
