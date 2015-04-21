@@ -1,3 +1,15 @@
+# Week 12
+
+### In what ways is Papers Please "fun"? why?
+
+Papers Please is “fun” for me in regards to its story. I was curious to know what was going to happen next and what the consequences of my actions were. I was surprised to see how such a simple game could have such an interesting plot that made me question my decisions. In terms of actual gameplay, I feel that it is mostly a matching/identifying game with increasing difficulty and decision making as you progress through the days.  
+
+### Are there any "dilemmas" in Papers Please? if so, what makes that situation a dilemma?
+
+There are plenty of “dilemmas” in Papers Please. In the beginning, you get some unique interactions with several individuals who are trying to get into Arstotzka. Some try to bribe you by offering services to you upon granting them access to Arstotzka. Some are recurring characters that come back to you the next day because you denied them a previous day. Some are rude to you but have all their paperwork in order and you have to decide whether you want to let them through. On the other hand, there are some individuals who appear very nice and claim to just want to see their family. However, there are discrepancies in their passport and you must deny them. Later on in the story, you start to meet EZIC messengers who give you mysterious messages. You must decide to follow them or not as they are against your typical rules. They even tell you to shoot to kill. On top of that, you must take care of your family to make sure they don’t die from sickness or hunger. These are all dilemmas you must face in the game. 
+
+### What is the difference, if any, between "accessibility" and "usability"?
+
 # Week 11
 
 ### Imagine you had to paper/physically prototype your final project; describe what it would be in 1-2 sentences, and what aspect it would be prototyping 
