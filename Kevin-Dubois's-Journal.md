@@ -9,7 +9,7 @@ Papers Please is "fun" because it simulates real life dilemmas in interesting an
 As I explained above, moral dilemmas arise from the NPC's as the game goes on. You are supposed to do your job in order to get paid correctly, but sometimes doing your job right does not allow you to get paid. So, if your family is sick and you need a bigger paycheck to treat them, you can let some NPC's through the border that you weren't supposed to. But this also runs the risk of you getting caught, and further negative consequences.
 
 ### what is the difference, if any, between "accessibility" and "usability"?
-I think accessibility is how easily the player can pick up the game without any directions or help, and understand it. Usability is very similar, but is on a more fundamental basis. You can have usability without accessibility, but not the other way around.
+I think accessibility is how easily the player can pick up the game without any outside directions or help, and navigate easily throughout the game's interface. Usability is very similar, but is on a more fundamental basis - more so if the user can experience your game without any problems. You can have usability without accessibility, but not the other way around.
 
 ***
 
