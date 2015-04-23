@@ -1,3 +1,15 @@
+***
+
+# Week 12: Papers Please / Chapter 11
+
+### in what ways is Papers Please "fun"? why?
+Papers Please is "fun" because it simulates real life dilemmas in interesting and exciting ways. For example, you, the player, need to make enough money to support your family, and your job tells you to approve or deny people trying to enter your country in varying ways. There are plenty moral dilemmas that arise in what you are told to do verses the morality presented to you by the NPC's. Making these types of choices is what makes Papers Please so fun.
+
+### are there any "dilemmas" in Papers Please? if so, what makes that situation a dilemma?
+As I explained above, moral dilemmas arise from the NPC's as the game goes on. You are supposed to do your job in order to get paid correctly, but sometimes doing your job right does not allow you to get paid. So, if your family is sick and you need a bigger paycheck to treat them, you can let some NPC's through the border that you weren't supposed to. But this also runs the risk of you getting caught, and further negative consequences.
+
+### what is the difference, if any, between "accessibility" and "usability"?
+I think accessibility is how easily the player can pick up the game without any directions or help, and understand it. Usability is very similar, but is on a more fundamental basis. You can have usability without accessibility, but not the other way around.
 
 ***
 
