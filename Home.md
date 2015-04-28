@@ -13,6 +13,16 @@ TO TURN IN UNITY HOMEWORK:
 HOMEWORK STARTS BELOW HERE OK??
 ***
 
+# WEEK 14
+### PLAY: Unmanned, by Paolo Pedercini and Jim Munroe -- http://unmanned.molleindustria.org/
+
+### READ: read ch. 1 of "The Rise of the Videogame Zinesters" by Anna Anthropy (check your e-mail for PDF excerpt)
+- what is the "player experience goal" of Unmanned?
+- Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+- what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+
+### DEVELOP: finish your game, final presentations are next week
+
 # WEEK 12
 
 ### READ: read ch 11 Game Design Workshop, play Papers Please
