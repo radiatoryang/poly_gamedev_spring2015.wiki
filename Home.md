@@ -21,7 +21,12 @@ HOMEWORK STARTS BELOW HERE OK??
 - Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
 - what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
 
-### DEVELOP: finish your game, final presentations are next week
+### FINAL PRESENTATIONS / LAST DAY OF CLASS ON 5/5
+- we'll eat pizza... bring a school-appropriate snack / beverage to share, if you want
+
+### FINAL DELIVERABLES DUE ON 5/12 (one week after end of class)
+- AS A GROUP: (1) release game publicly on a webpage with 1 paragraph description, 1+ screenshots, Windows / OSX Standalone downloads... (2) at least 1 copy of your deliverable must be hosted on a BXMC server (5% of your final grade), ask Elton for account access if you don't have any
+- AS AN INDIVIDUAL: e-mail to me... (1) peer reviews, for each group member say 2 things they did well and 2 things they need improvement on, (2) 1 paragraph on what you did on this project
 
 # WEEK 12
 
