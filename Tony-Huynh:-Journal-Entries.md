@@ -1,3 +1,15 @@
+# Week 14
+### What is the "player experience goal" of Unmanned?
+I think the goal is to experience what it feels like to be a drone pilot and hold the responsibility of someone who participates in military actions while trying to live a normal civilian life. Your perspective on life changes with the branching dialogue and there's uncertainty to most choices you make. 
+
+### Anthropy argues that there is a "problem with video games" ...what is this problem, and how does Unmanned pose a solution to that problem?
+Anthropy states in the reading that the issue with video games is that the majority of the target audience has become the majority of the creators as well. This limits the diversity and expression in the current pool of video games, each new release taking heavy influence on past successes without much innovation. Unmanned, however, breaks from the traditional structure of games and involves the player with multiple screens, small tasks, and interactive dialogue that meld together nicely. 
+
+### What does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+Games emulate "magic" by recreating a world through available technology and immerse the player in that environment, free to do as much as the developer allows them to. In this sense, the developers are magicians who can offer their game as an extension of their own imagination and envelope others to share that experience. They are able to simulate what can and cannot be done in real life. To that extent, Unmanned allows that freedom of exploration and decision in situations you may never have the chance to be involved in. 
+
+---
+
 # Week 12
 ### In what ways is Papers Please "fun"? Why?
 Papers Please is "fun" in the sense that it forces the player to challenge themselves to keep up with the game's pace. Despite the easy-to-grasp mechanics (approving or denying someone's papers), 'Papers Please' reaches a point where there is a lot to keep in mind as your workspace becomes filled with various forms with values and symbols to look out for. These variables change as the story's current events progress, forcing the player to continually adjust what is allowed through the checkpoint. Later on, there is also the worry of detaining potential criminals. However, there is incentive to move as quickly as possible since the day's performance will reflect in your payment, which funds your rent, heating, food, and family medical expenses. 
