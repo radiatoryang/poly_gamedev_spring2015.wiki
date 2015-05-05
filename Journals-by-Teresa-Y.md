@@ -1,7 +1,15 @@
 # ASSIGNMENT 1  
 Self Portrait:http://teresayang.itch.io/my-character  
-#WEEK 13 JOURNAL  
-
+#WEEK 14 JOURNAL    
+What is the “player experience goal” of Unmanned?   
+Unmanned puts players into the role of a male soldier at the very beginning, dropping us right into the middle of the story (a waking up man who is about to start his day) without giving any explicit instruction on what we are suppose to control or description of what is going on. The game splits into two screens each with its own story for players to interact with mostly at the same time. Two screens respectively present conflicts and dilemmas coming from life, individual desire, and shifting roles among father, husband, soldier, and man. The goal of players is to try to balance between social connection and personal need/job. The game experience is hectic, confusing, and conflicting.   
+   
+What is the problem with video games according to Anthropy?   
+The problem with video games is that they are all too unitary and lack of depth. Anthropy states in her article that she is a transgender woman and was trying to look for a game that speaks of her role and resembles her experience. She found it disappointing, realizing that most of the video games are about men shooting something— which should not be the solitary value of games. The philosophy of games is the ability to put players into cultural context and with which players can find sympathy or new discovery from the virtual world of game. Unmanned does a really good job at this. Instead of simply assigning players the role of a soldier and telling them to shoot the enemies, the game illustrates the life of a soldier to us and makes us control his life by continuously flowing in story lines and conflicts for us to interact with. We can find that the soldier’s life full of dilemmas and multi-tasking resembles to our own even though we are not soldiers.   
+   
+What does Anthropy mean by “magic”?   
+“In a fantasy world constructed by programmers, the power to create and change the world would be indistinguishable from programming. For these engineers, technology was their means of making magic happen” cited from “The Rise of the Videogaem Zinesters” by Anthropy. Game is magical for the virtual world it constructs contains a set of rules that is unique to its own. Those rules are made with programming, a magic-like technology that plays god making the world. Unmanned would agree that games are magic as the technological build-up behind mechanic, kinesthetic, and artistic not only thrills players sensitively but also conceptually.   
+   
 #WEEK 12 JOURNAL 
 “Papers Please” is fun because it simulates real life situation, the passport inspection, while provides players thrill on giving them the rights to monitor the inspection, react to all the discrepancies on passports and documentaries in their own ways, such as deciding who to pass and who to reject, birding, earning money and buying weapons to safeguard yourself and your family. Those actions might not be morally acceptable and legal in real world. The fun comes from the fact that you are doing something that cannot be done in real world.  
 
