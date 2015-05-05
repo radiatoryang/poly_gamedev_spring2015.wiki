@@ -1,3 +1,14 @@
+# Week 13: Unmanned/The Rise of the Videogame Zinesters
+
+### what is the "player experience goal" of Unmanned?
+The player experience goal of Unmanned seemed to be to make the right choices during a typical day of an adult male. The game was odd, but as I played it, I felt guilty when I said the wrong things, and accomplished when I said the right things. The game attempts to tug at your heart strings/feelings/emotions.
+
+### Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+Anthropy argues that she, as a queer transgender woman, has to struggle to find a game that she can relate to. Unmanned attempts to be a game that everyone can relate to, by showcase everyday problems, however mundane or small, that all of us as humans experience.
+
+### what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+Anthropy says magic is when a game communicates or speaks to you on a level, as an art form, that nothing else can. I think Unmanned agrees how games are magic, because Unmanned is a prime example of how games are magic. It lets you experience something that no other art form could portray.
+
 ***
 
 # Week 12: Papers Please / Chapter 11
