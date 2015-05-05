@@ -1,5 +1,7 @@
 # ASSIGNMENT 1  
 Self Portrait:http://teresayang.itch.io/my-character  
+#WEEK 13 JOURNAL  
+
 #WEEK 12 JOURNAL 
 “Papers Please” is fun because it simulates real life situation, the passport inspection, while provides players thrill on giving them the rights to monitor the inspection, react to all the discrepancies on passports and documentaries in their own ways, such as deciding who to pass and who to reject, birding, earning money and buying weapons to safeguard yourself and your family. Those actions might not be morally acceptable and legal in real world. The fun comes from the fact that you are doing something that cannot be done in real world.  
 
