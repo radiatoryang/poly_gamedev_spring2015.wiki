@@ -1,5 +1,14 @@
 # Journal
 
+## Week 14
+#### What is the "player experience goal" of Unmanned?
+Earning medals? I think? Surviving? Living life correctly? I'm really confused. Whatever the objective is, I'm REALLY bad at it.
+
+#### Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+Games are created by a very small group of people and feature characters that that small (white, straight, male) group can identify with. Games are created by people who are familiar with game programming techniques, and demographics outside of that range need more access to writing their own video games.
+
+#### What does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+
 ## Week 12
 #### In what ways is Papers Please "fun"? Why?
 I suppose it's fun in the same way a mystery novel would be fun to read... it's enjoyable simply because you want to know what happens next in the narrative of the game. What will come from me making this choice? What's going to happen next? Where are the game makers going with this?
