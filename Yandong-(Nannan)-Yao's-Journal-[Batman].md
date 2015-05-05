@@ -86,4 +86,12 @@ The game "Papers Please" is a fun challenging game. It is fun because the player
 
 The main dilemma in Papers Please is admitting people into the country. You have to keep a good eye out for detail discrepancies in the documents handed to you. But at the same time, you have to be quick in letting the right people into the country because the more people you let into the country the higher your paycheck will be. Another dilemma is what resources you can provide for your family. In order to keep them alive, all parts of the rent including food and heat must be paid. 
 
+#**Week 14: And That's All She Wrote**#
+
+The game "Unmanned" feels like a TellTale game where the player makes decisions, however while making those decisions, the gameplay is still ongoing therefore everything must be done quick. Aesthetically, the game is simple, but the decisions and outcomes are dynamically driven. 
+
+Anthropy argues that videogames are all roughly the same and appeases only to a certain group of people. She also states that there are not enough games feature women or weird people. "Unmanned" breaks away from this trend by offering a fresh view in gameplay. Because it is story driven, the game offers different outcomes due to the player's actions and that the player embodies a character without a clear background.
+
+Anthropy says that magic is just the fantasy world created by coding. The "magic" is that one person can make his or her own world using the computer. Unmanned agrees with this by giving the player the power to make choices, which leads to other outcomes that goes into a subplot of the fantasy world.  
+
   
