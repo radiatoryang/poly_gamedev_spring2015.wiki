@@ -8,6 +8,7 @@ Earning medals? I think? Surviving? Living life correctly? I'm really confused. 
 Games are created by a very small group of people and feature characters that that small (white, straight, male) group can identify with. Games are created by people who are familiar with game programming techniques, and demographics outside of that range need more access to writing their own video games.
 
 #### What does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+Programmers saw in games an opportunity to create and experience what could not exist in reality -- magic, fantasy, and role-playing. Within the world of games, people could experience what it felt like to make magic happen, and control outcomes in situations with abilities that were not previously accessible to them outside of video games.
 
 ## Week 12
 #### In what ways is Papers Please "fun"? Why?
