@@ -5,7 +5,13 @@
 You play through the everyday life of a drone pilot. You do everyday tasks and things, such as shaving, conversations,and playing games with your son who has ADHD. If you pick the "correct" paths you get medals, others give different experiences. The player experiences the presented thoughts and options, miningames which are simplified fps, driving, dialogue. The goal is clearly the creator's view of the 'gameification' of things, such as war, while balancing the 'life' of the character.
 
 
-Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+2)
+
+She doesn't. I read the whole thing. She presents an uneducated and incorrect view on most of what she talks about. She claims others sit on their armchairs claiming things, yet does the same the entire time. She complains about games having too much content and attacks straw man arguments. I have a lot to say, but cannot write such a long response.
+
+Although I agree that some companies are just pushing out the same game over and over for cash. But that is a successful model for business, and also why I will never buy (nor have bought any in years) from EA.
+
+
 what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
 ## **WEEK 12**
 
