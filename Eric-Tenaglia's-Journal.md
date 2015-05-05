@@ -9,6 +9,8 @@ You play through the everyday life of a drone pilot. You do everyday tasks and t
 
 She doesn't. I read the whole thing. She presents an uneducated and incorrect view on most of what she talks about. She claims others sit on their armchairs claiming things, yet does the same the entire time. She complains about games having too much content and attacks straw man arguments. She complains about skilled workers (game developers) making a product (games), and how unskilled workers can't make that product. I have a lot to say, but cannot write such a long response.
 
+If you want something. You need to make it yourself, or you have to settle for what someone else has already made (or hire them and oversee). Don't expect the world to hand you something because you want it and think you deserve it, but do nothing to achieve it. Thats called entitlement.
+
 Although I agree that some companies are just pushing out the same game over and over for cash. But that is a successful model for business, and also why I will never buy (nor have bought any in years) from EA.
 
 
