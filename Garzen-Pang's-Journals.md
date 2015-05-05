@@ -1,3 +1,17 @@
+# Week 14
+
+### What is the "player experience goal" of Unmanned?
+
+The player experience goal of Unmanned is to play as the life of an unmanned drone pilot. Through your actions and dialogue choices, you are able to experience the emotions and feelings of the drone pilot in various circumstances. Because of the multiple choices you have in the game, the player may find themselves playing through the game multiple times in order to see the many possible story outcomes. The player may also earn medals for achieving a specific scenario by performing certain actions and using the appropriate dialogue choices. Overall, Unmanned gives the player a lot of freedom and choice in how they want to play the game. 
+
+### Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+
+Anthropy argues that the problem with videogames is that “we have a dangerous cycle…audiences in question are mostly young adults, and mostly male…are eventually driven to enter the videogame industry…population who creates games becomes more and more insular and homogeneous: it’s the same small group of people who are creating the same games for themselves” (Anthropy 7). Because of this, the types of games created are becoming limited. Anthropy wants games to be more personal, meaningful, and more diverse in its art form. Unmanned is a solution to this problem as it is a unique game and does not fall in your typical “men shooting things genre” (Anthropy 5). Unmanned is a game that is creative and far from the mainstream as it focuses on exploring deep psychological emotions. It is a game not published by large companies with large development budgets. Instead, Unmanned is a free game created by a small publisher that is accessible for everyone.
+
+### What does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+
+When Anthropy speaks about magic, Anthropy describes it as the “fantasy world constructed by programmers, the power to create and change the world…for these engineers, technology was their means of making magic happen” (Anthropy 27). In this case, the magic in the game comes from the player’s ability to change or affect the game world because of technology and how it is implemented in the game. In Unmanned, the magic happens when the players get to decide what actions or dialogue choices to make as the story progresses. This changes the outcome of the story and the emotions and feelings of the character can be felt.   
+
 # Week 12
 
 ### In what ways is Papers Please "fun"? why?
